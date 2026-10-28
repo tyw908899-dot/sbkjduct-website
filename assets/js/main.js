@@ -527,6 +527,69 @@ document.addEventListener("DOMContentLoaded", () => {
   addEventListener("resize", fit, { passive: true });
 })();
 
+/* Catalogue requests on the language mirrors (added 2026-10-29). Every catalogue form
+   (inline + slide-in) posted with _next = English /spec-sheets and an English
+   autoresponse, so a /ru/ or /es/ reader who asked for the PDF landed on an English page
+   and got an English email. On non-English pages: return to the same page with
+   ?catalogue=1 and show a localized "sent" banner, put a localized autoresponse above
+   the English one, and record the real page in Lead source. Capture-phase submit
+   listener, so it also covers the slide-in form that is built later. */
+(() => {
+  const lang = (document.documentElement.lang || "en").slice(0, 2).toLowerCase();
+  const PDF = "https://taokron.com/downloads/taokron-product-catalogue-2026.pdf";
+  const T = {
+    es: ["✓ Enviado. El enlace de descarga va camino a su bandeja de entrada, o ábralo ahora:", "Abrir el catálogo (PDF)",
+      "Hola, aquí tiene el Catálogo de Productos Taokron 2026 (PDF, 66 máquinas, una página por máquina): " + PDF + "  Responda a este email con su material, espesor y medidas de conducto y un ingeniero le contestará en 12 horas. Ryan Tao, Taokron, +61 435 074 994 (WhatsApp)"],
+    pt: ["✓ Enviado. O link de download está a caminho da sua caixa de entrada, ou abra agora:", "Abrir o catálogo (PDF)",
+      "Olá, aqui está o Catálogo de Produtos Taokron 2026 (PDF, 66 máquinas, uma página por máquina): " + PDF + "  Responda a este e-mail com o material, a espessura e as medidas dos dutos e um engenheiro retornará em até 12 horas. Ryan Tao, Taokron, +61 435 074 994 (WhatsApp)"],
+    fr: ["✓ Envoyé. Le lien de téléchargement arrive dans votre boîte de réception, ou ouvrez-le maintenant :", "Ouvrir le catalogue (PDF)",
+      "Bonjour, voici le catalogue produits Taokron 2026 (PDF, 66 machines, une page par machine) : " + PDF + "  Répondez à cet e-mail avec votre matériau, l'épaisseur de tôle et les dimensions de gaines, un ingénieur vous répondra sous 12 heures. Ryan Tao, Taokron, +61 435 074 994 (WhatsApp)"],
+    ru: ["✓ Отправлено. Ссылка на скачивание уже идёт на вашу почту, или откройте каталог сейчас:", "Открыть каталог (PDF)",
+      "Здравствуйте! Каталог продукции Taokron 2026 (PDF, 66 машин, по странице на каждую): " + PDF + "  Ответьте на это письмо, указав материал, толщину металла и размеры воздуховодов, и инженер ответит в течение 12 часов. Ryan Tao, Taokron, +61 435 074 994 (WhatsApp)"],
+    tr: ["✓ Gönderildi. İndirme bağlantısı gelen kutunuza doğru yolda, ya da hemen açın:", "Kataloğu aç (PDF)",
+      "Merhaba, Taokron 2026 Ürün Kataloğu (PDF, 66 makine, her biri bir sayfa): " + PDF + "  Malzeme, sac kalınlığı ve kanal ölçülerinizi bu e-postaya yanıt olarak yazın; mühendisimiz 12 saat içinde size dönecektir. Ryan Tao, Taokron, +61 435 074 994 (WhatsApp)"],
+    ar: ["✓ تم الإرسال. رابط التنزيل في طريقه إلى بريدك، أو افتحه الآن:", "افتح الكتالوج (PDF)",
+      "مرحباً، إليك كتالوج منتجات Taokron لعام 2026 (PDF، 66 آلة، صفحة لكل آلة): " + PDF + "  رد على هذه الرسالة بنوع المعدن والسماكة ومقاسات مجاري الهواء، وسيرد عليك مهندس خلال 12 ساعة. Ryan Tao, Taokron, +61 435 074 994 (WhatsApp)"],
+    id: ["✓ Terkirim. Tautan unduhan sedang menuju kotak masuk Anda, atau buka sekarang:", "Buka katalog (PDF)",
+      "Halo, berikut Katalog Produk Taokron 2026 (PDF, 66 mesin, satu halaman per mesin): " + PDF + "  Balas email ini dengan material, ketebalan pelat, dan ukuran ducting Anda, dan engineer kami akan membalas dalam 12 jam. Ryan Tao, Taokron, +61 435 074 994 (WhatsApp)"],
+    hi: ["✓ भेज दिया गया। डाउनलोड लिंक आपके इनबॉक्स में आ रहा है, या अभी खोलें:", "कैटलॉग खोलें (PDF)",
+      "नमस्ते, यह रहा Taokron प्रोडक्ट कैटलॉग 2026 (PDF, 66 मशीनें, हर मशीन एक पेज पर): " + PDF + "  इस ईमेल का जवाब अपने मटीरियल, शीट की मोटाई और डक्ट साइज़ के साथ दें, हमारे इंजीनियर 12 घंटे में जवाब देंगे। Ryan Tao, Taokron, +61 435 074 994 (WhatsApp)"],
+    zh: ["✓ 已发送。下载链接正在发往您的邮箱，也可以现在直接打开：", "打开目录 (PDF)",
+      "您好，这是 Taokron 2026 产品目录（PDF，66 款设备，每款一页）：" + PDF + "  回复本邮件告诉我们板材材质、厚度和风管尺寸，工程师会在 12 小时内回复您。Ryan Tao, Taokron, +61 435 074 994 (WhatsApp)"]
+  }[lang];
+  if (!T) return;
+  document.addEventListener("submit", (e) => {
+    const form = e.target;
+    if (!form || !/formsubmit\.co/.test(form.action || "")) return;
+    const nx = form.querySelector('input[name="_next"]');
+    if (!nx || nx.value.indexOf("catalogue=1") === -1) return;
+    if (/^https?:$/.test(location.protocol)) nx.value = location.origin + location.pathname + "?catalogue=1";
+    const ar = form.querySelector('input[name="_autoresponse"]');
+    if (ar && !ar.dataset.loc) { ar.value = T[2] + "\n\n---\n\n" + ar.value; ar.dataset.loc = "1"; }
+    const ls = form.querySelector('input[name="Lead source"]');
+    if (ls && ls.value.indexOf(location.pathname) === -1) ls.value += " · page:" + location.pathname;
+  }, true);
+  if (!/[?&]catalogue=1(&|$)/.test(location.search)) return;
+  const showSent = () => {
+    const own = document.getElementById("catalogueSent");
+    if (own) { own.hidden = false; return; }
+    const bar = document.createElement("div");
+    bar.className = "quote-sent-banner catalogue-sent";
+    bar.setAttribute("role", "status");
+    bar.style.cssText = "position:fixed;left:12px;right:12px;top:12px;z-index:9995;max-width:640px;margin:0 auto;padding:12px 40px 12px 14px;" +
+      "background:#E8F5EC;color:#16202B;border:1px solid #9CCFAE;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.15);" +
+      "font:15px/1.45 system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;direction:" + (lang === "ar" ? "rtl" : "ltr");
+    const s = document.createElement("span"); s.textContent = T[0] + " ";
+    const a = document.createElement("a"); a.href = PDF; a.textContent = T[1]; a.style.cssText = "font-weight:700;color:#0B5CAD";
+    const x = document.createElement("button"); x.type = "button"; x.setAttribute("aria-label", "Close"); x.innerHTML = "&times;";
+    x.style.cssText = "position:absolute;top:6px;" + (lang === "ar" ? "left" : "right") + ":8px;border:0;background:none;font-size:20px;cursor:pointer;color:#555";
+    x.addEventListener("click", () => bar.remove());
+    bar.append(s, a, x);
+    document.body.appendChild(bar);
+  };
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", showSent); else showSent();
+})();
+
 /* Send visitors on the raw pages.dev host to the real domain */
 (function () {
   if (location.hostname === "taokron.pages.dev") {
