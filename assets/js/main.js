@@ -590,6 +590,50 @@ document.addEventListener("DOMContentLoaded", () => {
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", showSent); else showSent();
 })();
 
+/* Quote/contact autoresponses on the language mirrors (added 2026-10-30). The
+   catalogue block above covers catalogue forms; every other FormSubmit form on a
+   /<lang>/ page still mailed the visitor an English "thank you" (contact, price
+   request with spec sheet link, configuration request). Put a native version above
+   the English one, keeping the product name and spec sheet link from the English text. */
+(() => {
+  const lang = (document.documentElement.lang || "en").slice(0, 2).toLowerCase();
+  const C = "sales@taokron.com, WhatsApp +61 435 074 994. Ryan Tao, Taokron";
+  const L = {
+    es: { msg: "Hola, gracias por su mensaje a Taokron. Un ingeniero de Taokron le responderá en 12 horas", cfg: " con una configuración de máquina, presupuesto y plazo de entrega", price: (p) => "Hola, gracias por su solicitud de precio para " + p + ". Un ingeniero de Taokron le responderá en 12 horas con precio, plazo de entrega y un plano de distribución", sheet: "Mientras tanto, aquí tiene la ficha técnica: ", q: "Consultas antes: " },
+    pt: { msg: "Olá, obrigado pela sua mensagem à Taokron. Um engenheiro da Taokron responderá em até 12 horas", cfg: " com uma configuração de máquina, orçamento e prazo de entrega", price: (p) => "Olá, obrigado pelo seu pedido de preço para " + p + ". Um engenheiro da Taokron responderá em até 12 horas com preço, prazo de entrega e um desenho de layout", sheet: "Enquanto isso, a ficha técnica está aqui: ", q: "Dúvidas antes disso: " },
+    fr: { msg: "Bonjour, merci pour votre message à Taokron. Un ingénieur Taokron vous répondra sous 12 heures", cfg: " avec une configuration de machine, un budget et un délai de livraison", price: (p) => "Bonjour, merci pour votre demande de prix pour " + p + ". Un ingénieur Taokron vous répondra sous 12 heures avec le prix, le délai de livraison et un plan d'implantation", sheet: "En attendant, voici la fiche technique : ", q: "Questions d'ici là : " },
+    ru: { msg: "Здравствуйте! Спасибо за ваше сообщение в Taokron. Инженер Taokron ответит в течение 12 часов", cfg: " с конфигурацией оборудования, бюджетом и сроком поставки", price: (p) => "Здравствуйте! Спасибо за запрос цены на " + p + ". Инженер Taokron ответит в течение 12 часов: цена, срок поставки и планировка", sheet: "Пока можно посмотреть технический лист: ", q: "Вопросы до этого: " },
+    tr: { msg: "Merhaba, Taokron'a mesajınız için teşekkürler. Bir Taokron mühendisi 12 saat içinde size dönecektir", cfg: "; makine konfigürasyonu, bütçe ve teslim süresiyle birlikte", price: (p) => "Merhaba, " + p + " için fiyat talebiniz için teşekkürler. Bir Taokron mühendisi 12 saat içinde fiyat, teslim süresi ve yerleşim çizimiyle size dönecektir", sheet: "Bu arada teknik föy burada: ", q: "Öncesinde sorularınız için: " },
+    ar: { msg: "مرحباً، شكراً لرسالتك إلى Taokron. سيرد عليك مهندس من Taokron خلال 12 ساعة", cfg: " مع تكوين الآلة والميزانية ومدة التسليم", price: (p) => "مرحباً، شكراً لطلب السعر الخاص بـ " + p + ". سيرد عليك مهندس من Taokron خلال 12 ساعة بالسعر ومدة التسليم ومخطط التوزيع", sheet: "وإلى ذلك الحين، هذه ورقة المواصفات: ", q: "للاستفسار قبل ذلك: " },
+    id: { msg: "Halo, terima kasih atas pesan Anda kepada Taokron. Engineer Taokron akan membalas dalam 12 jam", cfg: " dengan konfigurasi mesin, anggaran, dan waktu pengiriman", price: (p) => "Halo, terima kasih atas permintaan harga untuk " + p + ". Engineer Taokron akan membalas dalam 12 jam dengan harga, waktu pengiriman, dan gambar layout", sheet: "Sementara itu, spec sheet ada di sini: ", q: "Pertanyaan sebelum itu: " },
+    hi: { msg: "नमस्ते, Taokron को संदेश भेजने के लिए धन्यवाद। Taokron के इंजीनियर 12 घंटे में जवाब देंगे", cfg: ", मशीन कॉन्फ़िगरेशन, बजट और डिलीवरी समय के साथ", price: (p) => "नमस्ते, " + p + " की कीमत पूछने के लिए धन्यवाद। Taokron के इंजीनियर 12 घंटे में कीमत, डिलीवरी समय और लेआउट ड्रॉइंग के साथ जवाब देंगे", sheet: "तब तक स्पेक शीट यहाँ है: ", q: "उससे पहले सवाल हों तो: " },
+    zh: { msg: "您好，感谢您联系 Taokron。Taokron 工程师会在 12 小时内回复您", cfg: "，并提供设备配置、预算和交期", price: (p) => "您好，感谢您对 " + p + " 的询价。Taokron 工程师会在 12 小时内回复报价、交期和布局图", sheet: "在此之前可先查看技术参数表：", q: "如有疑问请联系：" }
+  }[lang];
+  if (!L) return;
+  const end = lang === "zh" ? "。" : (lang === "hi" ? "। " : ". ");
+  const localize = (en) => {
+    let m = en.match(/^Hi, thank you for your price request for the (.+?)\. A Taokron engineer/);
+    if (m) {
+      const u = (en.match(/https:\/\/taokron\.com\/downloads\/\S+\.pdf/) || [])[0];
+      return L.price(m[1]) + end + (u ? L.sheet + u + " " : "") + L.q + C;
+    }
+    if (/^Hi, thank you for your message to Taokron/.test(en)) {
+      return L.msg + (/machine configuration/.test(en) ? L.cfg : "") + end + L.q + C;
+    }
+    return "";
+  };
+  document.addEventListener("submit", (e) => {
+    const form = e.target;
+    if (!form || !/formsubmit\.co/.test(form.action || "")) return;
+    const nx = form.querySelector('input[name="_next"]');
+    if (nx && nx.value.indexOf("catalogue=1") !== -1) return;
+    const ar = form.querySelector('input[name="_autoresponse"]');
+    if (!ar || ar.dataset.loc) return;
+    const t = localize(ar.value);
+    if (t) { ar.value = t + "\n\n---\n\n" + ar.value; ar.dataset.loc = "1"; }
+  }, true);
+})();
+
 /* Send visitors on the raw pages.dev host to the real domain */
 (function () {
   if (location.hostname === "taokron.pages.dev") {
