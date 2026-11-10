@@ -146,6 +146,9 @@ A: 12 months standard on all machines, with preventive maintenance recommendatio
 - HVAC Duct Welder Comparison 2026 — seam (SBFN-35/55/75/100), stitch (SBSW-30-2Z), spot (SBDN-40), elbow, medium-frequency and handheld laser welders: type, thickness, KVA/kW capacity, weight: https://taokron.com/insights/duct-welder-comparison
 - TDF vs Angle Flange — install speed, leakage, cost per meter: https://taokron.com/insights/tdf-vs-angle-flange
 - TDF vs TDC Duct Flange — both are parent-metal flanges rolled from the duct wall; the real difference is hem direction (TDC outward/raw edge, TDF inward), SMACNA T-25a vs T-25b, 12 vs 16 forming stations: https://taokron.com/insights/tdf-vs-tdc-duct-flange
+- TDF and TDC Flange Corners and Clips: supply for duct shops (TDF corners 25/30/35, TDC corners 20-40, clips), quoted per order quantity, shipped with a machine order or separately: https://taokron.com/insights/tdf-tdc-flange-corners-clips-supply
+- Duct Cleats and TDC Flange Profile: supply of drive/S cleats, TDF cleats and TDC flange profile (ribbed 20-40 mm, plain 20-35 mm), quoted per order quantity: https://taokron.com/insights/duct-cleats-tdc-flange-profile-supply
+- Duct Sealant and Flange Gasket Tape: supply for duct shops, quoted per order quantity: https://taokron.com/insights/duct-sealant-flange-gasket-tape-supply
 - HVAC Duct Factory Layout — coil to truck material flow: https://taokron.com/insights/hvac-duct-factory-layout
 - HVAC Duct Machinery Glossary — 30 defined terms: https://taokron.com/insights/hvac-duct-machinery-glossary
 - Importing HVAC Duct Machinery Internationally — Incoterms, FAT, customs: https://taokron.com/insights/importing-duct-machinery-internationally
