@@ -9,7 +9,7 @@
 <meta content="Taokron Plazma Kesici (SBPC1550×4000 / SBPC1550×5100): kalınlık 0.4–4 mm, 7–8 m/min, 12 kW. Fiyat, teslim süresi ve yerleşim planı 12 saat içinde." name="description"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="/site.webmanifest" rel="manifest"/>
-<link href="/assets/css/styles.css?v=55" rel="stylesheet"/>
+<link href="/assets/css/styles.css?v=56" rel="stylesheet"/>
 <meta content="Taokron" property="og:site_name"/>
 <meta content="tr_TR" property="og:locale"/>
 <meta content="@taokron" name="twitter:site"/>
@@ -65,7 +65,16 @@
 </button>
 <nav aria-label="Primary" class="site-nav" id="primaryNav">
 <a data-i18n="nav.home" href="/tr/">Ana Sayfa</a>
-<a data-i18n="nav.machines" href="/tr/machines">Makineler</a>
+<div class="nav-dd">
+  <a data-i18n="nav.machines" href="/tr/machines">Makineler</a><button type="button" class="nav-dd-btn" aria-expanded="false" aria-controls="navLinesMenu" aria-label="Show product lines"><svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></button>
+  <div class="nav-dd-menu" id="navLinesMenu">
+    <a href="/tr/machines" data-i18n="nav.cat.duct">Kanal makineleri</a>
+    <a href="/roll-forming/" data-i18n="nav.cat.rollforming">Rulo şekillendirme</a>
+    <a href="/leveling-embossing/" data-i18n="nav.cat.leveling">Düzeltme ve kabartma</a>
+    <a href="/welding-automation/" data-i18n="nav.cat.welding">Kaynak ve kesim otomasyonu</a>
+    <a href="/duct-fittings/" data-i18n="nav.cat.fittings">Kanal bağlantı parçaları ve bileşenleri</a>
+  </div>
+</div>
 <a data-i18n="nav.insights" href="/tr/insights/">İçgörüler</a>
 <a data-i18n="nav.about" href="/tr/about">Hakkımızda</a>
 <a class="nav-cta" data-i18n="nav.contact" href="/tr/contact">İletişim</a>
@@ -376,7 +385,7 @@
 <p>© <span id="year"></span> Taokron. All rights reserved. · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></p>
 </div>
 </footer>
-<script src="/assets/js/main.js?v=18"></script>
+<script src="/assets/js/main.js?v=19"></script>
 
 <script src="/assets/js/chatbot.js"></script>
 <a aria-label="Chat on WhatsApp" class="fab-whatsapp" href="https://wa.me/61435074994?text=Merhaba%20Ryan%2C%20taokron.com%27da%20%C2%ABPlasma%20Cutter%C2%BB%20sayfas%C4%B1na%20bak%C4%B1yorum.%20Fiyat%20ve%20video%20g%C3%B6nderebilir%20misiniz%3F" rel="noopener" target="_blank">

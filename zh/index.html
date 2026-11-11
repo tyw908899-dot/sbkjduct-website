@@ -175,7 +175,7 @@
 <link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
 <link href="/site.webmanifest" rel="manifest"/>
 <script>document.documentElement.classList.add("js")</script>
-<link href="/assets/css/styles.css?v=55" rel="stylesheet"/>
+<link href="/assets/css/styles.css?v=56" rel="stylesheet"/>
 <meta content="Taokron" property="og:site_name"/>
 <meta content="zh_CN" property="og:locale"/>
 <meta content="@taokron" name="twitter:site"/>
@@ -204,7 +204,16 @@
 </button>
 <nav aria-label="Primary" class="site-nav" id="primaryNav">
 <a class="nav-current" data-i18n="nav.home" href="/zh/">首页</a>
-<a data-i18n="nav.machines" href="/zh/machines">产品中心</a>
+<div class="nav-dd">
+  <a data-i18n="nav.machines" href="/zh/machines">产品中心</a><button type="button" class="nav-dd-btn" aria-expanded="false" aria-controls="navLinesMenu" aria-label="Show product lines"><svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></button>
+  <div class="nav-dd-menu" id="navLinesMenu">
+    <a href="/zh/machines" data-i18n="nav.cat.duct">风管设备</a>
+    <a href="/roll-forming/" data-i18n="nav.cat.rollforming">辊压成型</a>
+    <a href="/leveling-embossing/" data-i18n="nav.cat.leveling">校平与压花</a>
+    <a href="/welding-automation/" data-i18n="nav.cat.welding">焊接与切割自动化</a>
+    <a href="/duct-fittings/" data-i18n="nav.cat.fittings">风管配件与部件</a>
+  </div>
+</div>
 <a data-i18n="nav.insights" href="/insights/">技术文章</a>
 <a data-i18n="nav.about" href="/zh/about">关于我们</a>
 <a class="nav-cta" data-i18n="nav.contact" href="/zh/contact">联系我们</a>
@@ -276,6 +285,70 @@
 </p>
 </div>
 </section>
+<section id="product-lines" class="section range-section" aria-labelledby="range-heading">
+      <div class="shell">
+        <header class="section-header reveal">
+          <p class="eyebrow" data-i18n="home.range.eyebrow">产品线</p>
+          <h2 id="range-heading" data-i18n="home.range.title">面向风管与钣金工厂的设备和配件</h2>
+          <p data-i18n="home.range.lead">风管设备是我们自己的产品线，也是我们的核心业务。另外四条产品线来自专业合作工厂，每家只专注一类产品。您只需对接一个联系人，拿到一份报价。</p>
+        </header>
+        <div class="range-grid reveal">
+          <article class="range-card range-card--lead">
+            <a class="range-visual" href="/zh/machines" tabindex="-1" aria-hidden="true"><picture><source type="image/avif" srcset="/assets/images/sbal-v.avif"><source type="image/webp" srcset="/assets/images/sbal-v.webp"><img src="/assets/images/sbal-v.jpg" alt="Taokron SBAL-V auto duct production line" width="1280" height="956" loading="lazy" decoding="async"></picture></a>
+            <div class="range-body">
+              <span class="range-tag" data-i18n="home.range.duct.tag">核心产品线</span>
+              <h3><a href="/zh/machines" data-i18n="nav.cat.duct">风管设备</a></h3>
+              <p data-i18n="home.range.duct.desc">螺旋风管机、自动风管生产线、TDF法兰机、咬口机、合缝机、焊接设备和柔性风管设备。已在100多个国家安装5000多台。</p>
+              <ul class="range-sublinks">
+              <li><a href="/zh/categories/auto-duct-lines" data-i18n="home.range.sub.auto">自动风管生产线</a></li>
+              <li><a href="/zh/categories/spiral-duct-machinery" data-i18n="home.range.sub.spiral">螺旋风管设备</a></li>
+              <li><a href="/zh/categories/tdf-and-lockformer" data-i18n="home.range.sub.tdf">TDF与咬口成型</a></li>
+              <li><a href="/zh/categories/cutting-and-forming" data-i18n="home.range.sub.cutting">剪切与成型</a></li>
+              <li><a href="/zh/categories/duct-welding-machines" data-i18n="home.range.sub.welding">风管焊接设备</a></li>
+              <li><a href="/zh/categories/flexible-duct-machinery" data-i18n="home.range.sub.flex">柔性风管设备</a></li>
+              </ul>
+              <a class="line-link" href="/zh/machines" data-i18n="home.range.duct.cta">查看全部风管设备 →</a>
+            </div>
+          </article>
+          <a class="range-card line-card" href="/roll-forming/">
+            <div class="range-visual"><picture><source type="image/webp" srcset="/assets/images/roll-forming/rf-roof-sheet-1.webp?v=20261111"><img src="/assets/images/roll-forming/rf-roof-sheet-1.jpg?v=20261111" alt="Roof sheet roll forming machine" width="970" height="678" loading="lazy" decoding="async"></picture></div>
+            <div class="range-body">
+              <span class="range-tag" data-i18n="home.range.partner.tag">合作工厂</span>
+              <h3 data-i18n="nav.cat.rollforming">辊压成型</h3>
+              <p data-i18n="home.range.rf.desc">屋面板、琉璃瓦、楼承板、檩条、轻钢龙骨、天沟、落水管和货架立柱。轧辊按您的型材图纸制作。</p>
+              <span class="line-link" data-i18n="common.explore">了解详情 →</span>
+            </div>
+          </a>
+          <a class="range-card line-card" href="/leveling-embossing/">
+            <div class="range-visual"><picture><source type="image/webp" srcset="/assets/images/leveling-embossing/tk-lev-6high-1.webp?v=20261111c"><img src="/assets/images/leveling-embossing/tk-lev-6high-1.jpg?v=20261111c" alt="6-high precision sheet leveler" width="800" height="600" loading="lazy" decoding="async"></picture></div>
+            <div class="range-body">
+              <span class="range-tag" data-i18n="home.range.partner.tag">合作工厂</span>
+              <h3 data-i18n="nav.cat.leveling">校平与压花</h3>
+              <p data-i18n="home.range.lev.desc">板材、零件和厚板校平机，花纹板和装饰压花，压花生产线和开平定尺线。</p>
+              <span class="line-link" data-i18n="common.explore">了解详情 →</span>
+            </div>
+          </a>
+          <a class="range-card line-card" href="/welding-automation/">
+            <div class="range-visual"><picture><source type="image/webp" srcset="/assets/images/welding-automation/tk-weld-elbow-sheet-1.webp?v=20261111"><img src="/assets/images/welding-automation/tk-weld-elbow-sheet-1.jpg?v=20261111" alt="Segmented elbow welding machine" width="1000" height="750" loading="lazy" decoding="async"></picture></div>
+            <div class="range-body">
+              <span class="range-tag" data-i18n="home.range.partner.tag">合作工厂</span>
+              <h3 data-i18n="nav.cat.welding">焊接与切割自动化</h3>
+              <p data-i18n="home.range.weld.desc">直缝、环缝、法兰和弯头焊机，机器人焊接工作站，卷板和激光切割，适用于金属加工车间。</p>
+              <span class="line-link" data-i18n="common.explore">了解详情 →</span>
+            </div>
+          </a>
+          <a class="range-card line-card" href="/duct-fittings/">
+            <div class="range-visual"><picture><source type="image/webp" srcset="/assets/images/duct-fittings/tk-fit-hub-1.webp?v=20261111"><img src="/assets/images/duct-fittings/tk-fit-hub-1.jpg?v=20261111" alt="Galvanised round duct fittings" width="567" height="425" loading="lazy" decoding="async"></picture></div>
+            <div class="range-body">
+              <span class="range-tag" data-i18n="home.range.partner.tag">合作工厂</span>
+              <h3 data-i18n="nav.cat.fittings">风管配件与部件</h3>
+              <p data-i18n="home.range.fit.desc">螺旋风管、弯头、变径、三通、风阀和消声器，另有TDF角码、插条和密封胶。按您的清单报价。</p>
+              <span class="line-link" data-i18n="common.explore">了解详情 →</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
 <section class="section why-section bg-subtle">
 <div class="shell">
 <header class="section-header reveal">
@@ -885,7 +958,7 @@
       el.textContent = el.dataset.count + (el.dataset.suffix || '');
     });
   </script>
-<script src="/assets/js/main.js?v=18"></script>
+<script src="/assets/js/main.js?v=19"></script>
 
 <script src="/assets/js/chatbot.js"></script>
 </body>

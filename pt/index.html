@@ -175,7 +175,7 @@
 <link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
 <link href="/site.webmanifest" rel="manifest"/>
 <script>document.documentElement.classList.add("js")</script>
-<link href="/assets/css/styles.css?v=55" rel="stylesheet"/>
+<link href="/assets/css/styles.css?v=56" rel="stylesheet"/>
 <meta content="Taokron" property="og:site_name"/>
 <meta content="pt_BR" property="og:locale"/>
 <meta content="@taokron" name="twitter:site"/>
@@ -204,7 +204,16 @@
 </button>
 <nav aria-label="Primary" class="site-nav" id="primaryNav">
 <a class="nav-current" data-i18n="nav.home" href="/pt/">Início</a>
-<a data-i18n="nav.machines" href="/pt/machines">Máquinas</a>
+<div class="nav-dd">
+  <a data-i18n="nav.machines" href="/pt/machines">Máquinas</a><button type="button" class="nav-dd-btn" aria-expanded="false" aria-controls="navLinesMenu" aria-label="Show product lines"><svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></button>
+  <div class="nav-dd-menu" id="navLinesMenu">
+    <a href="/pt/machines" data-i18n="nav.cat.duct">Máquinas para dutos</a>
+    <a href="/roll-forming/" data-i18n="nav.cat.rollforming">Perfiladeiras</a>
+    <a href="/leveling-embossing/" data-i18n="nav.cat.leveling">Desempeno e gofragem</a>
+    <a href="/welding-automation/" data-i18n="nav.cat.welding">Automação de solda e corte</a>
+    <a href="/duct-fittings/" data-i18n="nav.cat.fittings">Conexões e componentes para dutos</a>
+  </div>
+</div>
 <a data-i18n="nav.insights" href="/pt/insights/">Artigos</a>
 <a data-i18n="nav.about" href="/pt/about">Sobre</a>
 <a class="nav-cta" data-i18n="nav.contact" href="/pt/contact">Contato</a>
@@ -276,6 +285,70 @@
 </p>
 </div>
 </section>
+<section id="product-lines" class="section range-section" aria-labelledby="range-heading">
+      <div class="shell">
+        <header class="section-header reveal">
+          <p class="eyebrow" data-i18n="home.range.eyebrow">Linhas de produto</p>
+          <h2 id="range-heading" data-i18n="home.range.title">Máquinas e componentes para oficinas de dutos e chapas metálicas</h2>
+          <p data-i18n="home.range.lead">As máquinas para dutos são a nossa própria linha e o centro do nosso trabalho. As outras quatro linhas vêm de fábricas parceiras especializadas, cada uma focada em uma família de produtos. Você fala com um único contato e recebe uma única cotação.</p>
+        </header>
+        <div class="range-grid reveal">
+          <article class="range-card range-card--lead">
+            <a class="range-visual" href="/pt/machines" tabindex="-1" aria-hidden="true"><picture><source type="image/avif" srcset="/assets/images/sbal-v.avif"><source type="image/webp" srcset="/assets/images/sbal-v.webp"><img src="/assets/images/sbal-v.jpg" alt="Taokron SBAL-V auto duct production line" width="1280" height="956" loading="lazy" decoding="async"></picture></a>
+            <div class="range-body">
+              <span class="range-tag" data-i18n="home.range.duct.tag">Nossa linha principal</span>
+              <h3><a href="/pt/machines" data-i18n="nav.cat.duct">Máquinas para dutos</a></h3>
+              <p data-i18n="home.range.duct.desc">Formadoras de tubo espiral, linhas automáticas de dutos, formadoras de flange TDF, lockformers, fechadoras de costura, máquinas de solda e de duto flexível. Mais de 5.000 instaladas em mais de 100 países.</p>
+              <ul class="range-sublinks">
+              <li><a href="/pt/categories/auto-duct-lines" data-i18n="home.range.sub.auto">Linhas de produção automática de dutos</a></li>
+              <li><a href="/pt/categories/spiral-duct-machinery" data-i18n="home.range.sub.spiral">Máquinas de dutos espirais</a></li>
+              <li><a href="/pt/categories/tdf-and-lockformer" data-i18n="home.range.sub.tdf">TDF e Lockformer</a></li>
+              <li><a href="/pt/categories/cutting-and-forming" data-i18n="home.range.sub.cutting">Corte e conformação</a></li>
+              <li><a href="/pt/categories/duct-welding-machines" data-i18n="home.range.sub.welding">Máquinas de soldagem de dutos</a></li>
+              <li><a href="/pt/categories/flexible-duct-machinery" data-i18n="home.range.sub.flex">Máquinas de dutos flexíveis</a></li>
+              </ul>
+              <a class="line-link" href="/pt/machines" data-i18n="home.range.duct.cta">Ver todas as máquinas para dutos →</a>
+            </div>
+          </article>
+          <a class="range-card line-card" href="/roll-forming/">
+            <div class="range-visual"><picture><source type="image/webp" srcset="/assets/images/roll-forming/rf-roof-sheet-1.webp?v=20261111"><img src="/assets/images/roll-forming/rf-roof-sheet-1.jpg?v=20261111" alt="Roof sheet roll forming machine" width="970" height="678" loading="lazy" decoding="async"></picture></div>
+            <div class="range-body">
+              <span class="range-tag" data-i18n="home.range.partner.tag">Fábrica parceira</span>
+              <h3 data-i18n="nav.cat.rollforming">Perfiladeiras</h3>
+              <p data-i18n="home.range.rf.desc">Telhas metálicas, telha colonial, steel deck, terças, montantes e guias para drywall, calhas, condutores e porta-paletes. Rolos feitos conforme o seu desenho de perfil.</p>
+              <span class="line-link" data-i18n="common.explore">Explorar a linha →</span>
+            </div>
+          </a>
+          <a class="range-card line-card" href="/leveling-embossing/">
+            <div class="range-visual"><picture><source type="image/webp" srcset="/assets/images/leveling-embossing/tk-lev-6high-1.webp?v=20261111c"><img src="/assets/images/leveling-embossing/tk-lev-6high-1.jpg?v=20261111c" alt="6-high precision sheet leveler" width="800" height="600" loading="lazy" decoding="async"></picture></div>
+            <div class="range-body">
+              <span class="range-tag" data-i18n="home.range.partner.tag">Fábrica parceira</span>
+              <h3 data-i18n="nav.cat.leveling">Desempeno e gofragem</h3>
+              <p data-i18n="home.range.lev.desc">Desempenadeiras de chapas, peças e placas, gofragem de chapa xadrez e decorativa, linhas de gofragem e linhas de corte transversal.</p>
+              <span class="line-link" data-i18n="common.explore">Explorar a linha →</span>
+            </div>
+          </a>
+          <a class="range-card line-card" href="/welding-automation/">
+            <div class="range-visual"><picture><source type="image/webp" srcset="/assets/images/welding-automation/tk-weld-elbow-sheet-1.webp?v=20261111"><img src="/assets/images/welding-automation/tk-weld-elbow-sheet-1.jpg?v=20261111" alt="Segmented elbow welding machine" width="1000" height="750" loading="lazy" decoding="async"></picture></div>
+            <div class="range-body">
+              <span class="range-tag" data-i18n="home.range.partner.tag">Fábrica parceira</span>
+              <h3 data-i18n="nav.cat.welding">Automação de solda e corte</h3>
+              <p data-i18n="home.range.weld.desc">Soldadoras de costura, flange e curva, células de solda robotizadas, calandragem de chapas e corte a laser para oficinas de fabricação.</p>
+              <span class="line-link" data-i18n="common.explore">Explorar a linha →</span>
+            </div>
+          </a>
+          <a class="range-card line-card" href="/duct-fittings/">
+            <div class="range-visual"><picture><source type="image/webp" srcset="/assets/images/duct-fittings/tk-fit-hub-1.webp?v=20261111"><img src="/assets/images/duct-fittings/tk-fit-hub-1.jpg?v=20261111" alt="Galvanised round duct fittings" width="567" height="425" loading="lazy" decoding="async"></picture></div>
+            <div class="range-body">
+              <span class="range-tag" data-i18n="home.range.partner.tag">Fábrica parceira</span>
+              <h3 data-i18n="nav.cat.fittings">Conexões e componentes para dutos</h3>
+              <p data-i18n="home.range.fit.desc">Duto espiral, curvas, reduções, tês, dampers e silenciadores, além de cantoneiras TDF, grampos e selante. Cotado a partir da sua lista de materiais.</p>
+              <span class="line-link" data-i18n="common.explore">Explorar a linha →</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
 <section class="section why-section bg-subtle">
 <div class="shell">
 <header class="section-header reveal">
@@ -885,7 +958,7 @@
       el.textContent = el.dataset.count + (el.dataset.suffix || '');
     });
   </script>
-<script src="/assets/js/main.js?v=18"></script>
+<script src="/assets/js/main.js?v=19"></script>
 
 <script src="/assets/js/chatbot.js"></script>
 </body>

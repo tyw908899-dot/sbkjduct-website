@@ -5212,3 +5212,139 @@ main > .breadcrumbs-wrap:first-child + .product-hero { padding-top: clamp(28px, 
 @media (max-width: 991px) {
   main > .breadcrumbs-wrap:first-child { padding-top: calc(80px + 0.6rem); }
 }
+
+/* ---- Machines dropdown in the primary nav: 5 product lines (2026-11-11) ----
+   Desktop: opens on hover (mouse) or on the caret button (touch, keyboard; main.js
+   toggles .is-open). Mobile drawer: the five links sit open under "Machines". */
+.nav-dd { position: relative; display: flex; align-items: center; gap: 0.2rem; }
+.nav-dd-btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  background: none; border: 0; margin: 0; padding: 6px 4px; cursor: pointer;
+  color: var(--text); line-height: 1;
+}
+body.has-hero-dark .site-header:not(.header-scrolled) .nav-dd-btn { color: #fff; }
+.nav-dd-btn svg { transition: transform .2s ease; }
+.nav-dd.is-open .nav-dd-btn svg { transform: rotate(180deg); }
+.nav-dd-menu {
+  position: absolute; top: calc(100% + 14px); left: -1.1rem; z-index: 1000;
+  display: flex; flex-direction: column; min-width: 290px; padding: 0.45rem 0;
+  background: #fff; border: 1px solid var(--border); box-shadow: 0 14px 34px rgba(0,0,0,0.13);
+  visibility: hidden; opacity: 0; transform: translateY(-6px); pointer-events: none;
+  transition: opacity .18s ease, transform .18s ease, visibility .18s;
+}
+.nav-dd-menu::before { content: ""; position: absolute; left: 0; right: 0; top: -16px; height: 16px; }
+.nav-dd.is-open .nav-dd-menu { visibility: visible; opacity: 1; transform: none; pointer-events: auto; }
+@media (hover: hover) and (min-width: 961px) {
+  .nav-dd:hover .nav-dd-menu { visibility: visible; opacity: 1; transform: none; pointer-events: auto; }
+  .nav-dd:hover .nav-dd-btn svg { transform: rotate(180deg); }
+}
+.site-nav .nav-dd-menu a,
+body.has-hero-dark .site-header:not(.header-scrolled) .site-nav .nav-dd-menu a {
+  display: block; padding: 0.62rem 1.15rem; color: #111 !important; opacity: 1;
+  font-size: 0.9rem; font-weight: 500; letter-spacing: 0; text-transform: none; white-space: nowrap;
+}
+.site-nav .nav-dd-menu a:first-child { font-weight: 700; }
+.site-nav .nav-dd-menu a::after { display: none; }
+.site-nav .nav-dd-menu a:hover,
+body.has-hero-dark .site-header:not(.header-scrolled) .site-nav .nav-dd-menu a:hover { background: #f3f4f6; color: #000 !important; }
+[dir="rtl"] .nav-dd-menu { left: auto; right: -1.1rem; }
+@media (max-width: 960px) {
+  .nav-dd { flex-wrap: wrap; width: 100%; }
+  .nav-dd-btn { display: none; }
+  .nav-dd-menu {
+    position: static; visibility: inherit; opacity: 1; transform: none; pointer-events: auto;
+    min-width: 0; width: 100%; margin: 0.55rem 0 0; padding: 0 0 0 0.85rem;
+    background: transparent; border: 0; border-inline-start: 2px solid var(--border); box-shadow: none;
+  }
+  .nav-dd-menu::before { display: none; }
+  .site-nav .nav-dd-menu a,
+  body.has-hero-dark .site-header:not(.header-scrolled) .site-nav .nav-dd-menu a {
+    padding: 0.38rem 0; font-size: 0.95rem; white-space: normal; color: var(--text) !important;
+  }
+  .site-nav .nav-dd-menu a:hover { background: none; }
+  [dir="rtl"] .nav-dd-menu { padding: 0 0.85rem 0 0; }
+}
+
+/* ---- Homepage: five product lines block (2026-11-11) ---- */
+.range-grid {
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px; margin-top: 3rem;
+}
+.range-card {
+  display: flex; flex-direction: column; color: inherit; text-decoration: none;
+  border: 1px solid var(--border); background: #fff; transition: border-color .25s ease, box-shadow .25s ease;
+}
+.range-card:hover { border-color: var(--border-strong); box-shadow: 0 18px 40px -22px rgba(0,0,0,0.35); }
+.range-card .range-visual { aspect-ratio: 4 / 3; background: #f4f5f7; overflow: hidden; display: block; }
+.range-card .range-visual img { width: 100%; height: 100%; object-fit: contain; padding: 14px; box-sizing: border-box; transition: transform .5s ease; }
+.range-card:hover .range-visual img { transform: scale(1.04); }
+.range-body { padding: 1.2rem 1.25rem 1.35rem; display: flex; flex-direction: column; flex: 1; }
+.range-tag {
+  display: inline-block; align-self: flex-start; margin-bottom: 0.7rem; padding: 3px 9px;
+  font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 600;
+  color: var(--text-muted); border: 1px solid var(--border);
+}
+.range-card h3 { font-family: var(--font-head); font-weight: 600; font-size: 1.2rem; line-height: 1.2; margin: 0 0 0.55rem; color: var(--text); }
+.range-card p { color: var(--text-muted); font-size: 0.9rem; line-height: 1.55; margin: 0 0 1rem; }
+.range-card .line-link { margin-top: auto; }
+.range-card--lead { grid-column: span 2; grid-row: span 2; }
+.range-card--lead .range-visual { aspect-ratio: 16 / 10; }
+.range-card--lead .range-tag { color: #fff; background: var(--accent); border-color: var(--accent); }
+.range-card--lead h3 { font-size: clamp(1.6rem, 2.4vw, 2.1rem); }
+.range-card--lead h3 a { color: inherit; border: 0 !important; }
+.range-card--lead p { font-size: 0.98rem; }
+.range-sublinks { list-style: none; margin: 0 0 1.25rem; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0.35rem 1.25rem; }
+.range-sublinks a { font-size: 0.92rem; }
+@media (max-width: 1100px) {
+  .range-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .range-card--lead { grid-column: 1 / -1; grid-row: auto; }
+}
+@media (max-width: 600px) {
+  .range-grid { grid-template-columns: minmax(0, 1fr); gap: 18px; margin-top: 2rem; }
+  .range-card:not(.range-card--lead) { flex-direction: row; }
+  .range-card:not(.range-card--lead) .range-visual { flex: 0 0 38%; aspect-ratio: auto; }
+  .range-card:not(.range-card--lead) .range-body { padding: 0.9rem 1rem; }
+  .range-card:not(.range-card--lead) h3 { font-size: 1.05rem; }
+  .range-card:not(.range-card--lead) p { font-size: 0.85rem; margin-bottom: 0.6rem; }
+  .range-sublinks { grid-template-columns: 1fr; }
+}
+
+/* ---- Machines page: product-line jump links + partner line sections (2026-11-11) ---- */
+.line-jump { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1.5rem 0 0; padding: 0; list-style: none; }
+.line-jump a {
+  display: inline-block; padding: 0.5rem 0.95rem; border: 1px solid var(--border-strong);
+  font-size: 0.85rem; font-weight: 500; color: var(--text); background: #fff; border-bottom-width: 1px !important;
+}
+.line-jump a:hover { border-color: var(--text) !important; }
+.line-jump li:first-child a { background: var(--accent); border-color: var(--accent) !important; color: #fff !important; }
+.line-section-eyebrow { display: block; font-size: 0.75rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 0.5rem; font-weight: 600; }
+.line-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: 2rem; align-items: center; margin-bottom: 2rem; }
+.line-head-img { background: #f4f5f7; aspect-ratio: 4 / 3; display: block; }
+.line-head-img img { width: 100%; height: 100%; object-fit: contain; padding: 12px; box-sizing: border-box; }
+.line-head .machines-section-title { margin-top: 0; }
+.line-head p { color: var(--text-muted); }
+.machines-line-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.5rem; }
+@media (max-width: 760px) {
+  .line-head { grid-template-columns: minmax(0, 1fr); gap: 1.1rem; }
+  .machines-line-grid { grid-template-columns: minmax(0, 1fr); }
+}
+.range-card--lead .range-visual, .line-head-img { border: 0 !important; }
+/* Mobile drawer: left-align the items so the product-line sub-list lines up, and keep
+   drawer text dark on dark-hero pages (white-on-light was unreadable before). */
+@media (max-width: 960px) {
+  .site-nav { align-items: flex-start; }
+  body.has-hero-dark .site-header:not(.header-scrolled) .site-nav a { color: var(--text) !important; }
+  body.has-hero-dark .site-header:not(.header-scrolled) .site-nav .nav-current { color: var(--text) !important; opacity: 1; }
+  body.has-hero-dark .site-header:not(.header-scrolled) .site-nav .nav-cta { border-color: var(--text); color: var(--text) !important; }
+}
+/* The closed drawer used translateX(100%), which phones count as page width (layout
+   viewport 655px instead of 375px, page zoomed out). Clip it instead of moving it. */
+@media (max-width: 960px) {
+  .site-nav { transform: none; clip-path: inset(0 0 0 100%);
+    transition: clip-path 0.35s cubic-bezier(0.4, 0, 0.2, 1), visibility 0.35s; }
+  .site-nav.nav-open { transform: none; clip-path: inset(0 0 0 0); }
+}
+@media (max-width: 960px) { [dir="rtl"] .site-nav { flex-direction: column; } }
+@media (min-width: 1101px) {
+  .range-card--lead .range-visual { flex: 1 1 auto; aspect-ratio: auto; min-height: 300px; }
+  .range-card--lead .range-body { flex: 0 0 auto; }
+}

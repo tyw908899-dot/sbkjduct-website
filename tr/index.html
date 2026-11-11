@@ -175,7 +175,7 @@
 <link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
 <link href="/site.webmanifest" rel="manifest"/>
 <script>document.documentElement.classList.add("js")</script>
-<link href="/assets/css/styles.css?v=55" rel="stylesheet"/>
+<link href="/assets/css/styles.css?v=56" rel="stylesheet"/>
 <meta content="Taokron" property="og:site_name"/>
 <meta content="tr_TR" property="og:locale"/>
 <meta content="@taokron" name="twitter:site"/>
@@ -204,7 +204,16 @@
 </button>
 <nav aria-label="Primary" class="site-nav" id="primaryNav">
 <a class="nav-current" data-i18n="nav.home" href="/tr/">Ana Sayfa</a>
-<a data-i18n="nav.machines" href="/tr/machines">Makineler</a>
+<div class="nav-dd">
+  <a data-i18n="nav.machines" href="/tr/machines">Makineler</a><button type="button" class="nav-dd-btn" aria-expanded="false" aria-controls="navLinesMenu" aria-label="Show product lines"><svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></button>
+  <div class="nav-dd-menu" id="navLinesMenu">
+    <a href="/tr/machines" data-i18n="nav.cat.duct">Kanal makineleri</a>
+    <a href="/roll-forming/" data-i18n="nav.cat.rollforming">Rulo şekillendirme</a>
+    <a href="/leveling-embossing/" data-i18n="nav.cat.leveling">Düzeltme ve kabartma</a>
+    <a href="/welding-automation/" data-i18n="nav.cat.welding">Kaynak ve kesim otomasyonu</a>
+    <a href="/duct-fittings/" data-i18n="nav.cat.fittings">Kanal bağlantı parçaları ve bileşenleri</a>
+  </div>
+</div>
 <a data-i18n="nav.insights" href="/tr/insights/">İçgörüler</a>
 <a data-i18n="nav.about" href="/tr/about">Hakkımızda</a>
 <a class="nav-cta" data-i18n="nav.contact" href="/tr/contact">İletişim</a>
@@ -276,6 +285,70 @@
 </p>
 </div>
 </section>
+<section id="product-lines" class="section range-section" aria-labelledby="range-heading">
+      <div class="shell">
+        <header class="section-header reveal">
+          <p class="eyebrow" data-i18n="home.range.eyebrow">Ürün grupları</p>
+          <h2 id="range-heading" data-i18n="home.range.title">Kanal ve sac işleme atölyeleri için makineler ve bileşenler</h2>
+          <p data-i18n="home.range.lead">Kanal makineleri kendi ürün gamımızdır ve işimizin merkezindedir. Diğer dört ürün grubu, her biri tek bir ürün ailesine odaklanan uzman iş ortağı fabrikalardan gelir. Tek bir muhatabınız ve tek bir teklifiniz olur.</p>
+        </header>
+        <div class="range-grid reveal">
+          <article class="range-card range-card--lead">
+            <a class="range-visual" href="/tr/machines" tabindex="-1" aria-hidden="true"><picture><source type="image/avif" srcset="/assets/images/sbal-v.avif"><source type="image/webp" srcset="/assets/images/sbal-v.webp"><img src="/assets/images/sbal-v.jpg" alt="Taokron SBAL-V auto duct production line" width="1280" height="956" loading="lazy" decoding="async"></picture></a>
+            <div class="range-body">
+              <span class="range-tag" data-i18n="home.range.duct.tag">Ana ürün gamımız</span>
+              <h3><a href="/tr/machines" data-i18n="nav.cat.duct">Kanal makineleri</a></h3>
+              <p data-i18n="home.range.duct.desc">Spiral boru makineleri, otomatik kanal hatları, TDF flanş makineleri, lockformerlar, dikiş kapatma, kaynak ve esnek kanal makineleri. 100'den fazla ülkede 5.000'den fazla kurulu makine.</p>
+              <ul class="range-sublinks">
+              <li><a href="/tr/categories/auto-duct-lines" data-i18n="home.range.sub.auto">Otomatik kanal üretim hatları</a></li>
+              <li><a href="/tr/categories/spiral-duct-machinery" data-i18n="home.range.sub.spiral">Spiral kanal makineleri</a></li>
+              <li><a href="/tr/categories/tdf-and-lockformer" data-i18n="home.range.sub.tdf">TDF ve Lockformer</a></li>
+              <li><a href="/tr/categories/cutting-and-forming" data-i18n="home.range.sub.cutting">Kesme ve şekillendirme</a></li>
+              <li><a href="/tr/categories/duct-welding-machines" data-i18n="home.range.sub.welding">Kanal kaynak makineleri</a></li>
+              <li><a href="/tr/categories/flexible-duct-machinery" data-i18n="home.range.sub.flex">Esnek kanal makineleri</a></li>
+              </ul>
+              <a class="line-link" href="/tr/machines" data-i18n="home.range.duct.cta">Tüm kanal makinelerini görün →</a>
+            </div>
+          </article>
+          <a class="range-card line-card" href="/roll-forming/">
+            <div class="range-visual"><picture><source type="image/webp" srcset="/assets/images/roll-forming/rf-roof-sheet-1.webp?v=20261111"><img src="/assets/images/roll-forming/rf-roof-sheet-1.jpg?v=20261111" alt="Roof sheet roll forming machine" width="970" height="678" loading="lazy" decoding="async"></picture></div>
+            <div class="range-body">
+              <span class="range-tag" data-i18n="home.range.partner.tag">İş ortağı fabrika</span>
+              <h3 data-i18n="nav.cat.rollforming">Rulo şekillendirme</h3>
+              <p data-i18n="home.range.rf.desc">Çatı sacı, kiremit görünümlü sac, kompozit döşeme sacı (deck), aşıklar, alçıpan profilleri, oluklar, yağmur iniş boruları ve raf dikmeleri. Merdaneler profil çiziminize göre yapılır.</p>
+              <span class="line-link" data-i18n="common.explore">Hattı keşfedin →</span>
+            </div>
+          </a>
+          <a class="range-card line-card" href="/leveling-embossing/">
+            <div class="range-visual"><picture><source type="image/webp" srcset="/assets/images/leveling-embossing/tk-lev-6high-1.webp?v=20261111c"><img src="/assets/images/leveling-embossing/tk-lev-6high-1.jpg?v=20261111c" alt="6-high precision sheet leveler" width="800" height="600" loading="lazy" decoding="async"></picture></div>
+            <div class="range-body">
+              <span class="range-tag" data-i18n="home.range.partner.tag">İş ortağı fabrika</span>
+              <h3 data-i18n="nav.cat.leveling">Düzeltme ve kabartma</h3>
+              <p data-i18n="home.range.lev.desc">Sac, parça ve kalın levha düzeltme makineleri, baklava desenli ve dekoratif kabartma, kabartma hatları ve boy kesme hatları.</p>
+              <span class="line-link" data-i18n="common.explore">Hattı keşfedin →</span>
+            </div>
+          </a>
+          <a class="range-card line-card" href="/welding-automation/">
+            <div class="range-visual"><picture><source type="image/webp" srcset="/assets/images/welding-automation/tk-weld-elbow-sheet-1.webp?v=20261111"><img src="/assets/images/welding-automation/tk-weld-elbow-sheet-1.jpg?v=20261111" alt="Segmented elbow welding machine" width="1000" height="750" loading="lazy" decoding="async"></picture></div>
+            <div class="range-body">
+              <span class="range-tag" data-i18n="home.range.partner.tag">İş ortağı fabrika</span>
+              <h3 data-i18n="nav.cat.welding">Kaynak ve kesim otomasyonu</h3>
+              <p data-i18n="home.range.weld.desc">İmalat atölyeleri için dikiş, flanş ve dirsek kaynak makineleri, robotlu kaynak hücreleri, sac silindirleme ve lazer kesim.</p>
+              <span class="line-link" data-i18n="common.explore">Hattı keşfedin →</span>
+            </div>
+          </a>
+          <a class="range-card line-card" href="/duct-fittings/">
+            <div class="range-visual"><picture><source type="image/webp" srcset="/assets/images/duct-fittings/tk-fit-hub-1.webp?v=20261111"><img src="/assets/images/duct-fittings/tk-fit-hub-1.jpg?v=20261111" alt="Galvanised round duct fittings" width="567" height="425" loading="lazy" decoding="async"></picture></div>
+            <div class="range-body">
+              <span class="range-tag" data-i18n="home.range.partner.tag">İş ortağı fabrika</span>
+              <h3 data-i18n="nav.cat.fittings">Kanal bağlantı parçaları ve bileşenleri</h3>
+              <p data-i18n="home.range.fit.desc">Spiral kanal, dirsekler, redüksiyonlar, T parçaları, damperler ve susturucular; ayrıca TDF köşe parçaları, kenetler ve sızdırmazlık macunu. Metraj listenize göre teklif.</p>
+              <span class="line-link" data-i18n="common.explore">Hattı keşfedin →</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
 <section class="section why-section bg-subtle">
 <div class="shell">
 <header class="section-header reveal">
@@ -885,7 +958,7 @@
       el.textContent = el.dataset.count + (el.dataset.suffix || '');
     });
   </script>
-<script src="/assets/js/main.js?v=18"></script>
+<script src="/assets/js/main.js?v=19"></script>
 
 <script src="/assets/js/chatbot.js"></script>
 </body>

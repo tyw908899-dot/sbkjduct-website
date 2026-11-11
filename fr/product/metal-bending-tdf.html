@@ -9,7 +9,7 @@
 <meta content="Taokron Plieuses de métal (TDF) (SBWS 1.5×1500TDF / SBWS 1.2×2000TDF): épaisseur 0.4–1.5 / 0.4–1.2 mm. Prix, délai et implantation sous 12 heures." name="description"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="/site.webmanifest" rel="manifest"/>
-<link href="/assets/css/styles.css?v=55" rel="stylesheet"/>
+<link href="/assets/css/styles.css?v=56" rel="stylesheet"/>
 <meta content="Taokron" property="og:site_name"/>
 <meta content="fr_FR" property="og:locale"/>
 <meta content="@taokron" name="twitter:site"/>
@@ -65,7 +65,16 @@
 </button>
 <nav aria-label="Primary" class="site-nav" id="primaryNav">
 <a data-i18n="nav.home" href="/fr/">Accueil</a>
-<a data-i18n="nav.machines" href="/fr/machines">Machines</a>
+<div class="nav-dd">
+  <a data-i18n="nav.machines" href="/fr/machines">Machines</a><button type="button" class="nav-dd-btn" aria-expanded="false" aria-controls="navLinesMenu" aria-label="Show product lines"><svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></button>
+  <div class="nav-dd-menu" id="navLinesMenu">
+    <a href="/fr/machines" data-i18n="nav.cat.duct">Machines pour conduits</a>
+    <a href="/roll-forming/" data-i18n="nav.cat.rollforming">Profilage</a>
+    <a href="/leveling-embossing/" data-i18n="nav.cat.leveling">Planage et gaufrage</a>
+    <a href="/welding-automation/" data-i18n="nav.cat.welding">Automatisation soudage et découpe</a>
+    <a href="/duct-fittings/" data-i18n="nav.cat.fittings">Raccords et composants de conduits</a>
+  </div>
+</div>
 <a data-i18n="nav.insights" href="/fr/insights/">Articles</a>
 <a data-i18n="nav.about" href="/fr/about">À propos</a>
 <a class="nav-cta" data-i18n="nav.contact" href="/fr/contact">Contact</a>
@@ -372,7 +381,7 @@
 <p>© <span id="year"></span> Taokron. All rights reserved. · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></p>
 </div>
 </footer>
-<script src="/assets/js/main.js?v=18"></script>
+<script src="/assets/js/main.js?v=19"></script>
 
 <script src="/assets/js/chatbot.js"></script>
 <a aria-label="Chat on WhatsApp" class="fab-whatsapp" href="https://wa.me/61435074994?text=Bonjour%20Ryan%2C%20je%20consulte%20%C2%AB%20Metal%20Bending%20Machines%20%28TDF%29%20%C2%BB%20sur%20taokron.com.%20Pouvez-vous%20m%27envoyer%20un%20prix%20et%20une%20vid%C3%A9o%20%3F" rel="noopener" target="_blank">

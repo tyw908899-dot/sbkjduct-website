@@ -9,7 +9,7 @@
 <meta content="Taokron Mesin Las Jahit (SBFN-35 / SBFN-55 / SBFN-75 / SBFN-100). Harga, waktu kirim dan layout dalam 12 jam." name="description"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="/site.webmanifest" rel="manifest"/>
-<link href="/assets/css/styles.css?v=55" rel="stylesheet"/>
+<link href="/assets/css/styles.css?v=56" rel="stylesheet"/>
 <meta content="Taokron" property="og:site_name"/>
 <meta content="id_ID" property="og:locale"/>
 <meta content="@taokron" name="twitter:site"/>
@@ -66,7 +66,16 @@
 </button>
 <nav aria-label="Primary" class="site-nav" id="primaryNav">
 <a data-i18n="nav.home" href="/id/">Beranda</a>
-<a data-i18n="nav.machines" href="/id/machines">Mesin</a>
+<div class="nav-dd">
+  <a data-i18n="nav.machines" href="/id/machines">Mesin</a><button type="button" class="nav-dd-btn" aria-expanded="false" aria-controls="navLinesMenu" aria-label="Show product lines"><svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></button>
+  <div class="nav-dd-menu" id="navLinesMenu">
+    <a href="/id/machines" data-i18n="nav.cat.duct">Mesin saluran udara</a>
+    <a href="/roll-forming/" data-i18n="nav.cat.rollforming">Roll forming</a>
+    <a href="/leveling-embossing/" data-i18n="nav.cat.leveling">Leveling dan embossing</a>
+    <a href="/welding-automation/" data-i18n="nav.cat.welding">Otomasi las dan potong</a>
+    <a href="/duct-fittings/" data-i18n="nav.cat.fittings">Fitting dan komponen saluran</a>
+  </div>
+</div>
 <a data-i18n="nav.insights" href="/id/insights/">Wawasan</a>
 <a data-i18n="nav.about" href="/id/about">Tentang</a>
 <a class="nav-cta" data-i18n="nav.contact" href="/id/contact">Kontak</a>
@@ -380,7 +389,7 @@
 <p>© <span id="year"></span> Taokron. All rights reserved. · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></p>
 </div>
 </footer>
-<script src="/assets/js/main.js?v=18"></script>
+<script src="/assets/js/main.js?v=19"></script>
 
 <script src="/assets/js/chatbot.js"></script>
 <a aria-label="Chat on WhatsApp" class="fab-whatsapp" href="https://wa.me/61435074994?text=Halo%20Ryan%2C%20saya%20sedang%20melihat%20%C2%ABSeam%20Welder%C2%BB%20di%20taokron.com.%20Bisa%20kirimkan%20harga%20dan%20video%3F" rel="noopener" target="_blank">

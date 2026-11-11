@@ -190,6 +190,26 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
+  // Machines dropdown (5 product lines). Hover opens it on desktop via CSS; the caret
+  // button opens it for touch and keyboard users. In the mobile drawer it is always open.
+  document.querySelectorAll(".nav-dd").forEach((dd) => {
+    const btn = dd.querySelector(".nav-dd-btn");
+    if (!btn) return;
+    const setOpen = (open) => {
+      dd.classList.toggle("is-open", open);
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+    };
+    btn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      setOpen(!dd.classList.contains("is-open"));
+    });
+    document.addEventListener("click", (e) => { if (!dd.contains(e.target)) setOpen(false); });
+    dd.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && dd.classList.contains("is-open")) { setOpen(false); btn.focus(); }
+    });
+    dd.addEventListener("focusout", (e) => { if (!dd.contains(e.relatedTarget)) setOpen(false); });
+  });
+
   // Site search — button injected into the header; index lazy-loaded from
   // /search-index.json on first open (regen via _scripts/gen_search_index.py)
   (() => {

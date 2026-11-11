@@ -175,7 +175,7 @@
 <link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
 <link href="/site.webmanifest" rel="manifest"/>
 <script>document.documentElement.classList.add("js")</script>
-<link href="/assets/css/styles.css?v=55" rel="stylesheet"/>
+<link href="/assets/css/styles.css?v=56" rel="stylesheet"/>
 <meta content="Taokron" property="og:site_name"/>
 <meta content="ar_SA" property="og:locale"/>
 <meta content="@taokron" name="twitter:site"/>
@@ -204,7 +204,16 @@
 </button>
 <nav aria-label="Primary" class="site-nav" id="primaryNav">
 <a class="nav-current" data-i18n="nav.home" href="/ar/">الرئيسية</a>
-<a data-i18n="nav.machines" href="/ar/machines">الآلات</a>
+<div class="nav-dd">
+  <a data-i18n="nav.machines" href="/ar/machines">الآلات</a><button type="button" class="nav-dd-btn" aria-expanded="false" aria-controls="navLinesMenu" aria-label="Show product lines"><svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></button>
+  <div class="nav-dd-menu" id="navLinesMenu">
+    <a href="/ar/machines" data-i18n="nav.cat.duct">آلات مجاري الهواء</a>
+    <a href="/roll-forming/" data-i18n="nav.cat.rollforming">التشكيل بالدرفلة</a>
+    <a href="/leveling-embossing/" data-i18n="nav.cat.leveling">التسوية والنقش</a>
+    <a href="/welding-automation/" data-i18n="nav.cat.welding">أتمتة اللحام والقطع</a>
+    <a href="/duct-fittings/" data-i18n="nav.cat.fittings">تجهيزات ومكونات المجاري</a>
+  </div>
+</div>
 <a data-i18n="nav.insights" href="/ar/insights/">مقالات</a>
 <a data-i18n="nav.about" href="/ar/about">من نحن</a>
 <a class="nav-cta" data-i18n="nav.contact" href="/ar/contact">اتصل بنا</a>
@@ -276,6 +285,70 @@
 </p>
 </div>
 </section>
+<section id="product-lines" class="section range-section" aria-labelledby="range-heading">
+      <div class="shell">
+        <header class="section-header reveal">
+          <p class="eyebrow" data-i18n="home.range.eyebrow">خطوط المنتجات</p>
+          <h2 id="range-heading" data-i18n="home.range.title">آلات ومكونات لورش مجاري الهواء والصاج</h2>
+          <p data-i18n="home.range.lead">آلات مجاري الهواء هي مجموعتنا الخاصة وأساس عملنا. أما الخطوط الأربعة الأخرى فتأتي من مصانع شريكة متخصصة، يركّز كل منها على عائلة منتجات واحدة. تتعامل مع جهة اتصال واحدة وتحصل على عرض سعر واحد.</p>
+        </header>
+        <div class="range-grid reveal">
+          <article class="range-card range-card--lead">
+            <a class="range-visual" href="/ar/machines" tabindex="-1" aria-hidden="true"><picture><source type="image/avif" srcset="/assets/images/sbal-v.avif"><source type="image/webp" srcset="/assets/images/sbal-v.webp"><img src="/assets/images/sbal-v.jpg" alt="Taokron SBAL-V auto duct production line" width="1280" height="956" loading="lazy" decoding="async"></picture></a>
+            <div class="range-body">
+              <span class="range-tag" data-i18n="home.range.duct.tag">مجموعتنا الأساسية</span>
+              <h3><a href="/ar/machines" data-i18n="nav.cat.duct">آلات مجاري الهواء</a></h3>
+              <p data-i18n="home.range.duct.desc">آلات تشكيل الأنابيب الحلزونية، خطوط إنتاج المجاري الأوتوماتيكية، آلات تشكيل فلنجات TDF، آلات القفل، آلات إغلاق الدرزات، آلات اللحام وآلات المجاري المرنة. أكثر من 5,000 آلة مركّبة في أكثر من 100 دولة.</p>
+              <ul class="range-sublinks">
+              <li><a href="/ar/categories/auto-duct-lines" data-i18n="home.range.sub.auto">خطوط إنتاج المجاري الأوتوماتيكية</a></li>
+              <li><a href="/ar/categories/spiral-duct-machinery" data-i18n="home.range.sub.spiral">آلات المجاري الحلزونية</a></li>
+              <li><a href="/ar/categories/tdf-and-lockformer" data-i18n="home.range.sub.tdf">TDF وآلة القفل</a></li>
+              <li><a href="/ar/categories/cutting-and-forming" data-i18n="home.range.sub.cutting">القص والتشكيل</a></li>
+              <li><a href="/ar/categories/duct-welding-machines" data-i18n="home.range.sub.welding">آلات لحام المجاري</a></li>
+              <li><a href="/ar/categories/flexible-duct-machinery" data-i18n="home.range.sub.flex">آلات المجاري المرنة</a></li>
+              </ul>
+              <a class="line-link" href="/ar/machines" data-i18n="home.range.duct.cta">عرض جميع آلات مجاري الهواء ←</a>
+            </div>
+          </article>
+          <a class="range-card line-card" href="/roll-forming/">
+            <div class="range-visual"><picture><source type="image/webp" srcset="/assets/images/roll-forming/rf-roof-sheet-1.webp?v=20261111"><img src="/assets/images/roll-forming/rf-roof-sheet-1.jpg?v=20261111" alt="Roof sheet roll forming machine" width="970" height="678" loading="lazy" decoding="async"></picture></div>
+            <div class="range-body">
+              <span class="range-tag" data-i18n="home.range.partner.tag">مصنع شريك</span>
+              <h3 data-i18n="nav.cat.rollforming">التشكيل بالدرفلة</h3>
+              <p data-i18n="home.range.rf.desc">ألواح الأسقف، القرميد المعدني، ألواح الأسقف الإنشائية (Floor Deck)، المدادات، قوائم ومسارات الجبس، المزاريب، أنابيب التصريف وقوائم الرفوف. تُصنع البكرات حسب رسم المقطع الخاص بك.</p>
+              <span class="line-link" data-i18n="common.explore">استكشف الخط ←</span>
+            </div>
+          </a>
+          <a class="range-card line-card" href="/leveling-embossing/">
+            <div class="range-visual"><picture><source type="image/webp" srcset="/assets/images/leveling-embossing/tk-lev-6high-1.webp?v=20261111c"><img src="/assets/images/leveling-embossing/tk-lev-6high-1.jpg?v=20261111c" alt="6-high precision sheet leveler" width="800" height="600" loading="lazy" decoding="async"></picture></div>
+            <div class="range-body">
+              <span class="range-tag" data-i18n="home.range.partner.tag">مصنع شريك</span>
+              <h3 data-i18n="nav.cat.leveling">التسوية والنقش</h3>
+              <p data-i18n="home.range.lev.desc">آلات تسوية الألواح والقطع والصفائح السميكة، نقش الصاج المضلّع والزخرفي، خطوط النقش وخطوط القص حسب الطول.</p>
+              <span class="line-link" data-i18n="common.explore">استكشف الخط ←</span>
+            </div>
+          </a>
+          <a class="range-card line-card" href="/welding-automation/">
+            <div class="range-visual"><picture><source type="image/webp" srcset="/assets/images/welding-automation/tk-weld-elbow-sheet-1.webp?v=20261111"><img src="/assets/images/welding-automation/tk-weld-elbow-sheet-1.jpg?v=20261111" alt="Segmented elbow welding machine" width="1000" height="750" loading="lazy" decoding="async"></picture></div>
+            <div class="range-body">
+              <span class="range-tag" data-i18n="home.range.partner.tag">مصنع شريك</span>
+              <h3 data-i18n="nav.cat.welding">أتمتة اللحام والقطع</h3>
+              <p data-i18n="home.range.weld.desc">آلات لحام الدرزات والفلنجات والأكواع، خلايا لحام روبوتية، درفلة الصفائح والقطع بالليزر لورش التصنيع.</p>
+              <span class="line-link" data-i18n="common.explore">استكشف الخط ←</span>
+            </div>
+          </a>
+          <a class="range-card line-card" href="/duct-fittings/">
+            <div class="range-visual"><picture><source type="image/webp" srcset="/assets/images/duct-fittings/tk-fit-hub-1.webp?v=20261111"><img src="/assets/images/duct-fittings/tk-fit-hub-1.jpg?v=20261111" alt="Galvanised round duct fittings" width="567" height="425" loading="lazy" decoding="async"></picture></div>
+            <div class="range-body">
+              <span class="range-tag" data-i18n="home.range.partner.tag">مصنع شريك</span>
+              <h3 data-i18n="nav.cat.fittings">تجهيزات ومكونات المجاري</h3>
+              <p data-i18n="home.range.fit.desc">مجاري حلزونية، أكواع، مخفّضات، وصلات T، دامبرات وكواتم صوت، إضافة إلى زوايا TDF والمشابك ومواد الإحكام. التسعير حسب جدول الكميات الخاص بك.</p>
+              <span class="line-link" data-i18n="common.explore">استكشف الخط ←</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
 <section class="section why-section bg-subtle">
 <div class="shell">
 <header class="section-header reveal">
@@ -885,7 +958,7 @@
       el.textContent = el.dataset.count + (el.dataset.suffix || '');
     });
   </script>
-<script src="/assets/js/main.js?v=18"></script>
+<script src="/assets/js/main.js?v=19"></script>
 
 <script src="/assets/js/chatbot.js"></script>
 </body>

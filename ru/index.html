@@ -175,7 +175,7 @@
 <link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
 <link href="/site.webmanifest" rel="manifest"/>
 <script>document.documentElement.classList.add("js")</script>
-<link href="/assets/css/styles.css?v=55" rel="stylesheet"/>
+<link href="/assets/css/styles.css?v=56" rel="stylesheet"/>
 <meta content="Taokron" property="og:site_name"/>
 <meta content="ru_RU" property="og:locale"/>
 <meta content="@taokron" name="twitter:site"/>
@@ -204,7 +204,16 @@
 </button>
 <nav aria-label="Primary" class="site-nav" id="primaryNav">
 <a class="nav-current" data-i18n="nav.home" href="/ru/">Главная</a>
-<a data-i18n="nav.machines" href="/ru/machines">Оборудование</a>
+<div class="nav-dd">
+  <a data-i18n="nav.machines" href="/ru/machines">Оборудование</a><button type="button" class="nav-dd-btn" aria-expanded="false" aria-controls="navLinesMenu" aria-label="Show product lines"><svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></button>
+  <div class="nav-dd-menu" id="navLinesMenu">
+    <a href="/ru/machines" data-i18n="nav.cat.duct">Оборудование для воздуховодов</a>
+    <a href="/roll-forming/" data-i18n="nav.cat.rollforming">Профилегибочные линии</a>
+    <a href="/leveling-embossing/" data-i18n="nav.cat.leveling">Правка и тиснение</a>
+    <a href="/welding-automation/" data-i18n="nav.cat.welding">Автоматизация сварки и резки</a>
+    <a href="/duct-fittings/" data-i18n="nav.cat.fittings">Фасонные изделия и комплектующие</a>
+  </div>
+</div>
 <a data-i18n="nav.insights" href="/ru/insights/">Статьи</a>
 <a data-i18n="nav.about" href="/ru/about">О нас</a>
 <a class="nav-cta" data-i18n="nav.contact" href="/ru/contact">Контакты</a>
@@ -276,6 +285,70 @@
 </p>
 </div>
 </section>
+<section id="product-lines" class="section range-section" aria-labelledby="range-heading">
+      <div class="shell">
+        <header class="section-header reveal">
+          <p class="eyebrow" data-i18n="home.range.eyebrow">Направления</p>
+          <h2 id="range-heading" data-i18n="home.range.title">Оборудование и комплектующие для производства воздуховодов и листового металла</h2>
+          <p data-i18n="home.range.lead">Оборудование для воздуховодов является нашей собственной линейкой и основой нашей работы. Остальные четыре направления поставляют специализированные заводы-партнёры, каждый из которых сосредоточен на одной группе продукции. У вас один контакт и одно коммерческое предложение.</p>
+        </header>
+        <div class="range-grid reveal">
+          <article class="range-card range-card--lead">
+            <a class="range-visual" href="/ru/machines" tabindex="-1" aria-hidden="true"><picture><source type="image/avif" srcset="/assets/images/sbal-v.avif"><source type="image/webp" srcset="/assets/images/sbal-v.webp"><img src="/assets/images/sbal-v.jpg" alt="Taokron SBAL-V auto duct production line" width="1280" height="956" loading="lazy" decoding="async"></picture></a>
+            <div class="range-body">
+              <span class="range-tag" data-i18n="home.range.duct.tag">Наша основная линейка</span>
+              <h3><a href="/ru/machines" data-i18n="nav.cat.duct">Оборудование для воздуховодов</a></h3>
+              <p data-i18n="home.range.duct.desc">Спиралеформовочные машины, автоматические линии для прямоугольных воздуховодов, станки для фланцев TDF, фальцепрокатные станки, фальцеосадочные машины, сварочное оборудование и оборудование для гибких воздуховодов. Более 5000 машин в более чем 100 странах.</p>
+              <ul class="range-sublinks">
+              <li><a href="/ru/categories/auto-duct-lines" data-i18n="home.range.sub.auto">Автоматические линии производства воздуховодов</a></li>
+              <li><a href="/ru/categories/spiral-duct-machinery" data-i18n="home.range.sub.spiral">Оборудование для спиральных воздуховодов</a></li>
+              <li><a href="/ru/categories/tdf-and-lockformer" data-i18n="home.range.sub.tdf">TDF и фальцепрокатное оборудование</a></li>
+              <li><a href="/ru/categories/cutting-and-forming" data-i18n="home.range.sub.cutting">Резка и формовка</a></li>
+              <li><a href="/ru/categories/duct-welding-machines" data-i18n="home.range.sub.welding">Сварочные машины для воздуховодов</a></li>
+              <li><a href="/ru/categories/flexible-duct-machinery" data-i18n="home.range.sub.flex">Оборудование для гибких воздуховодов</a></li>
+              </ul>
+              <a class="line-link" href="/ru/machines" data-i18n="home.range.duct.cta">Всё оборудование для воздуховодов →</a>
+            </div>
+          </article>
+          <a class="range-card line-card" href="/roll-forming/">
+            <div class="range-visual"><picture><source type="image/webp" srcset="/assets/images/roll-forming/rf-roof-sheet-1.webp?v=20261111"><img src="/assets/images/roll-forming/rf-roof-sheet-1.jpg?v=20261111" alt="Roof sheet roll forming machine" width="970" height="678" loading="lazy" decoding="async"></picture></div>
+            <div class="range-body">
+              <span class="range-tag" data-i18n="home.range.partner.tag">Завод-партнёр</span>
+              <h3 data-i18n="nav.cat.rollforming">Профилегибочные линии</h3>
+              <p data-i18n="home.range.rf.desc">Профнастил, металлочерепица, несъёмная опалубка, прогоны, профили для гипсокартона, водостоки и стеллажные стойки. Ролики изготавливаются по вашему чертежу профиля.</p>
+              <span class="line-link" data-i18n="common.explore">Подробнее о линии →</span>
+            </div>
+          </a>
+          <a class="range-card line-card" href="/leveling-embossing/">
+            <div class="range-visual"><picture><source type="image/webp" srcset="/assets/images/leveling-embossing/tk-lev-6high-1.webp?v=20261111c"><img src="/assets/images/leveling-embossing/tk-lev-6high-1.jpg?v=20261111c" alt="6-high precision sheet leveler" width="800" height="600" loading="lazy" decoding="async"></picture></div>
+            <div class="range-body">
+              <span class="range-tag" data-i18n="home.range.partner.tag">Завод-партнёр</span>
+              <h3 data-i18n="nav.cat.leveling">Правка и тиснение</h3>
+              <p data-i18n="home.range.lev.desc">Правильные машины для листа, деталей и толстого листа, тиснение рифлёного и декоративного листа, линии тиснения и линии поперечной резки.</p>
+              <span class="line-link" data-i18n="common.explore">Подробнее о линии →</span>
+            </div>
+          </a>
+          <a class="range-card line-card" href="/welding-automation/">
+            <div class="range-visual"><picture><source type="image/webp" srcset="/assets/images/welding-automation/tk-weld-elbow-sheet-1.webp?v=20261111"><img src="/assets/images/welding-automation/tk-weld-elbow-sheet-1.jpg?v=20261111" alt="Segmented elbow welding machine" width="1000" height="750" loading="lazy" decoding="async"></picture></div>
+            <div class="range-body">
+              <span class="range-tag" data-i18n="home.range.partner.tag">Завод-партнёр</span>
+              <h3 data-i18n="nav.cat.welding">Автоматизация сварки и резки</h3>
+              <p data-i18n="home.range.weld.desc">Сварка продольных и кольцевых швов, фланцев и отводов, роботизированные сварочные ячейки, вальцовка листа и лазерная резка для металлообработки.</p>
+              <span class="line-link" data-i18n="common.explore">Подробнее о линии →</span>
+            </div>
+          </a>
+          <a class="range-card line-card" href="/duct-fittings/">
+            <div class="range-visual"><picture><source type="image/webp" srcset="/assets/images/duct-fittings/tk-fit-hub-1.webp?v=20261111"><img src="/assets/images/duct-fittings/tk-fit-hub-1.jpg?v=20261111" alt="Galvanised round duct fittings" width="567" height="425" loading="lazy" decoding="async"></picture></div>
+            <div class="range-body">
+              <span class="range-tag" data-i18n="home.range.partner.tag">Завод-партнёр</span>
+              <h3 data-i18n="nav.cat.fittings">Фасонные изделия и комплектующие</h3>
+              <p data-i18n="home.range.fit.desc">Спирально-навивные воздуховоды, отводы, переходы, тройники, клапаны и шумоглушители, а также уголки TDF, скобы и герметик. Расчёт по вашей спецификации.</p>
+              <span class="line-link" data-i18n="common.explore">Подробнее о линии →</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
 <section class="section why-section bg-subtle">
 <div class="shell">
 <header class="section-header reveal">
@@ -885,7 +958,7 @@
       el.textContent = el.dataset.count + (el.dataset.suffix || '');
     });
   </script>
-<script src="/assets/js/main.js?v=18"></script>
+<script src="/assets/js/main.js?v=19"></script>
 
 <script src="/assets/js/chatbot.js"></script>
 </body>
