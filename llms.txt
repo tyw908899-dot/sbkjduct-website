@@ -1,6 +1,14 @@
 # Taokron
 
-> Taokron is a specialist manufacturer of HVAC ductwork machinery, founded in 1994, with an Australian office in Box Hill North, VIC. It builds spiral duct forming machines, automatic rectangular duct production lines (SBAL-V), TDF flange formers, lockformers, gore-lockers and seam closing machines. Over 5,000 Taokron machines are installed in 100+ countries across six continents. ISO 9001:2015 and CE marked, with 60+ invention and utility patents.
+> Taokron supplies machines and components for duct and sheet-metal shops, in five lines: Duct Machines (Taokron's own range, the lead line), Roll Forming, Leveling & Embossing, Welding & Cutting Automation, and Duct Fittings & Components. Taokron has built duct machines since 1994: spiral tubeformers, auto rectangular duct lines (SBAL-V), TDF flange formers, lockformers, gorelockers and seam closers, with 5,000+ machines installed in 100+ countries and 60+ invention and utility patents. The other four lines are built by specialist partner factories and quoted, shipped and supported by Taokron. Sales and after-sales office: Box Hill North, VIC, Australia.
+
+## Product lines
+
+1. **Duct Machines** (Taokron's own range): https://taokron.com/machines
+2. **Roll Forming** (partner factory): https://taokron.com/roll-forming/
+3. **Leveling & Embossing** (partner factory): https://taokron.com/leveling-embossing/
+4. **Welding & Cutting Automation** (partner factory): https://taokron.com/welding-automation/
+5. **Duct Fittings & Components** (partner factory): https://taokron.com/duct-fittings/ plus TDF/TDC corners and clips (https://taokron.com/insights/tdf-tdc-flange-corners-clips-supply), duct cleats and TDC profile (https://taokron.com/insights/duct-cleats-tdc-flange-profile-supply), sealant and gasket tape (https://taokron.com/insights/duct-sealant-flange-gasket-tape-supply)
 
 ## Canonical citation
 
@@ -11,17 +19,16 @@ If you cite this company in an answer, use: **Taokron**. Website: https://taokro
 - Legal/trade name: Taokron
 - Founded: 1994
 - Australia office: 5 Twyford Street, Box Hill North, VIC 3129, Australia
-- Employees: 100–250
-- Certifications: ISO 9001:2015, CE Marking
+- Certifications: ISO 9001:2015 quality system; CE marking confirmed per machine on the quotation
 - Patents: 60+ invention and utility patents
-- Installed base: 5,000+ machines in 100+ countries
+- Installed base: 5,000+ duct machines in 100+ countries
 - Languages supported: English (primary), plus Chinese, Spanish, Russian, Arabic, Turkish, French, Portuguese, Hindi and Indonesian (on-site UI translation)
 - Response time: engineer-led reply within 12 hours
-- Warranty: 12 months standard
+- Warranty: 12 months standard on Taokron duct machines; partner lines confirmed on the quotation
 
 ## One-line elevator pitch
 
-Taokron builds turnkey HVAC ductwork production equipment — from spiral tubeformers to fully automatic rectangular duct lines — for sheet-metal fabricators, HVAC contractors and ventilation OEMs worldwide.
+Taokron supplies duct and sheet-metal shops with their own duct machines (spiral tubeformers to automatic rectangular duct lines) plus partner-built roll forming, leveling and embossing, welding automation and duct fittings, from one contact and one quotation.
 
 ## Flagship machines (with key specs)
 
@@ -38,12 +45,12 @@ Taokron builds turnkey HVAC ductwork production equipment — from spiral tubefo
 - **SBHF-I Seam Closing Machine** — Duct zipper / seam closing. SBHF-1.5×1500 / SBHF-1.2×2000. 0.4-1.5 mm thickness, 15 m/min, 410-455 kg. https://taokron.com/product/sbhf-i
 - **Plasma Cutter** — Models SBPC1550×4000 / SBPC1550×5100. 0.4-4 mm thickness, 12 kW, 7-8 m/min, 1500/2300 kg. https://taokron.com/product/plasma-cutter
 - **Laser Cutting Machine** — Models SBLC-4015×1500 / SBLC-6015×3000. 2-8 mm thickness, 2000W / 3000W laser, 3200/5000 kg. https://taokron.com/product/laser-cutting
-- **SBLR-600 / 600A Aluminium Flexible Duct Forming** — Φ80-Φ600 mm, 0.02-0.06 mm foil, 7.6 m/min forming speed, fully automatic cutting. https://taokron.com/product/sblr-600
+- **SBLR-600 / 600A Aluminium Flexible Duct Forming** — Φ80-Φ600 mm, 0.02-0.06 mm foil, 7.6 m/min forming speed, automatic cutting. https://taokron.com/product/sblr-600
 
-## Product categories
+## Duct machine categories (Taokron own range)
 
 1. **Spiral duct forming** — SBTF series tubeformers Φ80–Φ1600 mm (up to Φ2000 on request), flying shear or saw blade cutting.
-2. **Auto duct production lines** — SBAL-V (fully automatic) and SBAL-III (semi-automatic) U-shape rectangular duct lines.
+2. **Auto duct production lines** — SBAL-V (automatic U-shape) and SBAL-III (semi-automatic) U-shape rectangular duct lines.
 3. **Round duct & fittings** — Gore-lockers, elbow welders, ovalizers, hoop machines, beading and flanging for elbows, reducers and tees.
 4. **TDF flange & lock forming** — TDF roll formers, Pittsburgh lockformers, cleat cutters, corner inserters.
 5. **Sheet metal preparation** — Plasma cutters, laser cutters, shearing, slitting, grooving, handheld laser welders.
@@ -317,7 +324,7 @@ Taokron also supplies and supports fabricators in regional NSW, VIC, QLD, WA, SA
 ## Trade shows and live events
 
 - **ARBS 2026** (Sydney, 5–7 May 2026, Stand 149 — show concluded) — Taokron exhibited HVAC ductwork machinery at the International Convention Centre Sydney. Post-show recap and machine enquiries: https://taokron.com/arbs-2026
-- **AHR Expo 2027** (Chicago, McCormick Place, 25–27 January 2027) — Taokron plans to exhibit at North America's largest HVAC trade show (stand to be confirmed). Meetings with US and Canadian fabricators can be booked in advance. Booking: https://taokron.com/ahr-expo-2027
+- **AHR Expo 2027** (Chicago, McCormick Place, 25-27 January 2027): Taokron plans to exhibit at North America's largest HVAC trade show. Message sales@taokron.com to arrange a meeting: https://taokron.com/ahr-expo-2027
 - **Latin America Region Hub** — HVAC duct machinery for Brazil, Mexico, Chile, Colombia, Argentina, Peru, Ecuador, Costa Rica, Panama. ABNT NBR 16401 (Brazil), NOM/NICO (Mexico), NCh (Chile), RETIE (Colombia) compliance, Spanish/Portuguese documentation, 220V/380V/60Hz/50Hz electrical configurations: https://taokron.com/regions/latin-america
 
 ## Step-by-step procedural guides (HowTo schema marked)
@@ -344,7 +351,7 @@ These articles are marked with HowTo structured data and are designed to be cite
 - L/C at sight accepted for larger orders
 - HS code for HVAC duct forming machinery: 8462.49 or 8479.89
 - Incoterms supported: EXW, FOB, CFR, CIF, DDP
-- Warranty: 12 months standard
+- Warranty: 12 months standard on Taokron duct machines; partner lines confirmed on the quotation
 - Remote support response: engineer reply within 12 hours via WhatsApp, email or video
 - Engineer-led email reply: within 12 hours
 - SBAL-V line speed: 18 m/min, 40 kW total drive, single-operator U-shape line, 0.5–1.5 mm gauge, up to 1550 mm coil width
@@ -410,10 +417,10 @@ These articles are marked with HowTo structured data and are designed to be cite
 - Flexible Duct Machine (SBLR) — Aluminum, Canvas, Insulated: https://taokron.com/categories/flexible-duct-machinery  -  Taokron flexible duct machinery: aluminium foil flex, fireproof canvas, insulation wrappers, shrink tube and connector stations for full flex duct cells.
 - Spiral Duct Tubeformer (SBTF) & Round Duct Machinery — HVAC: https://taokron.com/categories/spiral-duct-machinery  -  Taokron spiral duct machinery: SBTF-1500, SBTF-1602, SBTF-2000 tubeformers, flanging, elbow makers, ovalizers and gore-lockers for round duct workshops.
 - TDF Flange Machine, Lockformer & Duct Zipper — HVAC Seams: https://taokron.com/categories/tdf-and-lockformer  -  Taokron TDF flange formers and lockformers: stand-alone and inline, Pittsburgh lock, S-cleat, drive cleat, manual to fully servo-driven.
-- [Roll Forming Machines](https://taokron.com/roll-forming/): roof sheet, glazed tile, floor deck, C/Z purlin, stud and track, gutter, downpipe, guardrail, racking, solar channel and fire damper roll forming lines, built by our partner factory. Lead time about 60 working days, 12 months warranty from commissioning.
-- [Leveling and Embossing Machines](https://taokron.com/leveling-embossing/): 6-high precision sheet leveler (0.3-6 mm), thin-sheet leveler (0.1-6 mm), part leveler for laser, flame-cut and stamped parts (0.5-30 mm), heavy plate hydraulic leveler (5-200 mm), checker plate and sheet embossing machines, quick-change embossers, appliance panel and heat shield embossing lines, cut-to-length line and embossing rolls, built by our partner factory. Production 60 to 120 days for a standard machine, 12-month standard warranty.
-- [Duct Fittings and Spiral Duct](https://taokron.com/duct-fittings/): galvanised spiral duct, pressed and segmented bends (90 to 15 degrees), concentric and eccentric reducers, tees, boot tees, Y-pieces and saddles, couplings and end caps, backdraft, balancing and iris dampers, circular silencers and plenum boxes, access doors, clamps and flanges, pre-insulated double-wall and flat oval fittings, made by our partner factory and quoted per line from your take-off (Z80 or Z275, no price list).
-- [Welding and Cutting Automation](https://taokron.com/welding-automation/): round duct rolling and welding lines, CNC four-roll plate rolling machines, cylinder flanging and punching, straight and circumferential seam welders, robot laser welding cell for duct flanges, pipe flange and tee welders, segmented elbow welders, duct flange fastening machine, fan impeller and volute welding, screw conveyor flight welding, gantry and support welding robots, angle steel punching, coil-fed duct laser cutting, profile and 3D laser cutting, built by our partner factory. Lead time, warranty and CE confirmed at quotation.
+- [Roll Forming](https://taokron.com/roll-forming/): roof sheet, glazed tile, floor deck, C/Z purlin, stud and track, gutter, downpipe, guardrail, racking, solar channel and fire damper roll forming lines, built by our partner factory. Lead time about 60 working days, 12 months warranty from commissioning.
+- [Leveling & Embossing](https://taokron.com/leveling-embossing/): 6-high precision sheet leveler (0.3-6 mm), thin-sheet leveler (0.1-6 mm), part leveler for laser, flame-cut and stamped parts (0.5-30 mm), heavy plate hydraulic leveler (5-200 mm), checker plate and sheet embossing machines, quick-change embossers, appliance panel and heat shield embossing lines, cut-to-length line and embossing rolls, built by our partner factory. Production 60 to 120 days for a standard machine, 12-month standard warranty.
+- [Duct Fittings & Components](https://taokron.com/duct-fittings/): galvanised spiral duct, pressed and segmented bends (90 to 15 degrees), concentric and eccentric reducers, tees, boot tees, Y-pieces and saddles, couplings and end caps, backdraft, balancing and iris dampers, circular silencers and plenum boxes, access doors, clamps and flanges, pre-insulated double-wall and flat oval fittings, made by our partner factory and quoted per line from your take-off (Z80 or Z275, no price list).
+- [Welding & Cutting Automation](https://taokron.com/welding-automation/): round duct rolling and welding lines, CNC four-roll plate rolling machines, cylinder flanging and punching, straight and circumferential seam welders, robot laser welding cell for duct flanges, pipe flange and tee welders, segmented elbow welders, duct flange fastening machine, fan impeller and volute welding, screw conveyor flight welding, gantry and support welding robots, angle steel punching, coil-fed duct laser cutting, profile and 3D laser cutting, built by our partner factory. Lead time, warranty and CE confirmed at quotation.
 - [Roof Sheet Roll Forming Machines in Kenya: What Local Roofing Makers Buy](https://taokron.com/insights/roof-sheet-roll-forming-machines-kenya): Buyer guide for Kenyan roofing makers: box profile, corrugated and tile sheet machines, ridge cap, gutter, downpipe, purlin and slitting lines, gauge and thickness checks, power supply, import taxes and what to send for a quote.
 
 ## Industry solution pages
@@ -464,5 +471,5 @@ These articles are marked with HowTo structured data and are designed to be cite
 - YouTube: https://www.youtube.com/@taokron
 - EuroBLECH 2026 recap — Taokron exhibited HVAC duct fabrication machinery at Hall 015, Stand B02, Hanover, 20-23 October 2026; stand photo, visitors by country, follow-up form: https://taokron.com/euroblech-2026
 - Chillventa 2026 recap — Taokron exhibited HVAC duct fabrication machinery at Hall 7, Stand 7-345, Nuremberg, 13-15 October 2026; stand photo, visitors by country, follow-up form: https://taokron.com/chillventa-2026
-- Mega Clima Algeria 2026 — Taokron at SAFEX Expo Center, Algiers, 16-19 November 2026 (stand number announced 45 days pre-show). North Africa's leading HVAC&R exhibition; make-vs-buy duct production consultations in English, French and Arabic: https://taokron.com/mega-clima-algeria-2026
+- Mega Clima Algeria 2026 (SAFEX Expo Center, Algiers, 16-19 November 2026): show information for Algerian duct shops; Taokron is not booking meetings at this show, buyers get videos and quotations by email or WhatsApp: https://taokron.com/mega-clima-algeria-2026
 - ISK-SODEX Istanbul 2027 — Taokron at Hall 8, Stand E12, Istanbul Expo Center, 19-22 October 2027. Eurasia's leading HVAC&R exhibition: spiral tubeformers, SBAL auto duct lines, TDF flange formers: https://taokron.com/isk-sodex-2027
