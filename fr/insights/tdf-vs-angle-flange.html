@@ -33,7 +33,7 @@
 <meta content="@taokron" name="twitter:site"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="/site.webmanifest" rel="manifest"/>
-<link href="/assets/css/styles.css?v=56" rel="stylesheet"/>
+<link href="/assets/css/styles.css?v=57" rel="stylesheet"/>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://taokron.com/#author-engineering", "name": "Taokron Engineering Team", "url": "https://taokron.com/about", "description": "The Taokron engineering team: HVAC duct machinery, product specifications and technical guides.", "parentOrganization": {"@id": "https://taokron.com/#org"}, "knowsAbout": ["HVAC duct machinery", "Spiral tubeformer", "TDF flange", "Auto duct production line", "SMACNA", "AS/NZS 4254", "EN 1505", "EN 1506"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://taokron.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides techniques", "item": "https://taokron.com/insights/"}, {"@type": "ListItem", "position": 3, "name": "TDF ou bride cornière", "item": "https://taokron.com/fr/insights/tdf-vs-angle-flange"}]}, {"@type": "TechArticle", "headline": "TDF ou bride cornière : quel assemblage pour la gaine rectangulaire ?", "author": {"@id": "https://taokron.com/#author-engineering"}, "reviewedBy": {"@type": "Organization", "name": "Taokron QA & Engineering", "url": "https://taokron.com/about", "description": "Taokron quality assurance and engineering team."}, "publisher": {"@id": "https://taokron.com/#org"}, "datePublished": "2026-04-09T00:00:00+10:00", "dateModified": "2026-10-14T00:00:00+10:00", "image": "https://taokron.com/assets/images/tdf-flange.jpg", "mainEntityOfPage": "https://taokron.com/fr/insights/tdf-vs-angle-flange", "inLanguage": "fr", "about": [{"@type": "Thing", "name": "Bride TDF"}, {"@type": "Thing", "name": "Bride cornière"}, {"@type": "Thing", "name": "Assemblage de gaines rectangulaires"}], "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".article-lead", "h2"]}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Le TDF est-il plus rapide à poser que la bride cornière ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. Le TDF se pose environ 3 à 5 fois plus vite, car la bride est profilée directement à l'extrémité de la gaine et il n'y a pas d'étape distincte d'assemblage bride-gaine. Sur chantier, raccorder deux tronçons TDF prend environ 60 secondes, contre 3 à 5 minutes pour une bride cornière boulonnée."}}, {"@type": "Question", "name": "Quelle méthode de bride offre la meilleure classe d'étanchéité ?", "acceptedAnswer": {"@type": "Answer", "text": "Les deux peuvent atteindre la classe d'étanchéité A SMACNA avec des joints et un mastic appropriés. Le TDF tend à donner une assise plus uniforme parce que la bride est continue avec la gaine ; la bride cornière peut développer de micro-jeux aux points de soudure avec le temps."}}, {"@type": "Question", "name": "Quand la bride cornière reste-t-elle pertinente ?", "acceptedAnswer": {"@type": "Answer", "text": "Pour les gaines industrielles lourdes de plus de 2 mm d'épaisseur de paroi, l'extraction de procédé à haute pression où des barres de renfort se boulonnent à travers la bride, ou les projets existants qui doivent rester compatibles avec une gaine déjà équipée de brides cornières."}}]}</script>
 <script type="text/javascript">
@@ -60,12 +60,14 @@
 <nav aria-label="Primary" class="site-nav" id="primaryNav">
 <a data-i18n="nav.home" href="/fr/">Accueil</a>
 <div class="nav-dd">
-  <a data-i18n="nav.machines" href="/fr/machines">Machines</a><button type="button" class="nav-dd-btn" aria-expanded="false" aria-controls="navLinesMenu" aria-label="Show product lines"><svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></button>
+  <a data-i18n="nav.machines" href="/fr/machines">Produits</a><button type="button" class="nav-dd-btn" aria-expanded="false" aria-controls="navLinesMenu" aria-label="Show product lines"><svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></button>
   <div class="nav-dd-menu" id="navLinesMenu">
+    <span class="nav-dd-group" data-i18n="nav.grp.machines">Machines</span>
     <a href="/fr/machines" data-i18n="nav.cat.duct">Machines pour conduits</a>
     <a href="/roll-forming/" data-i18n="nav.cat.rollforming">Profilage</a>
     <a href="/leveling-embossing/" data-i18n="nav.cat.leveling">Planage et gaufrage</a>
     <a href="/welding-automation/" data-i18n="nav.cat.welding">Automatisation soudage et découpe</a>
+    <span class="nav-dd-group" data-i18n="nav.grp.components">Composants</span>
     <a href="/duct-fittings/" data-i18n="nav.cat.fittings">Raccords et composants de conduits</a>
   </div>
 </div>
@@ -284,7 +286,7 @@
 <h3 data-i18n="footer.navigate">Navigation</h3>
 <ul>
 <li><a data-i18n="nav.home" href="/fr/">Accueil</a></li>
-<li><a data-i18n="nav.machines" href="/fr/machines">Machines</a></li>
+<li><a data-i18n="nav.machines" href="/fr/machines">Produits</a></li>
 <li><a data-i18n="nav.insights" href="/fr/insights/">Articles</a></li>
 <li><a data-i18n="nav.about" href="/fr/about">À propos</a></li>
 <li><a data-i18n="nav.why" href="/why-choose-taokron">Pourquoi Taokron</a></li>

@@ -33,7 +33,7 @@
 <meta content="@taokron" name="twitter:site"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="/site.webmanifest" rel="manifest"/>
-<link href="/assets/css/styles.css?v=56" rel="stylesheet"/>
+<link href="/assets/css/styles.css?v=57" rel="stylesheet"/>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://taokron.com/#author-engineering", "name": "Taokron Engineering Team", "url": "https://taokron.com/about", "description": "The Taokron engineering team: HVAC duct machinery, product specifications and technical guides.", "parentOrganization": {"@id": "https://taokron.com/#org"}, "knowsAbout": ["HVAC duct machinery", "Spiral tubeformer", "TDF flange", "Auto duct production line", "SMACNA", "AS/NZS 4254", "EN 1505", "EN 1506"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://taokron.com/"}, {"@type": "ListItem", "position": 2, "name": "Статьи", "item": "https://taokron.com/insights/"}, {"@type": "ListItem", "position": 3, "name": "TDF и уголковый фланец", "item": "https://taokron.com/ru/insights/tdf-vs-angle-flange"}]}, {"@type": "TechArticle", "headline": "TDF и уголковый фланец: какое соединение прямоугольных воздуховодов выбрать?", "author": {"@id": "https://taokron.com/#author-engineering"}, "reviewedBy": {"@type": "Organization", "name": "Taokron QA & Engineering", "url": "https://taokron.com/about", "description": "Taokron quality assurance and engineering team."}, "publisher": {"@id": "https://taokron.com/#org"}, "datePublished": "2026-04-09T00:00:00+10:00", "dateModified": "2026-10-14T00:00:00+10:00", "image": "https://taokron.com/assets/images/tdf-flange.jpg", "mainEntityOfPage": "https://taokron.com/ru/insights/tdf-vs-angle-flange", "inLanguage": "ru", "about": [{"@type": "Thing", "name": "Фланец TDF"}, {"@type": "Thing", "name": "Уголковый фланец"}, {"@type": "Thing", "name": "Соединение прямоугольных воздуховодов"}], "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".article-lead", "h2"]}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "TDF монтируется быстрее, чем уголковый фланец?", "acceptedAnswer": {"@type": "Answer", "text": "Да. TDF монтируется примерно в 3–5 раз быстрее, потому что фланец профилируется прямо на торце воздуховода и нет отдельной операции крепления фланца к воздуховоду. На объекте соединение двух секций TDF занимает около 60 секунд против 3–5 минут для болтового уголкового фланца."}}, {"@type": "Question", "name": "Какой способ фланцевого соединения даёт лучший класс герметичности?", "acceptedAnswer": {"@type": "Answer", "text": "Оба способа могут достичь класса герметизации SMACNA Seal Class A при правильных уплотнителях и герметике. TDF обычно даёт более равномерное прилегание, потому что фланец составляет одно целое с воздуховодом; у уголкового фланца со временем могут появляться микрозазоры в местах сварки."}}, {"@type": "Question", "name": "Когда уголковый фланец всё ещё уместен?", "acceptedAnswer": {"@type": "Answer", "text": "Для тяжёлых промышленных воздуховодов с толщиной стенки более 2 мм, для высоконапорных технологических вытяжек, где усиливающие рёбра крепятся болтами через фланец, и для действующих объектов, которые должны оставаться совместимыми с существующими воздуховодами на уголковых фланцах."}}]}</script>
 <script type="text/javascript">
@@ -60,12 +60,14 @@
 <nav aria-label="Primary" class="site-nav" id="primaryNav">
 <a data-i18n="nav.home" href="/ru/">Главная</a>
 <div class="nav-dd">
-  <a data-i18n="nav.machines" href="/ru/machines">Оборудование</a><button type="button" class="nav-dd-btn" aria-expanded="false" aria-controls="navLinesMenu" aria-label="Show product lines"><svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></button>
+  <a data-i18n="nav.machines" href="/ru/machines">Продукция</a><button type="button" class="nav-dd-btn" aria-expanded="false" aria-controls="navLinesMenu" aria-label="Show product lines"><svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></button>
   <div class="nav-dd-menu" id="navLinesMenu">
+    <span class="nav-dd-group" data-i18n="nav.grp.machines">Оборудование</span>
     <a href="/ru/machines" data-i18n="nav.cat.duct">Оборудование для воздуховодов</a>
     <a href="/roll-forming/" data-i18n="nav.cat.rollforming">Профилегибочные линии</a>
     <a href="/leveling-embossing/" data-i18n="nav.cat.leveling">Правка и тиснение</a>
     <a href="/welding-automation/" data-i18n="nav.cat.welding">Автоматизация сварки и резки</a>
+    <span class="nav-dd-group" data-i18n="nav.grp.components">Комплектующие</span>
     <a href="/duct-fittings/" data-i18n="nav.cat.fittings">Фасонные изделия и комплектующие</a>
   </div>
 </div>
@@ -284,7 +286,7 @@
 <h3 data-i18n="footer.navigate">Навигация</h3>
 <ul>
 <li><a data-i18n="nav.home" href="/ru/">Главная</a></li>
-<li><a data-i18n="nav.machines" href="/ru/machines">Оборудование</a></li>
+<li><a data-i18n="nav.machines" href="/ru/machines">Продукция</a></li>
 <li><a data-i18n="nav.insights" href="/ru/insights/">Статьи</a></li>
 <li><a data-i18n="nav.about" href="/ru/about">О нас</a></li>
 <li><a data-i18n="nav.why" href="/why-choose-taokron">Почему Taokron</a></li>

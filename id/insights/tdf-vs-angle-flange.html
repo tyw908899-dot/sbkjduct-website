@@ -33,7 +33,7 @@
 <meta content="@taokron" name="twitter:site"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="/site.webmanifest" rel="manifest"/>
-<link href="/assets/css/styles.css?v=56" rel="stylesheet"/>
+<link href="/assets/css/styles.css?v=57" rel="stylesheet"/>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://taokron.com/#author-engineering", "name": "Taokron Engineering Team", "url": "https://taokron.com/about", "description": "The Taokron engineering team: HVAC duct machinery, product specifications and technical guides.", "parentOrganization": {"@id": "https://taokron.com/#org"}, "knowsAbout": ["HVAC duct machinery", "Spiral tubeformer", "TDF flange", "Auto duct production line", "SMACNA", "AS/NZS 4254", "EN 1505", "EN 1506"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://taokron.com/"}, {"@type": "ListItem", "position": 2, "name": "Wawasan", "item": "https://taokron.com/insights/"}, {"@type": "ListItem", "position": 3, "name": "TDF vs Flens Siku", "item": "https://taokron.com/id/insights/tdf-vs-angle-flange"}]}, {"@type": "TechArticle", "headline": "TDF vs Flens Siku: Sambungan Saluran Udara Persegi Panjang Mana?", "author": {"@id": "https://taokron.com/#author-engineering"}, "reviewedBy": {"@type": "Organization", "name": "Taokron QA & Engineering", "url": "https://taokron.com/about", "description": "Taokron quality assurance and engineering team."}, "publisher": {"@id": "https://taokron.com/#org"}, "datePublished": "2026-04-09T00:00:00+10:00", "dateModified": "2026-10-14T00:00:00+10:00", "image": "https://taokron.com/assets/images/tdf-flange.jpg", "mainEntityOfPage": "https://taokron.com/id/insights/tdf-vs-angle-flange", "inLanguage": "id", "about": [{"@type": "Thing", "name": "Flens TDF"}, {"@type": "Thing", "name": "Flens siku"}, {"@type": "Thing", "name": "Sambungan duct persegi"}], "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".article-lead", "h2"]}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Apakah TDF lebih cepat dipasang daripada flens siku?", "acceptedAnswer": {"@type": "Answer", "text": "Ya. TDF dipasang sekitar 3–5× lebih cepat karena flens dibentuk dengan roll langsung pada ujung saluran udara dan tidak ada langkah perakitan flens ke saluran udara yang terpisah. Di lokasi proyek, menyambung dua seksi TDF memerlukan sekitar 60 detik, dibandingkan 3–5 menit untuk flens siku berbaut."}}, {"@type": "Question", "name": "Metode flens mana yang memiliki kelas kebocoran lebih baik?", "acceptedAnswer": {"@type": "Answer", "text": "Keduanya dapat mencapai SMACNA Seal Class A dengan gasket dan sealant yang tepat. TDF cenderung memberikan dudukan yang lebih seragam karena flens menyatu dengan saluran udara; flens siku dapat mengalami celah mikro pada titik las seiring waktu."}}, {"@type": "Question", "name": "Kapan flens siku masih masuk akal?", "acceptedAnswer": {"@type": "Answer", "text": "Untuk saluran udara industri berat dengan tebal dinding di atas 2 mm, saluran pembuangan proses bertekanan tinggi yang batang penguatnya dibaut menembus flens, atau proyek lama yang harus tetap kompatibel dengan saluran udara berflens siku yang sudah ada."}}]}</script>
 <script type="text/javascript">
@@ -60,12 +60,14 @@
 <nav aria-label="Primary" class="site-nav" id="primaryNav">
 <a data-i18n="nav.home" href="/id/">Beranda</a>
 <div class="nav-dd">
-  <a data-i18n="nav.machines" href="/id/machines">Mesin</a><button type="button" class="nav-dd-btn" aria-expanded="false" aria-controls="navLinesMenu" aria-label="Show product lines"><svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></button>
+  <a data-i18n="nav.machines" href="/id/machines">Produk</a><button type="button" class="nav-dd-btn" aria-expanded="false" aria-controls="navLinesMenu" aria-label="Show product lines"><svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></button>
   <div class="nav-dd-menu" id="navLinesMenu">
+    <span class="nav-dd-group" data-i18n="nav.grp.machines">Mesin</span>
     <a href="/id/machines" data-i18n="nav.cat.duct">Mesin saluran udara</a>
     <a href="/roll-forming/" data-i18n="nav.cat.rollforming">Roll forming</a>
     <a href="/leveling-embossing/" data-i18n="nav.cat.leveling">Leveling dan embossing</a>
     <a href="/welding-automation/" data-i18n="nav.cat.welding">Otomasi las dan potong</a>
+    <span class="nav-dd-group" data-i18n="nav.grp.components">Komponen</span>
     <a href="/duct-fittings/" data-i18n="nav.cat.fittings">Fitting dan komponen saluran</a>
   </div>
 </div>
@@ -284,7 +286,7 @@
 <h3 data-i18n="footer.navigate">Navigasi</h3>
 <ul>
 <li><a data-i18n="nav.home" href="/id/">Beranda</a></li>
-<li><a data-i18n="nav.machines" href="/id/machines">Mesin</a></li>
+<li><a data-i18n="nav.machines" href="/id/machines">Produk</a></li>
 <li><a data-i18n="nav.insights" href="/id/insights/">Wawasan</a></li>
 <li><a data-i18n="nav.about" href="/id/about">Tentang</a></li>
 <li><a data-i18n="nav.why" href="/why-choose-taokron">Mengapa Taokron</a></li>

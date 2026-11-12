@@ -5243,7 +5243,9 @@ body.has-hero-dark .site-header:not(.header-scrolled) .site-nav .nav-dd-menu a {
   display: block; padding: 0.62rem 1.15rem; color: #111 !important; opacity: 1;
   font-size: 0.9rem; font-weight: 500; letter-spacing: 0; text-transform: none; white-space: nowrap;
 }
-.site-nav .nav-dd-menu a:first-child { font-weight: 700; }
+.site-nav .nav-dd-menu a:first-child, .site-nav .nav-dd-menu a[data-i18n="nav.cat.duct"] { font-weight: 700; }
+.site-nav .nav-dd-menu .nav-dd-group { display: block; padding: 0.55rem 1.15rem 0.2rem; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #6b7280; }
+.site-nav .nav-dd-menu .nav-dd-group ~ .nav-dd-group { margin-top: 0.35rem; padding-top: 0.7rem; border-top: 1px solid var(--border); }
 .site-nav .nav-dd-menu a::after { display: none; }
 .site-nav .nav-dd-menu a:hover,
 body.has-hero-dark .site-header:not(.header-scrolled) .site-nav .nav-dd-menu a:hover { background: #f3f4f6; color: #000 !important; }
@@ -5263,6 +5265,8 @@ body.has-hero-dark .site-header:not(.header-scrolled) .site-nav .nav-dd-menu a:h
   }
   .site-nav .nav-dd-menu a:hover { background: none; }
   [dir="rtl"] .nav-dd-menu { padding: 0 0.85rem 0 0; }
+  .site-nav .nav-dd-menu .nav-dd-group { padding: 0.45rem 0 0.1rem; }
+  .site-nav .nav-dd-menu .nav-dd-group ~ .nav-dd-group { margin-top: 0.3rem; padding-top: 0.5rem; }
 }
 
 /* ---- Homepage: five product lines block (2026-11-11) ---- */
@@ -5348,3 +5352,9 @@ body.has-hero-dark .site-header:not(.header-scrolled) .site-nav .nav-dd-menu a:h
   .range-card--lead .range-visual { flex: 1 1 auto; aspect-ratio: auto; min-height: 300px; }
   .range-card--lead .range-body { flex: 0 0 auto; }
 }
+
+/* Products page: components group (2026-11-12) */
+.products-group-divider { background: #0a3a5c; color: #fff; padding: 1.4rem 0 1.2rem; }
+.products-group-label { margin: 0; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #f6c343; }
+.products-group-note { margin: 0.3rem 0 0; font-size: 1rem; color: #fff; opacity: 0.92; }
+.line-jump li.line-jump-sep { border-inline-start: 2px solid var(--border); padding-inline-start: 0.6rem; }

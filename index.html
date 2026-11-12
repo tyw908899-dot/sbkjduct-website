@@ -181,7 +181,7 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <link rel="manifest" href="/site.webmanifest" />
   <script>document.documentElement.classList.add("js")</script>
-  <link rel="stylesheet" href="assets/css/styles.css?v=56" />
+  <link rel="stylesheet" href="assets/css/styles.css?v=57" />
   <meta property="og:site_name" content="Taokron" />
   <meta property="og:locale" content="en_US" />
   <meta name="twitter:site" content="@taokron" />
@@ -211,12 +211,14 @@
         <nav id="primaryNav" class="site-nav" aria-label="Primary">
           <a href="./" class="nav-current" data-i18n="nav.home">Home</a>
           <div class="nav-dd">
-            <a href="machines" data-i18n="nav.machines">Machines</a><button type="button" class="nav-dd-btn" aria-expanded="false" aria-controls="navLinesMenu" aria-label="Show product lines"><svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></button>
+            <a href="machines" data-i18n="nav.machines">Products</a><button type="button" class="nav-dd-btn" aria-expanded="false" aria-controls="navLinesMenu" aria-label="Show product lines"><svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></button>
             <div class="nav-dd-menu" id="navLinesMenu">
-              <a href="machines#duct-machines" data-i18n="nav.cat.duct">Duct Machines</a>
+              <span class="nav-dd-group" data-i18n="nav.grp.machines">Machines</span>
+    <a href="machines#duct-machines" data-i18n="nav.cat.duct">Duct Machines</a>
               <a href="roll-forming/" data-i18n="nav.cat.rollforming">Roll Forming</a>
               <a href="leveling-embossing/" data-i18n="nav.cat.leveling">Leveling &amp; Embossing</a>
               <a href="welding-automation/" data-i18n="nav.cat.welding">Welding &amp; Cutting Automation</a>
+              <span class="nav-dd-group" data-i18n="nav.grp.components">Components</span>
               <a href="duct-fittings/" data-i18n="nav.cat.fittings">Duct Fittings &amp; Components</a>
             </div>
           </div>
@@ -332,7 +334,7 @@
           <a class="range-card line-card" href="roll-forming/">
             <div class="range-visual"><picture><source type="image/webp" srcset="assets/images/roll-forming/rf-roof-sheet-1.webp?v=20261111"><img src="assets/images/roll-forming/rf-roof-sheet-1.jpg?v=20261111" alt="Roof sheet roll forming machine" width="970" height="678" loading="lazy" decoding="async"></picture></div>
             <div class="range-body">
-              <span class="range-tag" data-i18n="home.range.partner.tag">Also in our range</span>
+              <span class="range-tag" data-i18n="nav.grp.machines">Machines</span>
               <h3 data-i18n="nav.cat.rollforming">Roll Forming</h3>
               <p data-i18n="home.range.rf.desc">Roof sheet, glazed tile, floor deck, purlins, studs, gutters, downpipes and racking. Rolls made to your profile drawing.</p>
               <span class="line-link" data-i18n="common.explore">Explore the line →</span>
@@ -341,7 +343,7 @@
           <a class="range-card line-card" href="leveling-embossing/">
             <div class="range-visual"><picture><source type="image/webp" srcset="assets/images/leveling-embossing/tk-lev-6high-1.webp?v=20261111c"><img src="assets/images/leveling-embossing/tk-lev-6high-1.jpg?v=20261111c" alt="6-high precision sheet leveler" width="800" height="600" loading="lazy" decoding="async"></picture></div>
             <div class="range-body">
-              <span class="range-tag" data-i18n="home.range.partner.tag">Also in our range</span>
+              <span class="range-tag" data-i18n="nav.grp.machines">Machines</span>
               <h3 data-i18n="nav.cat.leveling">Leveling &amp; Embossing</h3>
               <p data-i18n="home.range.lev.desc">Sheet, part and plate levelers, checker plate and decorative embossing, embossing lines and cut-to-length lines.</p>
               <span class="line-link" data-i18n="common.explore">Explore the line →</span>
@@ -350,7 +352,7 @@
           <a class="range-card line-card" href="welding-automation/">
             <div class="range-visual"><picture><source type="image/webp" srcset="assets/images/welding-automation/tk-weld-elbow-sheet-1.webp?v=20261111"><img src="assets/images/welding-automation/tk-weld-elbow-sheet-1.jpg?v=20261111" alt="Segmented elbow welding machine" width="1000" height="750" loading="lazy" decoding="async"></picture></div>
             <div class="range-body">
-              <span class="range-tag" data-i18n="home.range.partner.tag">Also in our range</span>
+              <span class="range-tag" data-i18n="nav.grp.machines">Machines</span>
               <h3 data-i18n="nav.cat.welding">Welding &amp; Cutting Automation</h3>
               <p data-i18n="home.range.weld.desc">Seam, flange and elbow welders, robot welding cells, plate rolling and laser cutting for fabrication shops.</p>
               <span class="line-link" data-i18n="common.explore">Explore the line →</span>
@@ -359,7 +361,7 @@
           <a class="range-card line-card" href="duct-fittings/">
             <div class="range-visual"><picture><source type="image/webp" srcset="assets/images/duct-fittings/tk-fit-hub-1.webp?v=20261111"><img src="assets/images/duct-fittings/tk-fit-hub-1.jpg?v=20261111" alt="Galvanised round duct fittings" width="567" height="425" loading="lazy" decoding="async"></picture></div>
             <div class="range-body">
-              <span class="range-tag" data-i18n="home.range.partner.tag">Also in our range</span>
+              <span class="range-tag" data-i18n="nav.grp.components">Components</span>
               <h3 data-i18n="nav.cat.fittings">Duct Fittings &amp; Components</h3>
               <p data-i18n="home.range.fit.desc">Spiral duct, bends, reducers, tees, dampers and silencers, plus TDF corners, cleats and sealant. Quoted from your take-off.</p>
               <span class="line-link" data-i18n="common.explore">Explore the line →</span>
@@ -909,7 +911,7 @@
       <div>
         <h3 data-i18n="footer.navigate">Navigate</h3>
         <ul>
-          <li><a href="machines" data-i18n="nav.machines">Machines</a></li>
+          <li><a href="machines" data-i18n="nav.machines">Products</a></li>
           <li><a href="roll-forming/">Roll forming machines</a></li>
           <li><a href="leveling-embossing/">Leveling and embossing machines</a></li>
           <li><a href="duct-fittings/">Duct fittings and spiral duct</a></li>
@@ -973,7 +975,7 @@
     });
   </script>
   <script src="assets/js/main.js?v=19"></script>
-  <script src="assets/js/i18n.js?v=110"></script>
+  <script src="assets/js/i18n.js?v=111"></script>
   <script src="assets/js/chatbot.js"></script>
 </body>
 </html>

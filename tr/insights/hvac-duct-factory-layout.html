@@ -33,7 +33,7 @@
 <meta content="@taokron" name="twitter:site"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="/site.webmanifest" rel="manifest"/>
-<link href="/assets/css/styles.css?v=56" rel="stylesheet"/>
+<link href="/assets/css/styles.css?v=57" rel="stylesheet"/>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://taokron.com/#author-engineering", "name": "Taokron Engineering Team", "url": "https://taokron.com/about", "description": "Taokron senior engineers with 30+ years of combined experience in HVAC ductwork machinery design, commissioning and field service across 100+ countries.", "parentOrganization": {"@id": "https://taokron.com/#org"}, "knowsAbout": ["HVAC duct machinery", "Spiral tubeformer", "TDF flange", "Auto duct production line", "SMACNA", "AS/NZS 4254", "EN 1505", "EN 1506"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://taokron.com/"}, {"@type": "ListItem", "position": 2, "name": "Rehberler", "item": "https://taokron.com/insights/"}, {"@type": "ListItem", "position": 3, "name": "HVAC Kanal Fabrikası Yerleşimi", "item": "https://taokron.com/tr/insights/hvac-duct-factory-layout"}]}, {"@type": "TechArticle", "headline": "HVAC Kanal Fabrikası Yerleşimi: Kat Planı, Altyapı ve Malzeme Akışı", "author": {"@id": "https://taokron.com/#author-engineering"}, "reviewedBy": {"@type": "Organization", "name": "Taokron QA & Engineering", "url": "https://taokron.com/about", "description": "Taokron quality assurance and engineering team."}, "publisher": {"@id": "https://taokron.com/#org"}, "datePublished": "2026-04-09T00:00:00+10:00", "dateModified": "2026-04-09T00:00:00+10:00", "image": "https://taokron.com/assets/images/sbal-v.jpg", "mainEntityOfPage": "https://taokron.com/tr/insights/hvac-duct-factory-layout", "inLanguage": "tr", "about": [{"@type": "Thing", "name": "HVAC fabrika yerleşimi"}, {"@type": "Thing", "name": "Atölye planlaması"}, {"@type": "Thing", "name": "Malzeme akışı"}], "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".article-lead", "h2"]}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "SBAL-V gerçekte ne kadar zemin alanı gerektirir?", "acceptedAnswer": {"@type": "Answer", "text": "SBAL-V makinesinin kendisi yaklaşık 14,5 m uzunluğunda ve 5 m genişliğindedir. Taokron, her iki uzun kenarda 1,5 m bakım erişimine ve yükleme ucunda küçük bir operatör istasyonuna yer açmak için 30 × 8 m boş bir alan önerir. Bobinlerin tavan vinciyle güvenle yüklenebilmesi için en az 4,5 m boş tavan yüksekliği gerekir."}}, {"@type": "Question", "name": "Mevcut bir atölyeye SBAL hattı kurabilir miyim?", "acceptedAnswer": {"@type": "Answer", "text": "Evet, bir SBAL hattı genellikle mevcut bir sac işleme atölyesine kurulabilir. Başlıca kısıtlar zemin düzgünlüğü (en fazla 5 mm/m), bobin taşıma için 4,5 m boş tavan yüksekliği ve PLC panosuna 20 m mesafede 380 V üç fazlı besleme erişimidir."}}, {"@type": "Question", "name": "SBAL-V ne kadar elektrik çeker?", "acceptedAnswer": {"@type": "Answer", "text": "SBAL-V yaklaşık 40 kW kurulu güce sahiptir, ancak malzeme kalınlığına ve dikiş tipine bağlı olarak normal şekillendirme sırasında yalnızca yaklaşık 25 kW çeker. Aynı panoda SBAL-V'in yanı sıra bir spiral hat, bir plazma kesici ve aydınlatmayı rahatça karşılamak için 80 kW'lık bir ana besleme planlayın."}}, {"@type": "Question", "name": "Operatör ve makine arasındaki doğru oran nedir?", "acceptedAnswer": {"@type": "Answer", "text": "Taokron, SBAL veya SBTF hattı başına iki operatör önerir: biri yükleme ucunda, biri çıkışta; ayrıca fittingler, paketleme ve kalite için ortak destek personeli. Günde 600 m² üreten bir atölye, tüm istasyonlarda genellikle vardiya başına 6-7 kişiyle çalışır."}}, {"@type": "Question", "name": "Yerleşim uzun vadeli güvenliği nasıl etkiler?", "acceptedAnswer": {"@type": "Answer", "text": "En büyük tek güvenlik etkeni, forkliftleri şekillendirme alanının dışında tutmaktır. Bir duvar boyunca özel bir lojistik koridoru planlayın, zemin çizgileriyle işaretleyin ve tüm bobin ve bitmiş kanal hareketi için kullanın. Şekillendirme başlıklarında uygun korumalarla ve hat boyunca bir acil durdurma ağıyla birlikte bu, güvenli bir yerleşimin temelidir. Kendi sahanız için EN ISO 13849'un koruma ve acil durdurma gerekliliklerini kontrol edin."}}]}]}</script>
 <script type="text/javascript">
     (function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
@@ -59,12 +59,14 @@
 <nav aria-label="Primary" class="site-nav" id="primaryNav">
 <a data-i18n="nav.home" href="/tr/">Ana Sayfa</a>
 <div class="nav-dd">
-  <a data-i18n="nav.machines" href="/tr/machines">Makineler</a><button type="button" class="nav-dd-btn" aria-expanded="false" aria-controls="navLinesMenu" aria-label="Show product lines"><svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></button>
+  <a data-i18n="nav.machines" href="/tr/machines">Ürünler</a><button type="button" class="nav-dd-btn" aria-expanded="false" aria-controls="navLinesMenu" aria-label="Show product lines"><svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></button>
   <div class="nav-dd-menu" id="navLinesMenu">
+    <span class="nav-dd-group" data-i18n="nav.grp.machines">Makineler</span>
     <a href="/tr/machines" data-i18n="nav.cat.duct">Kanal makineleri</a>
     <a href="/roll-forming/" data-i18n="nav.cat.rollforming">Rulo şekillendirme</a>
     <a href="/leveling-embossing/" data-i18n="nav.cat.leveling">Düzeltme ve kabartma</a>
     <a href="/welding-automation/" data-i18n="nav.cat.welding">Kaynak ve kesim otomasyonu</a>
+    <span class="nav-dd-group" data-i18n="nav.grp.components">Bileşenler</span>
     <a href="/duct-fittings/" data-i18n="nav.cat.fittings">Kanal bağlantı parçaları ve bileşenleri</a>
   </div>
 </div>
@@ -285,7 +287,7 @@
 <h3 data-i18n="footer.navigate">Gezinti</h3>
 <ul>
 <li><a data-i18n="nav.home" href="/tr/">Ana Sayfa</a></li>
-<li><a data-i18n="nav.machines" href="/tr/machines">Makineler</a></li>
+<li><a data-i18n="nav.machines" href="/tr/machines">Ürünler</a></li>
 <li><a data-i18n="nav.insights" href="/tr/insights/">İçgörüler</a></li>
 <li><a data-i18n="nav.about" href="/tr/about">Hakkımızda</a></li>
 <li><a data-i18n="nav.why" href="/why-choose-taokron">Neden Taokron</a></li>
