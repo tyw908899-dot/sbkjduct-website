@@ -5369,3 +5369,8 @@ body.has-hero-dark .site-header:not(.header-scrolled) .site-nav .nav-dd-menu a:h
 @media (max-width: 900px) { .scroll-indicator { display: none !important; } }
 .section-header h2 { font-size: clamp(1.85rem, 3.3vw, 2.85rem); line-height: 1.1; max-width: 60rem; text-wrap: balance; }
 .about-seo h2 { font-size: clamp(1.85rem, 3vw, 2.6rem); line-height: 1.12; text-wrap: balance; }
+@media (max-width: 600px) {
+  .cards-grid.cards-3:has(> a.card-link) { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 12px !important; }
+  .cards-grid.cards-3:has(> a.card-link) .card-link h3 { font-size: 0.95rem; }
+  .cards-grid.cards-3:has(> a.card-link) .card-link p { font-size: 0.68rem; }
+}
