@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="theme-color" content="#000000" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Duct Sheet Weight and Spiral Output Calculator | Taokron</title>
+  <meta name="description" content="Free duct calculator: rectangular duct sheet area and weight in galvanized, stainless or aluminium, and spiral duct output per hour and per shift from strip speed." />
+  <link rel="canonical" href="https://taokron.com/tools/duct-calculator" />
+  <link rel="alternate" hreflang="en" href="https://taokron.com/tools/duct-calculator" />
+  <link rel="alternate" hreflang="x-default" href="https://taokron.com/tools/duct-calculator" />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <meta name="author" content="Taokron" />
+  <meta name="geo.region" content="AU-VIC" />
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="stylesheet" href="../assets/css/styles.css?v=59" />
+  <meta property="og:site_name" content="Taokron" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Duct sheet weight and spiral output calculator" />
+  <meta property="og:description" content="Free duct calculator: rectangular duct sheet area and weight in galvanized, stainless or aluminium, and spiral duct output per hour and per shift from strip speed." />
+  <meta property="og:url" content="https://taokron.com/tools/duct-calculator" />
+  <meta property="og:image" content="https://taokron.com/assets/images/sbtf-1602.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@taokron" />
+  <meta name="twitter:title" content="Duct sheet weight and spiral output calculator" />
+  <meta name="twitter:description" content="Free duct calculator: rectangular duct sheet area and weight in galvanized, stainless or aluminium, and spiral duct output per hour and per shift from strip speed." />
+  <meta name="twitter:image" content="https://taokron.com/assets/images/sbtf-1602.jpg" />
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "WebApplication", "@id": "https://taokron.com/tools/duct-calculator#app", "name": "Duct sheet weight and spiral output calculator", "url": "https://taokron.com/tools/duct-calculator", "description": "Calculates rectangular duct sheet area and weight (galvanized steel 7.85, stainless 7.93, aluminium 2.70 g/cm3) per piece and per order, and spiral duct output in metres per hour and per shift from diameter, strip width and strip feed speed.", "applicationCategory": "BusinessApplication", "applicationSubCategory": "HVAC ductwork calculator", "operatingSystem": "Any (runs in the browser)", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "inLanguage": "en", "featureList": ["Rectangular duct flat blank size, sheet area and weight", "Weight per piece and for N pieces", "Spiral duct output per minute, hour and shift", "Helix geometry from strip width and diameter"], "publisher": {"@id": "https://taokron.com/#org"}, "isPartOf": {"@id": "https://taokron.com/#website"}}
+  </script>
+  <style>
+  /* Free tools pages (tools/*.html). Graphite / black / white / grey only. */
+  .tool-page { --tool-ink: #16202B; --tool-panel: #f5f6f7; --tool-line: rgba(0,0,0,0.12); }
+  .tool-page .page-hero { padding-bottom: 1.5rem; }
+  .tool-page .page-lead { max-width: 46rem; }
+  .tool-jump { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; margin-top: 1.25rem; font-size: 0.9rem; }
+  .tool-jump a { color: var(--tool-ink); text-decoration: underline; text-underline-offset: 3px; }
+  .tool-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; align-items: start; }
+  .tool-card { border: 1px solid var(--tool-line); border-radius: 14px; padding: 1.6rem 1.6rem 1.4rem; background: #fff; scroll-margin-top: 96px; }
+  .tool-card h2 { font-size: clamp(1.3rem, 2vw, 1.6rem); line-height: 1.2; margin: 0.35rem 0 0.4rem; }
+  .tool-card > p { margin: 0 0 1.1rem; color: var(--text-muted); font-size: 0.95rem; }
+  .tool-step { font-size: 0.72rem; letter-spacing: 0.22em; text-transform: uppercase; font-weight: 600; color: var(--text-dim); margin: 0; }
+  .tool-inputs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.9rem 1rem; }
+  .tool-field { display: flex; flex-direction: column; justify-content: flex-end; gap: 0.35rem; min-width: 0; }
+  .tool-field--wide { grid-column: 1 / -1; }
+  @media (min-width: 521px) { .tool-field--dwide { grid-column: 1 / -1; } }
+  @media (max-width: 520px) { .tool-field--mwide { grid-column: 1 / -1; } }
+  .tool-field label { font-size: 0.82rem; font-weight: 600; color: var(--tool-ink); letter-spacing: 0; text-transform: none; }
+  .tool-field input, .tool-field select {
+    width: 100%; min-width: 0; padding: 0.65rem 0.75rem; font: inherit; font-size: 1rem; color: var(--tool-ink);
+    background: #fff; border: 1px solid rgba(0,0,0,0.28); border-radius: 8px; box-shadow: none;
+  }
+  .tool-field input:focus, .tool-field select:focus { outline: 2px solid var(--tool-ink); outline-offset: 1px; }
+  .tool-hint { font-size: 0.78rem; line-height: 1.45; color: var(--text-dim); margin: 0; }
+  .tool-hint a { color: var(--tool-ink); text-decoration: underline; text-underline-offset: 2px; }
+  .tool-results { margin-top: 1.3rem; background: var(--tool-panel); border-radius: 10px; padding: 1.1rem 1.2rem; }
+  .tool-results h3 { font-family: var(--font-body); font-size: 0.72rem; letter-spacing: 0.22em; text-transform: uppercase; font-weight: 600; color: var(--text-dim); margin: 0 0 0.75rem; }
+  .tool-results dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.9rem 1rem; margin: 0; }
+  .tool-results dl > div { min-width: 0; }
+  .tool-results dt { font-size: 0.78rem; color: var(--text-muted); margin: 0 0 0.15rem; }
+  .tool-results dd { margin: 0; font-size: 1.35rem; font-weight: 600; color: var(--tool-ink); line-height: 1.2; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+  .tool-results dd small { font-size: 0.8rem; font-weight: 500; color: var(--text-muted); }
+  .tool-results .tool-note { margin: 0.85rem 0 0; font-size: 0.8rem; line-height: 1.45; color: var(--text-muted); }
+  .tool-howto { margin-top: 1rem; font-size: 0.85rem; color: var(--text-muted); }
+  .tool-howto summary { cursor: pointer; font-weight: 600; color: var(--tool-ink); }
+  .tool-howto p, .tool-howto ul { margin: 0.6rem 0 0; line-height: 1.55; }
+  .tool-howto code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 0.82rem; background: var(--tool-panel); padding: 0.1rem 0.35rem; border-radius: 4px; overflow-wrap: anywhere; }
+  .tool-cta { margin-top: 2rem; scroll-margin-top: 96px; }
+  .tool-cta .catalogue-box { background: var(--tool-panel); }
+  .tool-cta-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1rem; }
+  .tool-cta-actions .btn { padding: 1rem 1.6rem; }
+  .tool-summary { margin: 0.9rem 0 0; padding: 0.8rem 0.95rem; border-left: 2px solid var(--tool-ink); background: #fff; font-size: 0.82rem; line-height: 1.5; color: var(--tool-ink); white-space: pre-line; overflow-wrap: anywhere; }
+  .tool-page .form-field:has(:required) label::after { color: var(--text-dim); }
+  .tool-page .catalogue-form .form-field input,
+  .tool-page .catalogue-form .form-field textarea { width: 100%; }
+  .tool-related ul { margin-top: 1rem; }
+  /* Checklist */
+  .check-list { list-style: none; margin: 0; padding: 0; counter-reset: chk; }
+  .check-item { counter-increment: chk; border-top: 1px solid var(--tool-line); padding: 1.15rem 0; display: grid; grid-template-columns: 2.2rem minmax(0, 1fr); gap: 0 0.9rem; }
+  .check-item:last-child { border-bottom: 1px solid var(--tool-line); }
+  .check-item::before { content: counter(chk, decimal-leading-zero); font-size: 0.8rem; font-weight: 600; letter-spacing: 0.08em; color: var(--text-dim); padding-top: 0.2rem; }
+  .check-item h3 { font-family: var(--font-body); font-size: 1.05rem; font-weight: 600; margin: 0 0 0.35rem; color: var(--tool-ink); }
+  .check-item p { margin: 0 0 0.6rem; font-size: 0.92rem; line-height: 1.55; color: var(--text-muted); }
+  .check-item label.check-done { display: inline-flex; align-items: center; gap: 0.5rem; font-size: 0.85rem; color: var(--tool-ink); cursor: pointer; margin-top: 0.15rem; }
+  .check-item input[type="checkbox"] { width: 1.05rem; height: 1.05rem; accent-color: #16202B; }
+  .check-item input[type="text"] { width: 100%; padding: 0.6rem 0.75rem; font: inherit; font-size: 0.95rem; border: 1px solid rgba(0,0,0,0.28); border-radius: 8px; background: #fff; color: var(--tool-ink); }
+  .check-item input[type="text"]:focus { outline: 2px solid var(--tool-ink); outline-offset: 1px; }
+  .check-lines { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.25rem; }
+  .check-line { border: 1px solid var(--tool-line); border-radius: 12px; padding: 1.1rem 1.2rem; background: #fff; }
+  .check-line h3 { font-family: var(--font-body); font-size: 1rem; font-weight: 600; margin: 0 0 0.5rem; }
+  .check-line ul { margin: 0; padding-left: 1.1rem; font-size: 0.9rem; line-height: 1.55; color: var(--text-muted); }
+  .check-line ul li + li { margin-top: 0.3rem; }
+  .check-line a { color: var(--tool-ink); }
+  .check-progress { font-size: 0.85rem; color: var(--text-muted); margin-top: 0.75rem; }
+  @media (max-width: 900px) {
+    .tool-grid { grid-template-columns: 1fr; }
+    .check-lines { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 520px) {
+    .tool-card { padding: 1.2rem 1.05rem 1.1rem; }
+    .tool-inputs { gap: 0.8rem 0.7rem; }
+    .tool-results dd { font-size: 1.15rem; }
+    .tool-cta-actions .btn { width: 100%; }
+    .check-item { grid-template-columns: 1.8rem minmax(0, 1fr); gap: 0 0.6rem; }
+  }
+  </style>
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window, document, "clarity", "script", "x4n6j0p80n");
+  </script>
+</head>
+<body class="site-body">
+  <a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+    <div class="shell">
+      <div class="site-header-inner">
+        <a href="../" class="logo">
+          <img src="../assets/images/logo.svg" alt="Taokron" class="logo-img" width="129" height="48" decoding="async">
+          <span class="logo-text">
+            <span class="logo-title">Taokron</span>
+            <span class="logo-subtitle">Group</span>
+          </span>
+        </a>
+        <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="primaryNav">
+          <span></span><span></span><span></span>
+        </button>
+        <nav id="primaryNav" class="site-nav" aria-label="Primary">
+          <a href="../" data-i18n="nav.home">Home</a>
+          <div class="nav-dd">
+            <a href="../machines" data-i18n="nav.machines">Products</a><button type="button" class="nav-dd-btn" aria-expanded="false" aria-controls="navLinesMenu" aria-label="Show product lines"><svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></button>
+            <div class="nav-dd-menu" id="navLinesMenu">
+              <span class="nav-dd-group" data-i18n="nav.grp.machines">Machines</span>
+    <a href="../machines#duct-machines" data-i18n="nav.cat.duct">Duct Machines</a>
+              <a href="../roll-forming/" data-i18n="nav.cat.rollforming">Roll Forming</a>
+              <a href="../leveling-embossing/" data-i18n="nav.cat.leveling">Leveling &amp; Embossing</a>
+              <a href="../welding-automation/" data-i18n="nav.cat.welding">Welding &amp; Cutting Automation</a>
+              <span class="nav-dd-group" data-i18n="nav.grp.components">Components</span>
+              <a href="../duct-fittings/" data-i18n="nav.cat.fittings">Duct Fittings &amp; Components</a>
+            </div>
+          </div>
+          <a href="../insights/" data-i18n="nav.insights">Insights</a>
+          <a href="../about" data-i18n="nav.about">About</a>
+          <a href="../contact" class="nav-cta" data-i18n="nav.contact">Get a quote</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="tool-page">
+    <nav class="breadcrumbs-wrap"><div class="shell"><nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="../" data-i18n="nav.home">Home</a></li><li><span>Free tools</span></li><li aria-current="page"><span>Duct calculator</span></li></ol></nav></div></nav>
+    <section class="section page-hero">
+      <div class="shell">
+        <div class="content-narrow">
+          <p class="eyebrow">Free tool</p>
+          <h1 class="page-title">Duct sheet weight and spiral output calculator</h1>
+          <p class="page-lead">Work out how much sheet and steel a rectangular duct job takes, and how many metres of spiral duct a tubeformer makes per shift. Everything runs in your browser. When the numbers look right, send them to us and an engineer sizes a line to them.</p>
+          <p class="tool-jump"><a href="#rect">Rectangular duct sheet and weight</a><a href="#spiral">Spiral duct output</a><a href="#send">Send your numbers</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:1rem">
+      <div class="shell">
+        <div class="tool-grid">
+
+          <!-- a) Rectangular duct -->
+          <form class="tool-card" id="rect" onsubmit="return false" aria-labelledby="rect-h">
+            <p class="tool-step">Calculator 1</p>
+            <h2 id="rect-h">Rectangular duct sheet area and weight</h2>
+            <p>Flat blank size, sheet area and weight per piece and for the whole order.</p>
+            <div class="tool-inputs">
+              <div class="tool-field">
+                <label for="r-w">Width (mm)</label>
+                <input id="r-w" type="number" inputmode="decimal" min="1" step="1" value="500">
+              </div>
+              <div class="tool-field">
+                <label for="r-h">Height (mm)</label>
+                <input id="r-h" type="number" inputmode="decimal" min="1" step="1" value="300">
+              </div>
+              <div class="tool-field">
+                <label for="r-l">Length (m)</label>
+                <input id="r-l" type="number" inputmode="decimal" min="0.01" step="0.01" value="1.2">
+              </div>
+              <div class="tool-field">
+                <label for="r-t">Thickness (mm)</label>
+                <input id="r-t" type="number" inputmode="decimal" min="0.1" step="0.1" value="0.8">
+              </div>
+              <div class="tool-field tool-field--mwide">
+                <label for="r-mat">Material</label>
+                <select id="r-mat">
+                  <option value="7.85" data-name="galvanized steel">Galvanized steel</option>
+                  <option value="7.93" data-name="stainless steel">Stainless steel</option>
+                  <option value="2.70" data-name="aluminium">Aluminium</option>
+                </select>
+              </div>
+              <div class="tool-field">
+                <label for="r-a">Allowance (mm per edge)</label>
+                <input id="r-a" type="number" inputmode="decimal" min="0" step="1" value="50">
+              </div>
+              <div class="tool-field tool-field--dwide">
+                <label for="r-n">Number of pieces</label>
+                <input id="r-n" type="number" inputmode="numeric" min="1" step="1" value="100">
+              </div>
+              <p class="tool-hint tool-field--wide">Density used: galvanized steel 7.85, stainless steel 7.93, aluminium 2.70 g/cm&sup3;. The allowance is added to all four edges of the flat blank (two seam edges, two flange ends) to cover the seam and the flange.</p>
+            </div>
+            <div class="tool-results" aria-live="polite">
+              <h3>Result</h3>
+              <dl>
+                <div><dt>Sheet per piece</dt><dd><span id="r-out-area1">&ndash;</span> <small>m&sup2;</small></dd></div>
+                <div><dt>Weight per piece</dt><dd><span id="r-out-kg1">&ndash;</span> <small>kg</small></dd></div>
+                <div><dt>Sheet, <span id="r-out-nlabel">100</span> pieces</dt><dd><span id="r-out-areaN">&ndash;</span> <small>m&sup2;</small></dd></div>
+                <div><dt>Weight, <span id="r-out-nlabel2">100</span> pieces</dt><dd><span id="r-out-kgN">&ndash;</span> <small>kg</small></dd></div>
+              </dl>
+              <p class="tool-note">Flat blank <span id="r-out-blank">&ndash;</span>. Finished duct surface <span id="r-out-surf">&ndash;</span> m&sup2; per piece, before allowances.</p>
+            </div>
+            <details class="tool-howto">
+              <summary>How we calculate</summary>
+              <p>The flat blank is the duct girth plus the allowance on both seam edges, by the duct length plus the allowance on both flange ends:</p>
+              <p><code>blank = (2&times;(W + H) + 2a) &times; (L + 2a)</code></p>
+              <p><code>weight (kg) = sheet (m&sup2;) &times; thickness (mm) &times; density (g/cm&sup3;)</code></p>
+              <p>Allowance <em>a</em> depends on the seam (Pittsburgh, snaplock) and the flange (TDF, TDC). Change it to match your shop standard. Offcuts and coil-end scrap are not included.</p>
+            </details>
+          </form>
+
+          <!-- b) Spiral duct output -->
+          <form class="tool-card" id="spiral" onsubmit="return false" aria-labelledby="spiral-h">
+            <p class="tool-step">Calculator 2</p>
+            <h2 id="spiral-h">Spiral duct output</h2>
+            <p>Metres of finished spiral duct per hour and per shift, from the strip feed speed.</p>
+            <div class="tool-inputs">
+              <div class="tool-field">
+                <label for="s-d">Duct diameter (mm)</label>
+                <input id="s-d" type="number" inputmode="decimal" min="1" step="1" value="300">
+              </div>
+              <div class="tool-field">
+                <label for="s-w">Strip width (mm)</label>
+                <input id="s-w" type="number" inputmode="decimal" min="1" step="1" value="137">
+              </div>
+              <div class="tool-field">
+                <label for="s-v">Strip feed speed (m/min)</label>
+                <input id="s-v" type="number" inputmode="decimal" min="0.1" step="0.5" value="60">
+              </div>
+              <div class="tool-field">
+                <label for="s-h">Hours per shift</label>
+                <input id="s-h" type="number" inputmode="decimal" min="0.5" step="0.5" value="8">
+              </div>
+              <div class="tool-field">
+                <label for="s-s">Lock seam width (mm)</label>
+                <input id="s-s" type="number" inputmode="decimal" min="0" step="1" value="0">
+              </div>
+              <div class="tool-field">
+                <label for="s-u">Running time (%)</label>
+                <input id="s-u" type="number" inputmode="decimal" min="1" max="100" step="5" value="100">
+              </div>
+              <p class="tool-hint tool-field--wide">SBTF-1602 reference (from the <a href="../product/sbtf-1602">product page</a>): strip speed up to 60 m/min depending on material; strip width 137 mm for 0.4&ndash;1.0 mm and 140 mm for 1.1&ndash;1.3 mm; diameter &Phi;80&ndash;&Phi;1600 mm. Lock seam width is the part of the strip used up in the seam; with lock seam 0 and running time 100% the result is the theoretical maximum. Lower the running time for coil changes, head changes and breaks. Enter your own figures to get a planning number.</p>
+            </div>
+            <div class="tool-results" aria-live="polite">
+              <h3>Result</h3>
+              <dl>
+                <div><dt>Duct speed</dt><dd><span id="s-out-mmin">&ndash;</span> <small>m/min</small></dd></div>
+                <div><dt>Per hour</dt><dd><span id="s-out-mh">&ndash;</span> <small>m</small></dd></div>
+                <div><dt>Per shift</dt><dd><span id="s-out-shift">&ndash;</span> <small>m</small></dd></div>
+                <div><dt>Duct surface per shift</dt><dd><span id="s-out-area">&ndash;</span> <small>m&sup2;</small></dd></div>
+              </dl>
+              <p class="tool-note" id="s-out-note">Strip angle to the circumference <span id="s-out-angle">&ndash;</span>&deg;, duct advance <span id="s-out-pitch">&ndash;</span> mm per turn.</p>
+              <p class="tool-note" id="s-range" hidden>This diameter is outside the SBTF-1602 range (&Phi;80&ndash;&Phi;1600 mm). The <a href="../product/sbtf-2020">SBTF-2020</a> covers &Phi;80&ndash;&Phi;2500 mm. Send us the size and we will confirm the machine.</p>
+            </div>
+            <details class="tool-howto" open>
+              <summary>How we calculate</summary>
+              <p>Unrolled, one turn of the tube is a strip of length &radic;((&pi;D)&sup2; + p&sup2;) and effective width w<sub>e</sub> = strip width &minus; seam. Its area equals the tube surface per turn, &pi;D &times; p, so the tube advances p = w<sub>e</sub> / cos&thinsp;&alpha; per turn, where sin&thinsp;&alpha; = w<sub>e</sub> / (&pi;D). Feeding strip at speed v, the duct comes out at:</p>
+              <p><code>duct speed = v &times; w<sub>e</sub> / (&pi; &times; D)</code></p>
+              <p><code>metres per shift = duct speed &times; 60 &times; hours &times; running time %</code></p>
+              <p>Example: &Phi;300 mm, 137 mm strip, 60 m/min gives 60 &times; 0.137 / (&pi; &times; 0.300) = 8.72 m/min of duct.</p>
+            </details>
+          </form>
+        </div>
+
+        <!-- CTA: send the numbers -->
+        <div class="tool-cta" id="send">
+          <div class="catalogue-box product-quote-box">
+            <div class="catalogue-copy">
+              <p class="eyebrow">Next step</p>
+              <h2>Want a line sized to this output?</h2>
+              <p>Send these numbers and we reply within 12 hours.</p>
+              <p class="tool-summary" id="calcSummary">&ndash;</p>
+              <div class="tool-cta-actions">
+                <a id="calcWa" class="btn btn-primary" href="https://wa.me/61435074994" target="_blank" rel="noopener" data-wa="tool-duct-calculator">Send on WhatsApp</a>
+              </div>
+              <p class="catalogue-note" style="margin-top:0.9rem">WhatsApp +61 435 074 994 &middot; sales@taokron.com</p>
+            </div>
+            <form class="catalogue-form product-quote-form" id="calcForm" action="https://formsubmit.co/sales@sbkjduct.com" method="POST">
+              <input type="hidden" name="_subject" value="Duct calculator: line sizing request (taokron.com)" />
+              <input type="hidden" name="_template" value="table" />
+              <input type="hidden" name="_captcha" value="false" />
+              <input type="hidden" name="_next" id="calcNext" value="https://taokron.com/tools/duct-calculator?sent=1" />
+              <input type="hidden" name="_autoresponse" value="Hi, thank you for sending your duct calculator numbers to Taokron. A Taokron engineer will reply within 12 hours with a machine configuration, budget and lead time sized to that output. Questions before then: sales@taokron.com or WhatsApp +61 435 074 994. Ryan Tao, Taokron" />
+              <input type="hidden" name="Page" value="Tool: duct calculator" />
+              <input type="hidden" name="Lead source" value="tool:duct-calculator" />
+              <input type="hidden" name="First touch" id="calcFirstTouch" value="" />
+              <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" /><input type="hidden" name="_blacklist" value="89031234567, 83841997549, 1201201200" />
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="cf-name" data-i18n="cat.name">Name</label>
+                  <input id="cf-name" name="name" type="text" autocomplete="name" required />
+                </div>
+                <div class="form-field">
+                  <label for="cf-email" data-i18n="cat.email">Email</label>
+                  <input id="cf-email" name="email" type="email" autocomplete="email" required />
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="cf-country" data-i18n="form.country">Country of installation</label>
+                <input id="cf-country" name="country" type="text" autocomplete="country-name" required />
+              </div>
+              <div class="form-field">
+                <label for="cf-message">Message</label>
+                <textarea id="cf-message" name="message" rows="8"></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">Send my numbers</button>
+              <span id="calcSending" hidden>Sending&hellip;</span>
+            </form>
+          </div>
+          <div id="calcSent" class="quote-sent-banner catalogue-sent" hidden>
+            <span>&#10003; Sent. A Taokron engineer will reply within 12 hours.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tool-related bg-subtle">
+      <div class="shell"><div class="content-narrow">
+        <p class="eyebrow">Keep going</p>
+        <h2>Before you ask for a quotation</h2>
+        <p>The machine that fits depends on more than output. These pages cover the rest of the decision.</p>
+        <ul class="related-links">
+          <li><a href="machine-selection-checklist">Machine selection checklist: what to decide before buying</a></li>
+          <li><a href="../product/sbtf-1602">Spiral Tubeformer SBTF-1602</a></li>
+          <li><a href="../categories/auto-duct-lines">Auto duct production lines</a></li>
+          <li><a href="../pricing-and-lead-time">2026 budget ranges and lead times</a></li>
+          <li><a href="../insights/spiral-duct-forming-guide">Spiral duct forming explained</a></li>
+          <li><a href="../insights/hvac-duct-factory-layout">HVAC duct factory layout</a></li>
+        </ul>
+      </div></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-grid">
+      <div>
+        <div class="footer-logo">
+          <img src="../assets/images/logo.svg" alt="Taokron" class="logo-img" width="129" height="48" decoding="async" loading="lazy">
+          <span class="logo-title">Taokron</span>
+        </div>
+        <p class="footer-text">
+          Duct and sheet-metal machinery from one supplier. Duct lines, roll forming, leveling, welding automation and fittings for 100+ countries.
+        </p>
+        <div class="footer-social">
+          <a href="https://www.linkedin.com/company/taokron/" target="_blank" rel="noopener" class="social-linkedin" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+          <a href="https://www.youtube.com/@taokron" target="_blank" rel="noopener" class="social-youtube" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+          <a href="https://www.instagram.com/taokron/" target="_blank" rel="noopener" class="social-instagram" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405a1.441 1.441 0 11-2.88 0 1.441 1.441 0 012.88 0z"/></svg></a>
+          <a href="https://www.facebook.com/profile.php?id=61587888804663" target="_blank" rel="noopener" class="social-facebook" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+          <a href="https://www.tiktok.com/@taokron" target="_blank" rel="noopener" class="social-tiktok" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h3 data-i18n="footer.navigate">Navigate</h3>
+        <ul>
+          <li><a href="../" data-i18n="nav.home">Home</a></li>
+          <li><a href="../machines" data-i18n="nav.machines">Products</a></li>
+          <li><a href="../roll-forming/">Roll forming machines</a></li>
+          <li><a href="../leveling-embossing/">Leveling and embossing machines</a></li>
+          <li><a href="../duct-fittings/">Duct fittings and spiral duct</a></li>
+          <li><a href="../welding-automation/">Welding and cutting automation</a></li>
+          <li><a href="../insights/" data-i18n="nav.insights">Insights</a></li>
+          <li><a href="../regions/" data-i18n="nav.regions">Regions</a></li>
+          <li><a href="../about" data-i18n="nav.about">About</a></li>
+          <li><a href="../why-choose-taokron" data-i18n="nav.why">Why Taokron</a></li>
+          <li><a href="../pricing-and-lead-time" data-i18n="nav.pricing">Pricing &amp; lead time</a></li>
+          <li><a href="../support" data-i18n="nav.support">Support</a></li>
+          <li><a href="../industries/" data-i18n="nav.industries">Industries</a></li>
+          <li><a href="../factory" data-i18n="nav.factory">Factory</a></li>
+          <li><a href="../quality" data-i18n="nav.quality">Quality</a></li>
+          <li><a href="../videos" data-i18n="nav.videos">Videos</a></li>
+          <li><a href="../case-studies/" data-i18n="nav.cases">Case studies</a></li>
+          <li><a href="../contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 data-i18n="footer.touch">Get in touch</h3>
+        <ul>
+          <li><a href="mailto:sales@taokron.com">sales@taokron.com</a></li>
+          <li><a href="https://wa.me/61435074994?text=Hi%2C%20I%27m%20using%20the%20duct%20calculator%20on%20taokron.com.%20Could%20you%20size%20a%20line%20for%20my%20output%3F" target="_blank" rel="noopener">+61 435 074 994</a></li>
+          <li>5 Twyford Street, Box Hill North, VIC 3129, Australia</li>
+          <li>Mon&ndash;Fri 09:00&ndash;17:00 AEST</li>
+        </ul>
+      </div>
+    </div>
+    <div class="shell footer-bottom">
+      <p>&copy; <span id="year"></span> Taokron. All rights reserved. · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></p>
+    </div>
+  </footer>
+  <script>
+    // Duct calculator: rectangular sheet/weight + spiral output. Client-side only.
+    (function () {
+      var WA = 'https://wa.me/61435074994?text=';
+      function $(id) { return document.getElementById(id); }
+      function num(id) { var v = parseFloat(String($(id).value).replace(',', '.')); return isFinite(v) ? v : NaN; }
+      function fmt(v, d) {
+        if (!isFinite(v)) return '–';
+        return v.toLocaleString('en-US', { minimumFractionDigits: d, maximumFractionDigits: d });
+      }
+      function nice(v) { return isFinite(v) ? String(Math.round(v * 1000) / 1000) : '?'; }
+      var msgEdited = false;
+      var lastRect = '', lastSpiral = '';
+
+      function calcRect() {
+        var W = num('r-w'), H = num('r-h'), L = num('r-l'), t = num('r-t'), a = num('r-a'), n = Math.round(num('r-n'));
+        var sel = $('r-mat'), rho = parseFloat(sel.value), mat = sel.options[sel.selectedIndex].getAttribute('data-name');
+        var ok = W > 0 && H > 0 && L > 0 && t > 0 && a >= 0 && n >= 1;
+        var girth = 2 * (W + H) + 2 * a;          // mm
+        var blankL = L * 1000 + 2 * a;            // mm
+        var area1 = ok ? (girth / 1000) * (blankL / 1000) : NaN;  // m2
+        var kg1 = ok ? area1 * t * rho : NaN;     // m2 x mm x g/cm3 = kg
+        var surf = ok ? (2 * (W + H) / 1000) * L : NaN;
+        $('r-out-area1').textContent = fmt(area1, 2);
+        $('r-out-kg1').textContent = fmt(kg1, 1);
+        $('r-out-areaN').textContent = fmt(area1 * n, 1);
+        $('r-out-kgN').textContent = fmt(kg1 * n, 0);
+        $('r-out-nlabel').textContent = ok ? n.toLocaleString('en-US') : '?';
+        $('r-out-nlabel2').textContent = ok ? n.toLocaleString('en-US') : '?';
+        $('r-out-blank').textContent = ok ? fmt(girth, 0) + ' × ' + fmt(blankL, 0) + ' mm' : '–';
+        $('r-out-surf').textContent = fmt(surf, 2);
+        lastRect = ok
+          ? 'Rectangular duct: ' + nice(W) + ' x ' + nice(H) + ' mm, ' + nice(L) + ' m long, ' + nice(t) + ' mm ' + mat +
+            ', allowance ' + nice(a) + ' mm per edge, ' + n + ' pcs. Sheet ' + fmt(area1, 2) + ' m2 and ' + fmt(kg1, 1) +
+            ' kg per piece; ' + fmt(area1 * n, 1) + ' m2 and ' + fmt(kg1 * n, 0) + ' kg in total.'
+          : '';
+      }
+
+      function calcSpiral() {
+        var D = num('s-d'), w = num('s-w'), v = num('s-v'), h = num('s-h'), s = num('s-s'), u = num('s-u');
+        var we = w - s;
+        var ok = D > 0 && w > 0 && v > 0 && h > 0 && s >= 0 && we > 0 && u > 0 && u <= 100 && we < Math.PI * D;
+        var vd = ok ? v * we / (Math.PI * D) : NaN;          // m/min of duct
+        var perH = ok ? vd * 60 * (u / 100) : NaN;
+        var perShift = ok ? perH * h : NaN;
+        var areaShift = ok ? perShift * Math.PI * D / 1000 : NaN;
+        var sinA = ok ? we / (Math.PI * D) : NaN;
+        var angle = ok ? Math.asin(sinA) * 180 / Math.PI : NaN;
+        var pitch = ok ? we / Math.cos(Math.asin(sinA)) : NaN;
+        $('s-out-mmin').textContent = fmt(vd, 2);
+        $('s-out-mh').textContent = fmt(perH, 0);
+        $('s-out-shift').textContent = fmt(perShift, 0);
+        $('s-out-area').textContent = fmt(areaShift, 0);
+        $('s-out-angle').textContent = fmt(angle, 1);
+        $('s-out-pitch').textContent = fmt(pitch, 1);
+        $('s-range').hidden = !(ok && (D < 80 || D > 1600));
+        lastSpiral = ok
+          ? 'Spiral duct: diameter ' + nice(D) + ' mm, strip ' + nice(w) + ' mm' + (s > 0 ? ' (seam ' + nice(s) + ' mm)' : '') +
+            ', feed ' + nice(v) + ' m/min, ' + nice(h) + ' h shift' + (u < 100 ? ' at ' + nice(u) + '% running time' : '') +
+            '. Output ' + fmt(vd, 2) + ' m/min, ' + fmt(perH, 0) + ' m per hour, ' + fmt(perShift, 0) + ' m per shift.'
+          : '';
+      }
+
+      function summary() {
+        var lines = ['Hi Taokron, I used the duct calculator on taokron.com.'];
+        if (lastRect) lines.push(lastRect);
+        if (lastSpiral) lines.push(lastSpiral);
+        lines.push('Please size a line for this output.');
+        return lines.join('\n');
+      }
+
+      function update() {
+        calcRect(); calcSpiral();
+        var text = summary();
+        $('calcSummary').textContent = [lastRect, lastSpiral].filter(Boolean).join('\n') || 'Enter your numbers above.';
+        $('calcWa').href = WA + encodeURIComponent(text);
+        if (!msgEdited) $('cf-message').value = text;
+      }
+
+      document.addEventListener('DOMContentLoaded', function () {
+        ['r-w', 'r-h', 'r-l', 'r-t', 'r-mat', 'r-a', 'r-n', 's-d', 's-w', 's-v', 's-h', 's-s', 's-u'].forEach(function (id) {
+          var el = $(id); el.addEventListener('input', update); el.addEventListener('change', update);
+        });
+        $('cf-message').addEventListener('input', function () { msgEdited = true; });
+        update();
+
+        // Thank-you state, return URL, first-touch attribution (same chain as the other forms).
+        if (location.search.indexOf('sent=1') !== -1) {
+          var b = $('calcSent'); if (b) { b.hidden = false; try { b.scrollIntoView({ block: 'center' }); } catch (e) {} }
+        }
+        var nx = $('calcNext');
+        if (nx && /^https?:$/.test(location.protocol)) { nx.value = location.origin + location.pathname + '?sent=1'; }
+        var src = new URLSearchParams(location.search).get('source') || '';
+        var ref = '';
+        try { if (document.referrer && document.referrer.indexOf(location.host) === -1) ref = document.referrer; } catch (e) {}
+        var first = null;
+        try { first = JSON.parse(sessionStorage.getItem('tk_first') || 'null'); } catch (e) {}
+        var campaign = src || (first && first.q) || '';
+        var origin = ref || (first && first.ref) || '';
+        var parts = [campaign ? 'campaign:' + campaign : (origin ? 'referral' : 'direct/typed')];
+        if (origin) parts.push('ref:' + origin);
+        if (first && first.lp) parts.push('landed:' + first.lp);
+        $('calcFirstTouch').value = parts.join(' · ');
+        var form = $('calcForm'), btn = form.querySelector('button[type="submit"]');
+        form.addEventListener('submit', function () {
+          setTimeout(function () { btn.disabled = true; btn.textContent = 'Sending…'; }, 0);
+        });
+      });
+    })();
+  </script>
+  <script src="../assets/js/main.js?v=20"></script>
+  <script src="../assets/js/i18n.js?v=112"></script>
+  <script src="../assets/js/chatbot.js"></script>
+  <a href="https://wa.me/61435074994?text=Hi%2C%20I%27m%20using%20the%20duct%20calculator%20on%20taokron.com.%20Could%20you%20size%20a%20line%20for%20my%20output%3F" class="fab-whatsapp" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+</body>
+</html>
