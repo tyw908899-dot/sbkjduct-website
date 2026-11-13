@@ -171,6 +171,7 @@ A: 12 months standard on all machines, with preventive maintenance recommendatio
 - Pittsburgh Lock vs Button-Punch Snaplock — longitudinal seam comparison with gauge range, pressure class and SMACNA sealing guidance: https://taokron.com/insights/pittsburgh-lock-vs-snaplock
 - Rectangular Duct Sizing Chart — equal-friction method walkthrough with CFM/velocity tables and round-to-rectangular aspect ratio conversions: https://taokron.com/insights/rectangular-duct-sizing-chart
 - SMACNA Gauge Chart — duct sheet metal thickness reference by pressure class and dimension with metric conversions and reinforcement guidance: https://taokron.com/insights/smacna-gauge-chart
+- Duct Machines for Sale in Australia: 10 checks for any listing, local stock vs ordering from the maker: https://taokron.com/insights/duct-machines-for-sale-australia
 - 7 Mistakes Buyers Make When Buying a Spiral Tubeformer — coil specification, model sizing, FAT and commissioning pitfalls: https://taokron.com/insights/spiral-tubeformer-buying-mistakes
 - HVAC Duct Machine Buyer's Checklist — 47 pre-purchase verification points across factory vetting, machine specs, certifications, commercial terms, logistics, installation and after-sales: https://taokron.com/insights/hvac-duct-machine-buyers-checklist
 - SMACNA vs EN 1505 vs AS/NZS 4254 vs DW/144 — International Duct Standards Compared — pressure class, sealing, reinforcement, gauge tables and acceptance testing for North America, Europe, Australia/NZ and the UK: https://taokron.com/insights/international-duct-standards-compared
