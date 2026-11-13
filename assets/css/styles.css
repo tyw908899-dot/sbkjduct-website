@@ -5361,3 +5361,11 @@ body.has-hero-dark .site-header:not(.header-scrolled) .site-nav .nav-dd-menu a:h
 
 /* 2026-11-13: main.js pushes the absolute header down by the event-bar height; once the header turns fixed on scroll that offset left a gap above it. */
 .site-header.header-scrolled { top: 0 !important; }
+
+/* 2026-11-13 polish: no frosted band behind the transparent header over the hero (blur showed a visible box edge); scroll cue centred so it no longer collides with the WhatsApp/chat buttons; hidden on phones where it overlapped the trust line. */
+.site-header:not(.header-scrolled) { backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }
+.scroll-indicator { right: auto; left: 50%; transform: translateX(-50%); }
+.scroll-indicator:hover { transform: translate(-50%, 2px); }
+@media (max-width: 900px) { .scroll-indicator { display: none !important; } }
+.section-header h2 { font-size: clamp(1.85rem, 3.3vw, 2.85rem); line-height: 1.1; max-width: 60rem; text-wrap: balance; }
+.about-seo h2 { font-size: clamp(1.85rem, 3vw, 2.6rem); line-height: 1.12; text-wrap: balance; }

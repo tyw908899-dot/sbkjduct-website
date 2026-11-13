@@ -114,7 +114,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   // Scroll reveal (supports .reveal and .reveal-stagger)
-  const revealEls = document.querySelectorAll(".reveal");
+  const revealEls = document.querySelectorAll(".reveal, .reveal-stagger"); // 2026-11-13: .reveal-stagger grids without .reveal (process steps, country chips, insight cards) were never revealed
   if (revealEls.length && "IntersectionObserver" in window) {
     const obs = new IntersectionObserver(
       (entries) => entries.forEach((e) => { if (e.isIntersecting) e.target.classList.add("revealed"); }),
