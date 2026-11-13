@@ -5358,3 +5358,6 @@ body.has-hero-dark .site-header:not(.header-scrolled) .site-nav .nav-dd-menu a:h
 .products-group-label { margin: 0; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255,255,255,0.65); }
 .products-group-note { margin: 0.3rem 0 0; font-size: 1rem; color: #fff; opacity: 0.92; }
 .line-jump li.line-jump-sep { border-inline-start: 2px solid var(--border); padding-inline-start: 0.6rem; }
+
+/* 2026-11-13: main.js pushes the absolute header down by the event-bar height; once the header turns fixed on scroll that offset left a gap above it. */
+.site-header.header-scrolled { top: 0 !important; }
