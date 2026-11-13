@@ -5379,3 +5379,6 @@ body.has-hero-dark .site-header:not(.header-scrolled) .site-nav .nav-dd-menu a:h
   .sb-chat-fab { width: 46px !important; height: 46px !important; }
   .sb-chat-fab svg { width: 22px; height: 22px; }
 }
+.price-signal { font-size: 0.82rem; line-height: 1.55; color: var(--text-muted); margin: 0.75rem 0 0; }
+.price-signal a { color: var(--text); text-decoration: underline; text-underline-offset: 2px; }
+@media (max-width: 900px) { a.btn-full-width[href="#quote"] + .price-signal { display: none; } }
