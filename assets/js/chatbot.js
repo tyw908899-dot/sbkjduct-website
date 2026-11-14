@@ -6,7 +6,7 @@
   "use strict";
 
   const PRODUCTS = [
-    { id:"sbal-v", name:"Auto Duct Line SBAL-V", cat:"auto-line", tags:["rectangular","auto","duct line","5 line","five line","production line","tdf","coil line"], desc:"Fully automatic 5-line rectangular duct production line with CNC control." },
+    { id:"sbal-v", name:"Auto Duct Line SBAL-V", cat:"auto-line", tags:["rectangular","auto","duct line","5 line","five line","production line","tdf","coil line"], desc:"Automatic 5-line rectangular duct production line with CNC control." },
     { id:"sbal-iii", name:"Auto Duct Line SBAL-III", cat:"auto-line", tags:["rectangular","auto","duct line","3 line","three line","production line","tdf"], desc:"Automatic 3-line rectangular duct production line." },
     { id:"rectangular-duct-line-ii", name:"Rectangular Duct Line II", cat:"auto-line", tags:["rectangular","auto","duct line","2 line","two line","production line"], desc:"Automatic 2-line rectangular duct production line." },
     { id:"sbtf-1602", name:"Spiral Tubeformer SBTF-1602", cat:"spiral", tags:["spiral","round","tube","duct forming","large diameter","1602"], desc:"High-end spiral duct forming machine for large diameters up to 1600mm." },
