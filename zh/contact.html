@@ -64,6 +64,31 @@
     t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
     y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window, document, "clarity", "script", "x4n6j0p80n");
   </script>
+  <style>
+    .ct-channels{display:grid;gap:12px;margin:1rem 0 1.25rem}
+    .ct-ch{display:grid;grid-template-columns:44px 1fr;gap:4px 14px;align-items:start;padding:16px 18px;border:1px solid #d9dde2;border-radius:12px;background:#fff;color:#16202b;text-decoration:none;transition:border-color .15s,box-shadow .15s,transform .15s}
+    .ct-ch:hover{border-color:#16202b;box-shadow:0 6px 18px rgba(22,32,43,.08);transform:translateY(-1px)}
+    .ct-ch svg{grid-row:span 3;width:44px;height:44px;padding:10px;border-radius:10px;background:#f1f3f5;color:#16202b}
+    .ct-ch strong{font-size:1.06rem;line-height:1.35}
+    .ct-ch span{font-size:.92rem;line-height:1.45;color:#4a5560}
+    .ct-ch.ct-wa{background:#16202b;border-color:#16202b;color:#fff}
+    .ct-ch.ct-wa span{color:#c9d0d6}
+    .ct-ch.ct-wa svg{background:rgba(255,255,255,.1);color:#fff}
+    .ct-ch.ct-wa strong{color:#fff}
+    .contact-grid > div > h2{font-size:clamp(1.6rem,2.4vw,2.1rem);margin-bottom:.2rem}
+    .faq-item summary{font-size:1.08rem;line-height:1.4}
+    .ct-from{font-size:.84rem;color:#5b6670;margin:.75rem 0 0;text-align:center}
+    .ct-proof h3{font-size:1rem;margin:0 0 .3rem}
+    .ct-proof a{display:flex;gap:.7rem;align-items:center;margin:.5rem 0;text-decoration:none;color:inherit}
+    .ct-proof img{width:96px;height:54px;object-fit:cover;border-radius:6px;flex:none}
+    .ct-proof small{display:block;font-size:.88rem;opacity:.8}
+    .ct-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:1.25rem;counter-reset:ct}
+    .ct-step{padding:20px;border-radius:12px;background:#fff;border:1px solid #e3e6e9;counter-increment:ct}
+    .ct-step:before{content:counter(ct);display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#16202b;color:#fff;font-weight:600;margin-bottom:.6rem}
+    .ct-step h3{font-size:1.05rem;margin:0 0 .35rem}
+    .ct-step p{margin:0;font-size:.95rem;line-height:1.5;color:#4a5560}
+    @media (max-width:760px){.ct-steps{grid-template-columns:1fr}}
+  </style>
 </head>
 <body class="site-body"><script>try{localStorage.setItem("sbkj-lang","zh")}catch(e){}</script>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -178,19 +203,14 @@
 <section class="section contact-section" id="contact">
 <div class="shell contact-grid">
 <div>
-<h2 data-i18n="contact.info">联系信息</h2>
-<ul class="contact-details">
-<li data-i18n-html="page.contact.li_1"><strong data-i18n="contact.company">公司:</strong> Taokron</li>
-<li data-i18n-html="page.contact.li_2"><strong data-i18n="contact.email">邮箱:</strong> <a href="mailto:sales@taokron.com">sales@taokron.com</a></li>
-<li data-i18n-html="contact.engineering"><strong>工程部：</strong> <a href="mailto:sales@taokron.com">sales@taokron.com</a></li>
-<li data-i18n-html="contact.aftersales"><strong>售后服务：</strong> <a href="mailto:sales@taokron.com">sales@taokron.com</a></li>
-<li><strong>Our engineers also email from:</strong> <a href="mailto:sales@sbkjduct.com">sales@sbkjduct.com</a> (same team, so a reply to either address reaches us)</li>
-<li data-i18n-html="page.contact.li_3"><strong data-i18n="contact.phone">电话 / WhatsApp:</strong> <a href="https://wa.me/61435074994?text=%E6%82%A8%E5%A5%BD%20Ryan%EF%BC%8C%E6%88%91%E5%9C%A8%20taokron.com%20%E4%B8%8A%E7%9C%8B%E5%88%B0%E3%80%8C%E8%8E%B7%E5%8F%96%E6%8A%A5%E4%BB%B7%E6%88%96%E5%92%A8%E8%AF%A2%E3%80%8D%EF%BC%8C%E8%83%BD%E5%8F%91%E4%B8%80%E4%B8%8B%E4%BB%B7%E6%A0%BC%E5%92%8C%E8%A7%86%E9%A2%91%E5%90%97%EF%BC%9F" rel="noopener" target="_blank">+61 435 074 994</a></li>
-<li data-i18n-html="page.contact.li_5"><strong data-i18n="contact.office">办公室地址:</strong> 5 Twyford Street, Box Hill North, VIC 3129, Australia</li>
-</ul>
-<p class="contact-note" data-i18n="contact.note">告诉我们您生产什么：风管、辊压型材、校平或压花板、焊接件或配件清单。写上材质、板厚和产量，并在表单里选择产品线。</p>
-<div class="contact-proof" style="margin:1.2rem 0 1.4rem"><h3 style="font-size:1rem;margin:0 0 .3rem">最近安装</h3><a href="/case-studies/australia-kavanagh-sydney-spiral-duct" style="display:flex;gap:.7rem;align-items:center;margin:.5rem 0;text-decoration:none"><img alt="Kavanagh Industries, Sydney" decoding="async" height="54" loading="lazy" src="/assets/images/case-studies/kavanagh-sydney-crew.jpg" style="width:96px;height:54px;object-fit:cover;border-radius:6px;flex:none" width="96"/><span><strong>Kavanagh Industries, Sydney</strong><br/><span style="font-size:.88rem;opacity:.8">SBTF-1602 螺旋风管机，2026 年 10 月</span></span></a><a href="/case-studies/australia-airtemp-canberra-duct-shop" style="display:flex;gap:.7rem;align-items:center;margin:.5rem 0;text-decoration:none"><img alt="Airtemp, Canberra" decoding="async" height="54" loading="lazy" src="/assets/images/case-studies/airtemp-canberra-crew.jpg" style="width:96px;height:54px;object-fit:cover;border-radius:6px;flex:none" width="96"/><span><strong>Airtemp, Canberra</strong><br/><span style="font-size:.88rem;opacity:.8">8 台机器的风管车间，2026 年 9 月</span></span></a></div>
-<div class="contact-social">
+          <h2 data-i18n="contact.fast.title">直接联系工程师</h2>
+          <div class="ct-channels">
+            <a class="ct-ch ct-wa" href="https://wa.me/61435074994?text=%E6%82%A8%E5%A5%BD%20Ryan%EF%BC%8C%E6%88%91%E5%9C%A8%20taokron.com%20%E4%B8%8A%E7%9C%8B%E5%88%B0%E3%80%8C%E8%8E%B7%E5%8F%96%E6%8A%A5%E4%BB%B7%E6%88%96%E5%92%A8%E8%AF%A2%E3%80%8D%EF%BC%8C%E8%83%BD%E5%8F%91%E4%B8%80%E4%B8%8B%E4%BB%B7%E6%A0%BC%E5%92%8C%E8%A7%86%E9%A2%91%E5%90%97%EF%BC%9F" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg><strong>WhatsApp +61 435 074 994</strong><span data-i18n="contact.ch.wa">最快。可以发照片、图纸或语音。</span></a>
+            <a class="ct-ch" href="mailto:sales@taokron.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M3 5h18v14H3z M3 6l9 7 9-7"/></svg><strong>sales@taokron.com</strong><span data-i18n="contact.ch.mail">图纸、清单和技术要求。12 小时内回复。</span></a>
+            <a class="ct-ch" href="https://www.google.com/maps/search/?api=1&amp;query=5+Twyford+Street+Box+Hill+North+VIC+3129" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><strong data-i18n="contact.ch.office.t">办公室，墨尔本</strong><span>5 Twyford Street, Box Hill North VIC 3129, Australia</span><span data-i18n="contact.ch.office.d">周一至周五，墨尔本时间 9:00 至 17:00。来访请预约。</span></a>
+          </div>
+          <div class="ct-proof"><h3 data-i18n="contact.proof.title">最近安装</h3><a href="/case-studies/australia-kavanagh-sydney-spiral-duct"><img src="/assets/images/case-studies/kavanagh-sydney-crew.jpg" alt="Kavanagh Industries, Sydney" width="96" height="54" loading="lazy" decoding="async"><span><strong>Kavanagh Industries, Sydney</strong><small data-i18n="contact.proof.kav">SBTF-1602 螺旋风管机，2026 年 10 月</small></span></a><a href="/case-studies/australia-airtemp-canberra-duct-shop"><img src="/assets/images/case-studies/airtemp-canberra-crew.jpg" alt="Airtemp, Canberra" width="96" height="54" loading="lazy" decoding="async"><span><strong>Airtemp, Canberra</strong><small data-i18n="contact.proof.air">8 台机器的风管车间，2026 年 9 月</small></span></a></div>
+          <div class="contact-social">
 <a class="social-linkedin" href="https://www.linkedin.com/company/taokron/" rel="noopener" target="_blank"><svg fill="currentColor" viewbox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"></path></svg> LinkedIn</a>
 <a class="social-youtube" href="https://www.youtube.com/@taokron" rel="noopener" target="_blank"><svg fill="currentColor" viewbox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg> YouTube</a>
 <a class="social-instagram" href="https://www.instagram.com/taokron/" rel="noopener" target="_blank"><svg fill="currentColor" viewbox="0 0 24 24"><path d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405a1.441 1.441 0 11-2.88 0 1.441 1.441 0 012.88 0z"></path></svg> Instagram</a>
@@ -253,12 +273,50 @@
 </div>
 <button class="btn btn-primary btn-full-width" data-i18n="form.submit" type="submit">发送询价</button>
 <span data-i18n="form.sending" hidden="" id="sendingLabel">发送中…</span>
+          <p class="ct-from" data-i18n="contact.replyfrom">回复会来自 sales@taokron.com 或 sales@sbkjduct.com，是同一个团队。</p>
 </form>
 </div>
 </section>
 <section class="section bg-subtle">
-<div class="shell">
-<div class="content-narrow">
+      <div class="shell">
+        <h2 data-i18n="contact.next.title">提交以后会怎样</h2>
+        <div class="ct-steps"><div class="ct-step"><h3 data-i18n="contact.next.1.t">12 小时内回复</h3><p data-i18n="contact.next.1.d">工程师确认配置，或者问两三个确定配置需要的问题。</p></div><div class="ct-step"><h3 data-i18n="contact.next.2.t">报价和布局图</h3><p data-i18n="contact.next.2.d">技术规格、风管线的布局图、FOB 或到港价格和交期。</p></div><div class="ct-step"><h3 data-i18n="contact.next.3.t">下单、出厂测试、安装</h3><p data-i18n="contact.next.3.d">30% 定金，视频或到厂验收，见提单副本付尾款，然后工程师到现场调试和培训。</p></div></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="shell">
+        <div class="content-narrow">
+          <h2 data-i18n="common.faqheading">常见问题</h2>
+<details class="faq-item">
+<summary data-i18n="contact.faq1.q">Taokron多快能回复我的咨询？</summary>
+<p data-i18n="contact.faq1.a">Taokron 的标准承诺是在工作日收到您的询价后 12&nbsp;小时内给出首次工程答复。该答复要么确认一个标准配置，要么列出工程师为确定合适产线所需的 2–3 个后续问题。</p>
+</details>
+<details class="faq-item">
+<summary data-i18n="contact.faq2.q">接收报价需要签署什么文件吗？</summary>
+<p data-i18n="contact.faq2.a">不需要。初始报价是免费的，不附带任何承诺。如果您的项目有保密要求，Taokron可以在商业讨论前签署双向保密协议——在第一条消息中提出即可。合同仅在您批准技术规格和价格后才签署。</p>
+</details>
+<details class="faq-item">
+<summary data-i18n="contact.faq3.q">决定前可以了解设备吗？</summary>
+<p data-i18n="contact.faq3.a">可以。Taokron 欢迎您预约到其位于 Box Hill North 的澳大利亚办公室会面，或通过视频会面。如需查看机器运行，可以要求提供机器加工您所需风管尺寸的视频。需要时可提供签证邀请函。</p>
+</details>
+<details class="faq-item">
+<summary data-i18n="contact.faq4.q">如果我还没准备好购买怎么办？</summary>
+<p data-i18n="contact.faq4.a">完全没问题——我们收到的许多咨询都处于规划阶段。告诉我们您的项目进展，我们将发送预算报价、典型布局草图和您确定资本支出所需的技术信息。没有义务、没有后续销售压力、完全免费。</p>
+</details>
+<details class="faq-item">
+<summary data-i18n="contact.faq5.q">Taokron能帮助融资吗？</summary>
+<p data-i18n="contact.faq5.a">Taokron 不提供直接融资。买家通常通过自己的银行或经纪人安排出口信用保险或项目融资，我们可以提供他们所需的报价单和技术文件。</p>
+</details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section fold-me">
+      <div class="shell">
+        <div class="content-narrow">
+          <h2 data-i18n="contact.more.title">报价、交期和需要提供的信息</h2>
+
 <h2 data-i18n="contact.expect.title">提交后可以期待什么</h2>
 <p data-i18n="contact.expect.body">Taokron 成立于 1994 年，已向 100 多个国家出口暖通空调风管机械，累计完成 5,000 多套设备安装。每一份报价请求都由 Taokron 的工程师亲自阅读，绝不是照本宣科的销售话术；我们的标准响应时间不超过 12 小时，周末也不例外。您收到的回复将包括推荐的机器配置、车间布局示意图、以美元计的参考价格，以及从订单确认到 FOB 发运的交货周期。</p>
 <h2 data-i18n="contact.info2.title">有助于我们更快回复的信息</h2>
@@ -300,27 +358,6 @@
 </ul>
 <h2 data-i18n="contact.inside.title">典型Taokron报价中包含的内容</h2>
 <p data-i18n="contact.inside.body">Taokron 的报价单刻意做得很详细，因为大多数国际买家在决策前都会对比两三家供应商。一份标准报价单为 8–14 页，包括：带联系人信息的封面、推荐配置的执行摘要、逐台机器的规格表、展示生产线在您车间中布置的布局图、电气单线图和总用电需求、相关的气动和用水要求、含价格的推荐备件清单、到您目的港的运费估算、安装与调试范围、培训计划、付款计划、交货周期与交付承诺，以及单独一页的质保与售后支持说明。您可以要求以 PDF、Word 或 Excel 格式提供报价单。</p>
-<h2 data-i18n="common.faqheading">常见问题</h2>
-<details class="faq-item">
-<summary data-i18n="contact.faq1.q">Taokron多快能回复我的咨询？</summary>
-<p data-i18n="contact.faq1.a">Taokron 的标准承诺是在工作日收到您的询价后 12&nbsp;小时内给出首次工程答复。该答复要么确认一个标准配置，要么列出工程师为确定合适产线所需的 2–3 个后续问题。</p>
-</details>
-<details class="faq-item">
-<summary data-i18n="contact.faq2.q">接收报价需要签署什么文件吗？</summary>
-<p data-i18n="contact.faq2.a">不需要。初始报价是免费的，不附带任何承诺。如果您的项目有保密要求，Taokron可以在商业讨论前签署双向保密协议——在第一条消息中提出即可。合同仅在您批准技术规格和价格后才签署。</p>
-</details>
-<details class="faq-item">
-<summary data-i18n="contact.faq3.q">决定前可以了解设备吗？</summary>
-<p data-i18n="contact.faq3.a">可以。Taokron 欢迎您预约到其位于 Box Hill North 的澳大利亚办公室会面，或通过视频会面。如需查看机器运行，可以要求提供机器加工您所需风管尺寸的视频。需要时可提供签证邀请函。</p>
-</details>
-<details class="faq-item">
-<summary data-i18n="contact.faq4.q">如果我还没准备好购买怎么办？</summary>
-<p data-i18n="contact.faq4.a">完全没问题——我们收到的许多咨询都处于规划阶段。告诉我们您的项目进展，我们将发送预算报价、典型布局草图和您确定资本支出所需的技术信息。没有义务、没有后续销售压力、完全免费。</p>
-</details>
-<details class="faq-item">
-<summary data-i18n="contact.faq5.q">Taokron能帮助融资吗？</summary>
-<p data-i18n="contact.faq5.a">Taokron 不提供直接融资。买家通常通过自己的银行或经纪人安排出口信用保险或项目融资，我们可以提供他们所需的报价单和技术文件。</p>
-</details>
 <aside class="related-guides">
 <p class="eyebrow" data-i18n="contact.before.eyebrow">写信前须知</p>
 <ul class="related-links">
@@ -330,14 +367,10 @@
 <li><a data-i18n="common.faqheading" href="/faq">常见问题</a></li>
 </ul>
 </aside>
-</div>
-</div>
-</section>
-<section class="section page-review-section">
-<div class="shell">
-<p class="page-reviewed" data-i18n-html="contact.reviewed"><span aria-hidden="true" class="product-reviewed-mark">✓</span>页面由 <a href="/zh/about" rel="author">Taokron工程与质量部</a> 审核 <span class="product-reviewed-sep">·</span> 最后验证 <time datetime="2026-04-09">2026年4月9日</time></p>
-</div>
-</section>
+
+        </div>
+      </div>
+    </section>
 </main>
 <footer class="site-footer">
 <div class="shell footer-grid">

@@ -64,6 +64,31 @@
     t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
     y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window, document, "clarity", "script", "x4n6j0p80n");
   </script>
+  <style>
+    .ct-channels{display:grid;gap:12px;margin:1rem 0 1.25rem}
+    .ct-ch{display:grid;grid-template-columns:44px 1fr;gap:4px 14px;align-items:start;padding:16px 18px;border:1px solid #d9dde2;border-radius:12px;background:#fff;color:#16202b;text-decoration:none;transition:border-color .15s,box-shadow .15s,transform .15s}
+    .ct-ch:hover{border-color:#16202b;box-shadow:0 6px 18px rgba(22,32,43,.08);transform:translateY(-1px)}
+    .ct-ch svg{grid-row:span 3;width:44px;height:44px;padding:10px;border-radius:10px;background:#f1f3f5;color:#16202b}
+    .ct-ch strong{font-size:1.06rem;line-height:1.35}
+    .ct-ch span{font-size:.92rem;line-height:1.45;color:#4a5560}
+    .ct-ch.ct-wa{background:#16202b;border-color:#16202b;color:#fff}
+    .ct-ch.ct-wa span{color:#c9d0d6}
+    .ct-ch.ct-wa svg{background:rgba(255,255,255,.1);color:#fff}
+    .ct-ch.ct-wa strong{color:#fff}
+    .contact-grid > div > h2{font-size:clamp(1.6rem,2.4vw,2.1rem);margin-bottom:.2rem}
+    .faq-item summary{font-size:1.08rem;line-height:1.4}
+    .ct-from{font-size:.84rem;color:#5b6670;margin:.75rem 0 0;text-align:center}
+    .ct-proof h3{font-size:1rem;margin:0 0 .3rem}
+    .ct-proof a{display:flex;gap:.7rem;align-items:center;margin:.5rem 0;text-decoration:none;color:inherit}
+    .ct-proof img{width:96px;height:54px;object-fit:cover;border-radius:6px;flex:none}
+    .ct-proof small{display:block;font-size:.88rem;opacity:.8}
+    .ct-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:1.25rem;counter-reset:ct}
+    .ct-step{padding:20px;border-radius:12px;background:#fff;border:1px solid #e3e6e9;counter-increment:ct}
+    .ct-step:before{content:counter(ct);display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#16202b;color:#fff;font-weight:600;margin-bottom:.6rem}
+    .ct-step h3{font-size:1.05rem;margin:0 0 .35rem}
+    .ct-step p{margin:0;font-size:.95rem;line-height:1.5;color:#4a5560}
+    @media (max-width:760px){.ct-steps{grid-template-columns:1fr}}
+  </style>
 </head>
 <body class="site-body"><script>try{localStorage.setItem("sbkj-lang","fr")}catch(e){}</script>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -178,19 +203,14 @@
 <section class="section contact-section" id="contact">
 <div class="shell contact-grid">
 <div>
-<h2 data-i18n="contact.info">Informations de contact</h2>
-<ul class="contact-details">
-<li data-i18n-html="page.contact.li_1"><strong data-i18n="contact.company">Société :</strong> Taokron</li>
-<li data-i18n-html="page.contact.li_2"><strong data-i18n="contact.email">E-mail :</strong> <a href="mailto:sales@taokron.com">sales@taokron.com</a></li>
-<li data-i18n-html="contact.engineering"><strong>Ingénierie :</strong> <a href="mailto:sales@taokron.com">sales@taokron.com</a></li>
-<li data-i18n-html="contact.aftersales"><strong>Après-vente :</strong> <a href="mailto:sales@taokron.com">sales@taokron.com</a></li>
-<li><strong>Our engineers also email from:</strong> <a href="mailto:sales@sbkjduct.com">sales@sbkjduct.com</a> (same team, so a reply to either address reaches us)</li>
-<li data-i18n-html="page.contact.li_3"><strong data-i18n="contact.phone">Téléphone / WhatsApp :</strong> <a href="https://wa.me/61435074994?text=Bonjour%20Ryan%2C%20je%20consulte%20%C2%AB%20Demandez%20un%20devis%20ou%20une%20consultation%20%C2%BB%20sur%20taokron.com.%20Pouvez-vous%20m%27envoyer%20un%20prix%20et%20une%20vid%C3%A9o%20%3F" rel="noopener" target="_blank">+61 435 074 994</a></li>
-<li data-i18n-html="page.contact.li_5"><strong data-i18n="contact.office">Adresse du bureau :</strong> 5 Twyford Street, Box Hill North, VIC 3129, Australie</li>
-</ul>
-<p class="contact-note" data-i18n="contact.note">Dites-nous ce que vous fabriquez : conduits, profilés, tôle planée ou gaufrée, pièces soudées ou une liste de raccords. Précisez matière, épaisseur et production, puis choisissez la gamme dans le formulaire.</p>
-<div class="contact-proof" style="margin:1.2rem 0 1.4rem"><h3 style="font-size:1rem;margin:0 0 .3rem">Installations récentes</h3><a href="/case-studies/australia-kavanagh-sydney-spiral-duct" style="display:flex;gap:.7rem;align-items:center;margin:.5rem 0;text-decoration:none"><img alt="Kavanagh Industries, Sydney" decoding="async" height="54" loading="lazy" src="/assets/images/case-studies/kavanagh-sydney-crew.jpg" style="width:96px;height:54px;object-fit:cover;border-radius:6px;flex:none" width="96"/><span><strong>Kavanagh Industries, Sydney</strong><br/><span style="font-size:.88rem;opacity:.8">Spiraleuse SBTF-1602, octobre 2026</span></span></a><a href="/case-studies/australia-airtemp-canberra-duct-shop" style="display:flex;gap:.7rem;align-items:center;margin:.5rem 0;text-decoration:none"><img alt="Airtemp, Canberra" decoding="async" height="54" loading="lazy" src="/assets/images/case-studies/airtemp-canberra-crew.jpg" style="width:96px;height:54px;object-fit:cover;border-radius:6px;flex:none" width="96"/><span><strong>Airtemp, Canberra</strong><br/><span style="font-size:.88rem;opacity:.8">Atelier de conduits de 8 machines, septembre 2026</span></span></a></div>
-<div class="contact-social">
+          <h2 data-i18n="contact.fast.title">Parlez à un ingénieur</h2>
+          <div class="ct-channels">
+            <a class="ct-ch ct-wa" href="https://wa.me/61435074994?text=Bonjour%20Ryan%2C%20je%20consulte%20%C2%AB%20Demandez%20un%20devis%20ou%20une%20consultation%20%C2%BB%20sur%20taokron.com.%20Pouvez-vous%20m%27envoyer%20un%20prix%20et%20une%20vid%C3%A9o%20%3F" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg><strong>WhatsApp +61 435 074 994</strong><span data-i18n="contact.ch.wa">Le plus rapide. Envoyez photos, plans ou un message vocal.</span></a>
+            <a class="ct-ch" href="mailto:sales@taokron.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M3 5h18v14H3z M3 6l9 7 9-7"/></svg><strong>sales@taokron.com</strong><span data-i18n="contact.ch.mail">Plans, métrés et cahiers des charges. Réponse sous 12 heures.</span></a>
+            <a class="ct-ch" href="https://www.google.com/maps/search/?api=1&amp;query=5+Twyford+Street+Box+Hill+North+VIC+3129" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><strong data-i18n="contact.ch.office.t">Bureau, Melbourne</strong><span>5 Twyford Street, Box Hill North VIC 3129, Australia</span><span data-i18n="contact.ch.office.d">Du lundi au vendredi, 9 h à 17 h heure de Melbourne. Visites sur rendez-vous.</span></a>
+          </div>
+          <div class="ct-proof"><h3 data-i18n="contact.proof.title">Installations récentes</h3><a href="/case-studies/australia-kavanagh-sydney-spiral-duct"><img src="/assets/images/case-studies/kavanagh-sydney-crew.jpg" alt="Kavanagh Industries, Sydney" width="96" height="54" loading="lazy" decoding="async"><span><strong>Kavanagh Industries, Sydney</strong><small data-i18n="contact.proof.kav">Machine à conduits spiralés SBTF-1602, octobre 2026</small></span></a><a href="/case-studies/australia-airtemp-canberra-duct-shop"><img src="/assets/images/case-studies/airtemp-canberra-crew.jpg" alt="Airtemp, Canberra" width="96" height="54" loading="lazy" decoding="async"><span><strong>Airtemp, Canberra</strong><small data-i18n="contact.proof.air">Atelier de conduits, 8 machines, septembre 2026</small></span></a></div>
+          <div class="contact-social">
 <a class="social-linkedin" href="https://www.linkedin.com/company/taokron/" rel="noopener" target="_blank"><svg fill="currentColor" viewbox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"></path></svg> LinkedIn</a>
 <a class="social-youtube" href="https://www.youtube.com/@taokron" rel="noopener" target="_blank"><svg fill="currentColor" viewbox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg> YouTube</a>
 <a class="social-instagram" href="https://www.instagram.com/taokron/" rel="noopener" target="_blank"><svg fill="currentColor" viewbox="0 0 24 24"><path d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405a1.441 1.441 0 11-2.88 0 1.441 1.441 0 012.88 0z"></path></svg> Instagram</a>
@@ -253,12 +273,50 @@
 </div>
 <button class="btn btn-primary btn-full-width" data-i18n="form.submit" type="submit">Envoyer la demande</button>
 <span data-i18n="form.sending" hidden="" id="sendingLabel">Envoi…</span>
+          <p class="ct-from" data-i18n="contact.replyfrom">Nos réponses viennent de sales@taokron.com ou sales@sbkjduct.com. Même équipe.</p>
 </form>
 </div>
 </section>
 <section class="section bg-subtle">
-<div class="shell">
-<div class="content-narrow">
+      <div class="shell">
+        <h2 data-i18n="contact.next.title">Ce qui se passe ensuite</h2>
+        <div class="ct-steps"><div class="ct-step"><h3 data-i18n="contact.next.1.t">Réponse sous 12 heures</h3><p data-i18n="contact.next.1.d">Un ingénieur confirme une configuration ou pose les deux ou trois questions utiles pour la dimensionner.</p></div><div class="ct-step"><h3 data-i18n="contact.next.2.t">Offre avec prix et implantation</h3><p data-i18n="contact.next.2.d">Spécification, plan d'implantation pour les lignes de conduits, prix FOB ou rendu et délai.</p></div><div class="ct-step"><h3 data-i18n="contact.next.3.t">Commande, essai en usine, installation</h3><p data-i18n="contact.next.3.d">Acompte de 30 %, essai de réception en usine en vidéo ou sur place, solde contre copie du B/L, puis un ingénieur sur site pour la mise en service et la formation.</p></div></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="shell">
+        <div class="content-narrow">
+          <h2 data-i18n="common.faqheading">Questions fréquentes</h2>
+<details class="faq-item">
+<summary data-i18n="contact.faq1.q">En combien de temps Taokron répondra-t-il à ma demande ?</summary>
+<p data-i18n="contact.faq1.a">L’engagement standard de Taokron est une première réponse d’ingénierie dans les 12&nbsp;heures suivant la réception de votre demande, un jour ouvré. Cette réponse confirmera soit une configuration standard, soit les 2 à 3 questions complémentaires dont l’ingénieur a besoin pour spécifier la bonne ligne.</p>
+</details>
+<details class="faq-item">
+<summary data-i18n="contact.faq2.q">Dois-je signer quoi que ce soit pour recevoir un devis ?</summary>
+<p data-i18n="contact.faq2.a">Non. Le devis initial est gratuit et sans engagement. Taokron peut signer un NDA mutuel avant les discussions commerciales. Les contrats ne sont signés qu'après approbation des spécifications et du prix.</p>
+</details>
+<details class="faq-item">
+<summary data-i18n="contact.faq3.q">Puis-je voir les machines avant de décider ?</summary>
+<p data-i18n="contact.faq3.a">Oui. Taokron reçoit volontiers dans son bureau australien de Box Hill North, sur rendez-vous, ou par visioconférence. Pour voir une machine en fonctionnement, demandez une vidéo de celle-ci produisant vos dimensions de gaines. Des lettres de soutien pour les demandes de visa sont fournies si nécessaire.</p>
+</details>
+<details class="faq-item">
+<summary data-i18n="contact.faq4.q">Et si je ne suis pas encore prêt à acheter ?</summary>
+<p data-i18n="contact.faq4.a">Pas de problème — beaucoup de demandes sont au stade de la planification. Indiquez-nous où vous en êtes et nous enverrons un devis budgétaire, un plan type et les informations techniques nécessaires. Sans engagement ni frais.</p>
+</details>
+<details class="faq-item">
+<summary data-i18n="contact.faq5.q">Taokron peut-il aider au financement ?</summary>
+<p data-i18n="contact.faq5.a">Taokron ne propose pas de financement direct. Les acheteurs organisent généralement une assurance-crédit à l’exportation ou un financement de projet auprès de leur propre banque ou courtier, et nous pouvons fournir le devis et les documents techniques qu’ils demandent.</p>
+</details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section fold-me">
+      <div class="shell">
+        <div class="content-narrow">
+          <h2 data-i18n="contact.more.title">Devis, délais et informations à fournir</h2>
+
 <h2 data-i18n="contact.expect.title">À quoi s'attendre après l'envoi</h2>
 <p data-i18n="contact.expect.body">Fondée en 1994, Taokron a expédié des machines pour conduits de CVC dans plus de 100 pays, avec plus de 5 000 installations réalisées. Chaque demande de devis est lue par un ingénieur de Taokron, jamais par un script commercial, et notre délai de réponse standard est inférieur à 12 heures, week-ends compris. La réponse que vous recevrez comprendra une configuration de machine recommandée, un plan indicatif d'implantation de l'atelier, un prix approximatif en USD et le délai entre la confirmation de commande et l'expédition FOB.</p>
 <h2 data-i18n="contact.info2.title">Informations qui nous aident à répondre plus vite</h2>
@@ -300,27 +358,6 @@
 </ul>
 <h2 data-i18n="contact.inside.title">Ce que contient un devis Taokron typique</h2>
 <p data-i18n="contact.inside.body">Les devis Taokron sont volontairement détaillés, car la plupart des acheteurs internationaux comparent deux ou trois fournisseurs avant de décider. Un devis standard compte de 8 à 14 pages et comprend : une page de garde avec l'interlocuteur, une synthèse de la configuration recommandée, un tableau de spécifications machine par machine, un plan d'implantation de la ligne dans votre atelier, un schéma électrique unifilaire et la puissance totale requise, les besoins pneumatiques et en eau le cas échéant, une liste de pièces de rechange recommandées avec prix, une estimation du fret jusqu'à votre port de destination, le périmètre d'installation et de mise en service, un plan de formation, un échéancier de paiement, le délai et l'engagement de livraison, ainsi qu'une page distincte consacrée à la garantie et au service après-vente. Vous pouvez demander le devis au format PDF, Word ou Excel.</p>
-<h2 data-i18n="common.faqheading">Questions fréquentes</h2>
-<details class="faq-item">
-<summary data-i18n="contact.faq1.q">En combien de temps Taokron répondra-t-il à ma demande ?</summary>
-<p data-i18n="contact.faq1.a">L’engagement standard de Taokron est une première réponse d’ingénierie dans les 12&nbsp;heures suivant la réception de votre demande, un jour ouvré. Cette réponse confirmera soit une configuration standard, soit les 2 à 3 questions complémentaires dont l’ingénieur a besoin pour spécifier la bonne ligne.</p>
-</details>
-<details class="faq-item">
-<summary data-i18n="contact.faq2.q">Dois-je signer quoi que ce soit pour recevoir un devis ?</summary>
-<p data-i18n="contact.faq2.a">Non. Le devis initial est gratuit et sans engagement. Taokron peut signer un NDA mutuel avant les discussions commerciales. Les contrats ne sont signés qu'après approbation des spécifications et du prix.</p>
-</details>
-<details class="faq-item">
-<summary data-i18n="contact.faq3.q">Puis-je voir les machines avant de décider ?</summary>
-<p data-i18n="contact.faq3.a">Oui. Taokron reçoit volontiers dans son bureau australien de Box Hill North, sur rendez-vous, ou par visioconférence. Pour voir une machine en fonctionnement, demandez une vidéo de celle-ci produisant vos dimensions de gaines. Des lettres de soutien pour les demandes de visa sont fournies si nécessaire.</p>
-</details>
-<details class="faq-item">
-<summary data-i18n="contact.faq4.q">Et si je ne suis pas encore prêt à acheter ?</summary>
-<p data-i18n="contact.faq4.a">Pas de problème — beaucoup de demandes sont au stade de la planification. Indiquez-nous où vous en êtes et nous enverrons un devis budgétaire, un plan type et les informations techniques nécessaires. Sans engagement ni frais.</p>
-</details>
-<details class="faq-item">
-<summary data-i18n="contact.faq5.q">Taokron peut-il aider au financement ?</summary>
-<p data-i18n="contact.faq5.a">Taokron ne propose pas de financement direct. Les acheteurs organisent généralement une assurance-crédit à l’exportation ou un financement de projet auprès de leur propre banque ou courtier, et nous pouvons fournir le devis et les documents techniques qu’ils demandent.</p>
-</details>
 <aside class="related-guides">
 <p class="eyebrow" data-i18n="contact.before.eyebrow">Avant d'écrire</p>
 <ul class="related-links">
@@ -330,14 +367,10 @@
 <li><a data-i18n="common.faqheading" href="/faq">Questions fréquentes</a></li>
 </ul>
 </aside>
-</div>
-</div>
-</section>
-<section class="section page-review-section">
-<div class="shell">
-<p class="page-reviewed" data-i18n-html="contact.reviewed"><span aria-hidden="true" class="product-reviewed-mark">✓</span>Page vérifiée par <a href="/fr/about" rel="author">Taokron Ingénierie et QA</a> <span class="product-reviewed-sep">·</span> Dernière vérification <time datetime="2026-04-09">9 avril 2026</time></p>
-</div>
-</section>
+
+        </div>
+      </div>
+    </section>
 </main>
 <footer class="site-footer">
 <div class="shell footer-grid">
