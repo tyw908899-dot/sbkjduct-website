@@ -1,6 +1,6 @@
 /* ================================================================
    Taokron AI Product Assistant
-   Smart recommendation chatbot for HVAC duct machinery
+   Product finder for duct machines, roll forming, leveling, welding automation and duct fittings
    ================================================================ */
 (function () {
   "use strict";
@@ -98,7 +98,11 @@
     { keys:["flange","法兰","角钢","冲孔","角码"], response:"flange" },
     { keys:["folding","fold","bending","bend","rolling","roll","折弯","卷板","折边"], response:"bending" },
     { keys:["seam","closing","zipper","合缝","咬口","lock"], response:"seam-closing" },
-    { keys:["production line","auto line","全自动","生产线","duct line"], response:"auto-line" },
+    { keys:["production line","auto line","自动线","生产线","duct line"], response:"auto-line" },
+    { keys:["roll forming","roll former","rollforming","roof sheet","roofing sheet","purlin","stud and track","light gauge","gutter","冷弯","彩钢瓦","檩条"], response:"line-rollforming" },
+    { keys:["leveling","levelling","leveler","leveller","straightener","embossing","emboss","cut to length","cut-to-length","矫平","压花","开平"], response:"line-leveling" },
+    { keys:["welding robot","robot","welding automation","straight seam","rolling and welding","gantry","焊接机器人","自动焊"], response:"line-welding" },
+    { keys:["fittings","fitting","damper","bends and tees","reducer","spiral duct supply","tdf corner","cleats","consumable","gasket","sealant","配件","风阀"], response:"line-fittings" },
     { keys:["insulation","保温","棉"], response:"insulation" },
     { keys:["stainless","不锈钢"], response:"stainless" },
     { keys:["beading","grooving","压筋","辘线"], response:"beading" },
@@ -112,8 +116,8 @@
 
   const RESPONSES = {
     greeting: {
-      text: "Hello! I'm the Taokron Product Assistant. I can help you find the right HVAC duct machinery. What type of duct or process are you interested in?",
-      suggestions: ["Round / Spiral Duct","Rectangular Duct","Flexible Duct","Elbow Making","Welding","Cutting","Show All Categories"]
+      text: "Hello! I'm the Taokron Product Assistant. I can help you find the right machine for duct and sheet-metal work. What do you make?",
+      suggestions: ["Round / Spiral Duct","Rectangular Duct","Roll Forming","Leveling & Embossing","Welding Automation","Duct Fittings","Show All Categories"]
     },
     rectangular: {
       text: "For rectangular duct production, here are our key solutions:",
@@ -170,6 +174,26 @@
       products: ["sbal-v","sbal-iii","rectangular-duct-line-ii"],
       followUp: "The SBAL-V is our most advanced 5-line system. What's your target production volume?"
     },
+    "line-rollforming": {
+      text: "Taokron roll forming lines cover roof sheet, purlin, stud and track, gutter and other profiles.",
+      links: [["Roll forming machines", "/roll-forming/"], ["Ask for a roll forming quote", "/contact?source=rollforming-chatbot"]],
+      followUp: "Send the profile drawing, coil thickness and the length you cut to, and we size the line."
+    },
+    "line-leveling": {
+      text: "Taokron levelers cover sheet and part leveling, embossing and cut-to-length lines.",
+      links: [["Leveling and embossing machines", "/leveling-embossing/"], ["Ask for a leveling quote", "/contact?source=leveling-chatbot"]],
+      followUp: "Tell us the material, thickness range and sheet or coil width."
+    },
+    "line-welding": {
+      text: "Taokron welding and cutting automation covers seam welders, duct rolling and welding lines, welding robots and laser cutting.",
+      links: [["Welding and cutting automation", "/welding-automation/"], ["Ask for a welding quote", "/contact?source=welding-chatbot"]],
+      followUp: "Tell us the part, the material and thickness, and how many you weld per shift."
+    },
+    "line-fittings": {
+      text: "Taokron supplies duct fittings and components: spiral duct, bends, tees, reducers, dampers, TDF corners and cleats.",
+      links: [["Duct fittings and components", "/duct-fittings/"], ["Send a fittings list for a quote", "/contact?source=fittings-chatbot"]],
+      followUp: "A take-off list with sizes and quantities gets the fastest quote."
+    },
     insulation: {
       text: "Our insulation and packing equipment:",
       products: ["flexible-duct-insulation","flexible-duct-shrinking","shrink-tube-machine"],
@@ -196,7 +220,7 @@
       followUp: "The F350 is a portable clinch riveter, great for on-site work."
     },
     all: {
-      text: "We manufacture 60+ types of HVAC duct machinery. Here are our main categories:",
+      text: "Our duct machine range has 60+ machines, and we also supply roll forming, leveling and embossing, welding automation and duct fittings. Main duct machine categories:",
       categories: true,
       followUp: "Which category interests you?"
     },
@@ -210,7 +234,7 @@
     },
     fallback: {
       text: "I'm not sure I understand. Let me show you our main product categories so you can find what you need:",
-      suggestions: ["Round / Spiral Duct","Rectangular Duct","Flexible Duct","Elbow Making","Welding","Cutting","Flange & Punching","Bending & Folding","Show All Categories"]
+      suggestions: ["Round / Spiral Duct","Rectangular Duct","Flexible Duct","Elbow Making","Welding","Cutting","Roll Forming","Leveling & Embossing","Duct Fittings","Show All Categories"]
     }
   };
 
@@ -285,6 +309,11 @@
         <a href="mailto:sales@taokron.com">Email: sales@taokron.com</a>
         <a href="${base}contact?source=chatbot">Send a quotation request</a>
       </div>`;
+    }
+    if (r.links) {
+      html += '<div class="sb-chat-contact">';
+      for (const [label, href] of r.links) html += `<a href="${href}">${label}</a>`;
+      html += "</div>";
     }
     if (r.followUp) html += `<p class="sb-chat-dim">${r.followUp}</p>`;
     return html;
