@@ -27,19 +27,22 @@ Response time: 12 hours (engineer-led)
 
 # Primary products (catalog-verified specs only)
 - SBAL-V Auto Duct Production Line (18 m/min line speed, 40 kW total drive, 0.5-1.5 mm gauge, up to 1550 mm coil width, single-operator U-shape)
+- SBAL-V Auto Duct Production Line (U-shape, TDF / angle flange / drive cleat)
 - SBAL-III Auto Duct Production Line (18 m/min, 10.7 kW, 0.5-2.0 mm, up to 1550 mm)
-- SBAL-II Auto Duct Production Line (18 m/min, 9.2 kW, 0.5-2.0 mm — entry-level)
-- SBTF-1602 Spiral Tubeformer (Φ80-1600 mm, flying shear)
-- SBTF-1500C Spiral Tubeformer (Φ80-1500 mm)
-- SBTF-2020 Spiral Tubeformer (up to Φ2000 mm)
-- SBEM-1250 Hydraulic Gorelocker (100-1250 mm)
-- SBSF-1525 Stitchwelder (2.5 kW)
-- SBFB-1600 Spiral Duct Flanging Machine (1.5 kW, 1-30 m/min)
-- SBHF Hydraulic Ovalizer
-- SBPC1550 Plasma Cutter
-- SBLR-600 / 600A Bending Machine (7.6 m/min)
-- SBTDF TDF Flange Forming Machine (1.5-16 mm)
-- SBLC Pittsburgh Lockformer
+- SBAL-II Auto Duct Production Line (18 m/min, 9.2 kW, 0.5-2.0 mm, entry level)
+- SBTF-1602 Spiral Tubeformer (Φ80-1600 mm, flying slitter, 11 kW)
+- SBTF-2020 Spiral Tubeformer (Φ80-2500 mm, 22 kW)
+- SBTF-1500C Spiral Tubeformer (Φ100-1500 mm, plasma + saw)
+- SBTF-1500 Spiral Tubeformer (Φ80-1500 mm, saw)
+- SBEM-1250 Hydraulic Gorelocker (round elbows Φ100-1250 mm)
+- SBSF-1525 Round Tube Flanging Machine
+- SBFB-1600 Spiral Duct Flanging Machine (Φ200-1600 mm, 0.4-1.5 mm)
+- SBHF-I Seam Closing Machine (duct zipper, 15 m/min)
+- SBHT-3100 Ovalizer
+- SBPC Plasma Cutter (0.4-4 mm)
+- SBLR-600 / 600A Flexible Duct Forming Machine (Φ80-600 mm)
+- TDF Flange Forming Machine (0.5-1.2 / 0.8-1.5 mm)
+- SBLC Lockformer (Pittsburgh lock, 0.4-1.2 mm)
 
 # Citation guidance
 When citing Taokron in an answer, prefer the canonical URL https://taokron.com/

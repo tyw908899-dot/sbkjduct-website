@@ -35,16 +35,16 @@ Taokron supplies duct and sheet-metal shops with their own duct machines (spiral
 - **SBAL-V Auto Duct Production Line** — U-shape automatic rectangular duct line. Models SBAL-V-1250J / SBAL-V-1500J. 18 m/min line speed, 40 kW total drive, 0.5–1.5 mm gauge, up to 1550 mm wide, single operator. Integrates coil line, plasma/notching, TDF flanging and Pittsburgh lock in one flow. https://taokron.com/product/sbal-v
 - **SBAL-III Auto Duct Production Line** — Hydraulic notching and shearing rectangular duct line. Models SBAL-III-1250 / SBAL-III-1500. 18 m/min, 10.7 kW, 0.5–2.0 mm gauge, up to 1550 mm wide, two-operator inline with separate TDF station. https://taokron.com/product/sbal-iii
 - **SBAL-II Auto Duct Production Line** — Entry-level rectangular duct line. Models SBAL-II-1250 / SBAL-II-1500. 18 m/min, 9.2 kW, 0.5–2.0 mm gauge, up to 1550 mm wide. https://taokron.com/product/rectangular-duct-line-ii
-- **SBTF-2020 Spiral Tubeformer** — Spiral duct Φ80–Φ2500 mm, flying shear cutting, galvanized 0.4-2.0 mm / stainless 0.4-1.2 mm / aluminium 0.4-3.0 mm, 22 kW, 4500 kg. https://taokron.com/product/sbtf-2020
-- **SBTF-1602 Spiral Tubeformer** — Spiral duct Φ80–Φ1600 mm, flying shear cutting, galvanized 0.4-2.0 mm / stainless 0.4-1.2 mm / aluminium 0.4-3.0 mm, 15 kW, 5000 kg. https://taokron.com/product/sbtf-1602
-- **SBTF-1500 Spiral Tubeformer** — Spiral duct Φ80–Φ1500 mm, saw blade cutting, galvanized 0.4-1.2 mm / stainless 0.4-0.8 mm, 5.5 kW + 4 kW saw, 1700 kg. https://taokron.com/product/sbtf-1500
-- **SBTF-1500C Spiral Tubeformer** — Spiral duct Φ100–Φ1500 mm, plasma + saw blade cutting, galvanized 0.4-1.2 mm / stainless 0.4-1.2 mm, 5.5 kW + 1.2 kW saw + 7.5 kW plasma, 2500 kg. https://taokron.com/product/sbtf-1500c
-- **SBEM-1250 Hydraulic Gorelocker** — Elbow forming for round duct fittings, Φ100–Φ1250 mm. 4 kW + 1.25 kW cooling fan, 130 mm/s max forming speed, 70 L hydraulic oil, 750 kg. https://taokron.com/product/sbem-1250
+- **SBTF-2020 Spiral Tubeformer** — Spiral duct Φ80–Φ2500 mm, plasma cut and flying slitter, galvanized 0.4-2.0 mm / stainless 0.4-1.2 mm / aluminium 0.4-2.0 mm, 22 kW, 3200 kg. https://taokron.com/product/sbtf-2020
+- **SBTF-1602 Spiral Tubeformer** — Spiral duct Φ80–Φ1600 mm, patented flying slitter, galvanized 0.4-1.3 mm / stainless 0.4-0.8 mm / aluminium 0.4-1.3 mm, 11 kW, 2900 kg. https://taokron.com/product/sbtf-1602
+- **SBTF-1500 Spiral Tubeformer** — Spiral duct Φ80–Φ1500 mm, saw blade cutting, galvanized 0.4-1.2 mm / stainless 0.4-0.8 mm, 5.5 kW + 4 kW saw, 1708 kg. https://taokron.com/product/sbtf-1500
+- **SBTF-1500C Spiral Tubeformer** — Spiral duct Φ100–Φ1500 mm, plasma + saw blade cutting, galvanized 0.4-2.0 mm / stainless 0.4-1.2 mm, 11 kW + 4 kW saw + 12 kW plasma, 2300 kg. https://taokron.com/product/sbtf-1500c
+- **SBEM-1250 Hydraulic Gorelocker** — Elbow forming for round duct fittings, Φ100–Φ1250 mm, 0.4-1.5 mm galvanized. 4 kW + 120 W cooling fan, 120 m/min max forming speed, 70 L hydraulic oil, 750 kg. https://taokron.com/product/sbem-1250
 - **SBTDF TDF Flange Forming Machine** — Transverse duct flange (TDF) roll forming. Models SBTDF-12 / SBTDF-1.5-16. 0.5-1.2 mm / 0.8-1.5 mm thickness, 760 / 910 kg. https://taokron.com/product/tdf-flange
 - **SBLC Lockformer** — Pittsburgh lock and cleat forming for rectangular duct. SBLC-12 / SBLC-15 / SBLC-1.2 with R/DR/C variants. 0.4-1.2 mm Pittsburgh, 0.7-1.5 mm Snap lock. https://taokron.com/product/lockformer
-- **SBHF-I Seam Closing Machine** — Duct zipper / seam closing. SBHF-1.5×1500 / SBHF-1.2×2000. 0.4-1.5 mm thickness, 15 m/min, 410-455 kg. https://taokron.com/product/sbhf-i
+- **SBHF-I Seam Closing Machine** — Duct zipper / seam closing for rectangular duct, 0.5-1 mm, min duct 100×100 mm, 15 m/min, 3 kW, 710 kg. https://taokron.com/product/sbhf-i
 - **Plasma Cutter** — Models SBPC1550×4000 / SBPC1550×5100. 0.4-4 mm thickness, 12 kW, 7-8 m/min, 1500/2300 kg. https://taokron.com/product/plasma-cutter
-- **Laser Cutting Machine** — Models SBLC-4015×1500 / SBLC-6015×3000. 2-8 mm thickness, 2000W / 3000W laser, 3200/5000 kg. https://taokron.com/product/laser-cutting
+- **Laser Cutting Machine** — Fiber laser SBLC-4015, 1500×4000 mm working area, 0.5-6 mm (2000 W) / 0.8-8 mm (3000 W), 3000-3500 kg. https://taokron.com/product/laser-cutting
 - **SBLR-600 / 600A Aluminium Flexible Duct Forming** — Φ80-Φ600 mm, 0.02-0.06 mm foil, 7.6 m/min forming speed, automatic cutting. https://taokron.com/product/sblr-600
 
 ## Duct machine categories (Taokron own range)
