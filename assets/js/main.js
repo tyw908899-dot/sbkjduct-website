@@ -406,12 +406,21 @@ document.addEventListener("DOMContentLoaded", () => {
       overlay.hidden = true;
       overlay.innerHTML =
         '<div class="search-panel" role="dialog" aria-modal="true" aria-label="Site search">' +
-        '<input type="search" class="search-input" placeholder="Search machines, guides, shows&hellip;" autocomplete="off" aria-label="Search query">' +
+        '<div class="search-row"><svg class="search-ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>' +
+        '<input type="search" class="search-input" placeholder="Search machines, e.g. spiral, TDF, 1602&hellip;" autocomplete="off" aria-label="Search query">' +
+        '<button type="button" class="search-close" aria-label="Close search"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>' +
         '<div class="search-results"></div>' +
-        '<p class="search-hint"><kbd>Esc</kbd> to close &middot; <kbd>Enter</kbd> opens the first result</p></div>';
+        '<div class="search-quick"><p>Popular</p>' +
+        '<a href="/product/sbal-v">Auto duct line</a><a href="/product/sbtf-1602">Spiral tubeformer</a><a href="/product/tdf-flange">TDF flange machine</a>' +
+        '<a href="/product/lockformer">Lockformer</a><a href="/pricing-and-lead-time">Prices &amp; lead time</a><a href="/contact">Contact</a>' +
+        (document.querySelector(".sb-chat-fab, #sbChatFab") ? '<button type="button" class="search-finder">Help me choose a machine &rarr;</button>' : "") +
+        '</div></div>';
       document.body.appendChild(overlay);
       input = overlay.querySelector(".search-input");
       list = overlay.querySelector(".search-results");
+      overlay.querySelector(".search-close").addEventListener("click", () => close());
+      const finder = overlay.querySelector(".search-finder");
+      if (finder) finder.addEventListener("click", () => { close(); const f = document.querySelector(".sb-chat-fab, #sbChatFab"); if (f) f.click(); });
       overlay.addEventListener("click", (e) => { if (e.target === overlay) close(); });
       input.addEventListener("input", () => render(input.value));
       input.addEventListener("keydown", (e) => {
@@ -447,13 +456,15 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const render = (q) => {
       const toks = q.trim().toLowerCase().split(/\s+/).filter(Boolean);
+      const quick = overlay.querySelector(".search-quick");
+      if (quick) quick.hidden = toks.length > 0;
       if (!toks.length) { list.innerHTML = ""; return; }
       if (!idx) { list.innerHTML = '<p class="search-empty">Loading&hellip;</p>'; return; }
       const hits = idx.map((it) => [scoreItem(it, toks), it]).filter((x) => x[0] > 0)
         .sort((a, b) => (b[0] - a[0]) || (a[1].t.length - b[1].t.length)).slice(0, 10);
       list.innerHTML = hits.length
         ? hits.map(([, it]) =>
-            '<a class="search-result" href="' + it.u + '"><span class="search-result-title">' + esc(it.t) +
+            '<a class="search-result" href="' + it.u + '"><span class="search-result-title">' + esc(it.t.replace(/\s*[|—-]\s*Taokron\s*$/, "")) +
             '</span><span class="search-result-meta">' + esc(it.k) + "</span></a>").join("")
         : '<p class="search-empty">No results &mdash; try "spiral", "TDF", "SMACNA", "Brisbane"&hellip;</p>';
     };
