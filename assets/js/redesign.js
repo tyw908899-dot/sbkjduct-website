@@ -22,50 +22,24 @@
     upd();
   });
 
-  // Finder: tabs + search
-  const finder = document.querySelector(".rd-finder");
-  if (!finder) return;
+  // Products overview: search shows a grid of matching products instead of the categories
   const input = document.getElementById("rdSearch");
+  const res = document.getElementById("rdResults");
+  const linesEl = document.getElementById("rdLines");
+  if (!input || !res || !linesEl) return;
+  const cards = [...res.querySelectorAll(".rd-card")];
   const none = document.getElementById("rdNone");
-  const tabs = [...finder.querySelectorAll(".rd-tabs button")];
-  const lines = [...finder.querySelectorAll(".rd-line")];
-  const cards = [...finder.querySelectorAll(".rd-card")];
+  const count = document.getElementById("rdCount");
   cards.forEach((c) => { c.dataset.t = c.textContent.toLowerCase().replace(/‑/g, "-"); });
-  let line = "all";
-  const apply = () => {
-    const q = (input.value || "").trim().toLowerCase().replace(/‑/g, "-");
-    const words = q.split(/\s+/).filter(Boolean);
-    finder.classList.toggle("is-searching", !!q);
-    let shown = 0;
-    lines.forEach((l) => {
-      const onLine = line === "all" || l.dataset.line === line;
-      let lineHits = 0;
-      l.querySelectorAll(".rd-shelf").forEach((sh) => {
-        let hits = 0;
-        sh.querySelectorAll(".rd-card").forEach((c) => {
-          const ok = onLine && words.every((w) => c.dataset.t.includes(w));
-          c.hidden = !ok;
-          if (ok) hits++;
-        });
-        sh.hidden = !hits;
-        lineHits += hits;
-      });
-      l.hidden = !lineHits;
-      shown += lineHits;
-    });
-    none.hidden = shown > 0;
-    finder.querySelectorAll(".rd-shelf").forEach((sh) => sh.querySelector(".rd-row").dispatchEvent(new Event("scroll")));
-  };
-  const setLine = (id, push) => {
-    line = id;
-    tabs.forEach((t) => t.classList.toggle("is-on", t.dataset.line === id));
-    apply();
-    if (push) history.replaceState(null, "", id === "all" ? location.pathname : "#" + id);
-    const tb = finder.querySelector(".rd-toolbar");
-    if (push && tb.getBoundingClientRect().top < 0) window.scrollTo({ top: finder.offsetTop + finder.querySelector(".rd-finder-top").offsetHeight, behavior: "smooth" });
-  };
-  tabs.forEach((t) => t.addEventListener("click", () => setLine(t.dataset.line, true)));
-  input.addEventListener("input", apply);
-  const h = location.hash.slice(1);
-  if (h && tabs.some((t) => t.dataset.line === h)) setLine(h, false);
+  input.addEventListener("input", () => {
+    const words = input.value.trim().toLowerCase().replace(/‑/g, "-").split(/\s+/).filter(Boolean);
+    const on = words.length > 0;
+    res.hidden = !on;
+    linesEl.hidden = on;
+    if (!on) return;
+    let n = 0;
+    cards.forEach((c) => { const ok = words.every((w) => c.dataset.t.includes(w)); c.hidden = !ok; if (ok) n++; });
+    none.hidden = n > 0;
+    count.textContent = n ? n + (n === 1 ? " product" : " products") : "";
+  });
 })();
