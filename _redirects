@@ -1,4 +1,3 @@
-/preview/*  /machines  301
 /preview  /  301
 # Retired paths.
 #
@@ -537,3 +536,4 @@
 /assets/catalog/*  /  301
 /media/social/*    /  301
 /media/*           /  301
+/preview/*  /machines  301
