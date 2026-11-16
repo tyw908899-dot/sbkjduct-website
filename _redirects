@@ -506,12 +506,7 @@
 /insights/geelong-hvac-duct-fabrication-machinery.html  /regions/australia  301
 /insights/geelong-hvac-duct-fabrication-machinery  /regions/australia  301
 
-# Wildcard (dynamic) rules MUST stay at the bottom: Cloudflare Pages treats every rule
-# after the first wildcard as dynamic too, and caps dynamic rules at 100, silently
-# skipping the rest (found 2026-09-26 when only the first ~100 of 470 rules worked).
-/assets/catalog/*  /  301
-/media/social/*    /  301
-/media/*           /  301
+# Added 2026-11-16: retired event pages and /products/ hubs.
 /mega-clima-algeria-2026 /regions/africa 301
 /ar/mega-clima-algeria-2026 /regions/africa 301
 /fr/mega-clima-algeria-2026 /regions/africa 301
@@ -535,3 +530,10 @@
 /id/products /id/machines 301
 /zh/products/ /zh/machines 301
 /zh/products /zh/machines 301
+
+# Wildcard (dynamic) rules MUST stay at the bottom: Cloudflare Pages treats every rule
+# after the first wildcard as dynamic too, and caps dynamic rules at 100, silently
+# skipping the rest (found 2026-09-26 when only the first ~100 of 470 rules worked).
+/assets/catalog/*  /  301
+/media/social/*    /  301
+/media/*           /  301
