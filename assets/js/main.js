@@ -210,6 +210,179 @@ document.addEventListener("DOMContentLoaded", () => {
     dd.addEventListener("focusout", (e) => { if (!dd.contains(e.relatedTarget)) setOpen(false); });
   });
 
+  // Products mega menu (2026-11-16). Data: /assets/data/menu/<lang>.json (built by
+  // _scripts/build_megamenu.py). Desktop: full-width panel under the header, product lines
+  // on the left, every machine one click away. Phone: accordion inside the drawer. The
+  // static 5-link dropdown in the HTML stays as the no-JS fallback.
+  (() => {
+    const dd = document.querySelector(".site-nav .nav-dd");
+    const header = document.querySelector(".site-header");
+    const ddMenu = dd && dd.querySelector(".nav-dd-menu");
+    if (!dd || !header || !ddMenu) return;
+    const L = ["ar", "es", "fr", "hi", "id", "pt", "ru", "tr", "zh"];
+    const seg = location.pathname.split("/")[1];
+    const lang = L.includes(seg) ? seg : "en";
+    const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+    const chev = '<svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M4 2l4 4-4 4" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>';
+    const WA = "https://wa.me/61435074994";
+    fetch("/assets/data/menu/" + lang + ".json?v=1").then((r) => r.ok ? r.json() : null).then((m) => {
+      if (!m || !m.lines) return;
+      const cols = (l) => l.g.map((g) =>
+        '<div class="mega-col">' + (g.h ? '<a class="mega-gh" href="' + esc(g.h) + '">' + esc(g.t) + "</a>" : '<span class="mega-gh">' + esc(g.t) + "</span>") +
+        "<ul>" + g.i.map((i) => '<li><a href="' + esc(i.h) + '">' + esc(i.t) + "</a></li>").join("") + "</ul></div>").join("");
+      // Desktop panel
+      const panel = document.createElement("div");
+      panel.className = "mega";
+      panel.id = "megaMenu";
+      panel.setAttribute("role", "region");
+      panel.setAttribute("aria-label", m.all.t);
+      panel.innerHTML =
+        '<div class="mega-shell"><ul class="mega-lines">' +
+        m.lines.map((l, n) => (n && l.grp !== m.lines[n - 1].grp ? '<li class="mega-sep" aria-hidden="true"></li>' : "") +
+          '<li><a href="' + esc(l.h) + '" data-line="' + l.id + '"' + (n ? "" : ' class="is-active"') + ">" + esc(l.t) + chev + "</a></li>").join("") +
+        '<li class="mega-all"><a href="' + esc(m.all.h) + '">' + esc(m.all.t) + " &rarr;</a></li></ul>" +
+        '<div class="mega-panels">' + m.lines.map((l, n) =>
+          '<div class="mega-panel' + (n ? "" : " is-active") + '" data-line="' + l.id + '"><div class="mega-cols">' + cols(l) + "</div>" +
+          '<a class="mega-feature" href="' + esc(l.h) + '"><span class="mega-img"><img src="' + esc(l.img) + '" alt="" loading="lazy" decoding="async"></span>' +
+          "<strong>" + esc(l.t) + "</strong><span>" + esc(l.d) + '</span><em>' + esc(m.ui.viewall) + " &rarr;</em></a></div>").join("") +
+        "</div></div>" +
+        '<div class="mega-help"><div class="mega-help-in"><span>' + esc(m.ui.help) + '</span><a class="mega-wa" href="' + WA + '" target="_blank" rel="noopener">' + esc(m.ui.wa) + '</a><a class="mega-q" href="' + esc(m.quote) + '">' + esc(m.ui.quote) + "</a></div></div>";
+      header.appendChild(panel);
+      // Phone accordion (replaces the 5 static links inside the drawer)
+      const acc = document.createElement("div");
+      acc.className = "mega-m";
+      acc.innerHTML = m.lines.map((l) =>
+        "<details><summary>" + esc(l.t) + "</summary><div class=\"mega-m-body\">" +
+        l.g.map((g) => '<p class="mega-m-gh">' + (g.h ? '<a href="' + esc(g.h) + '">' + esc(g.t) + "</a>" : esc(g.t)) + "</p><ul>" +
+          g.i.map((i) => '<li><a href="' + esc(i.h) + '">' + esc(i.t) + "</a></li>").join("") + "</ul>").join("") +
+        '<a class="mega-m-all" href="' + esc(l.h) + '">' + esc(m.ui.viewall) + " &rarr;</a></div></details>").join("") +
+        '<a class="mega-m-all mega-m-top" href="' + esc(m.all.h) + '">' + esc(m.all.t) + " &rarr;</a>";
+      ddMenu.classList.add("has-mega");
+      ddMenu.appendChild(acc);
+      ddMenu.querySelectorAll("details").forEach((d) => d.addEventListener("toggle", () => {
+        if (d.open) ddMenu.querySelectorAll("details").forEach((o) => { if (o !== d) o.open = false; });
+      }));
+
+      // Desktop open/close (hover with small delays, caret button for touch/keyboard)
+      const desk = window.matchMedia("(min-width: 961px)");
+      const btn = dd.querySelector(".nav-dd-btn");
+      let t = null;
+      const setOpen = (open) => {
+        clearTimeout(t);
+        panel.classList.toggle("is-open", open);
+        header.classList.toggle("mega-open", open);
+        dd.classList.toggle("is-open", open);
+        if (btn) btn.setAttribute("aria-expanded", open ? "true" : "false");
+      };
+      const later = (open, ms) => { clearTimeout(t); t = setTimeout(() => setOpen(open), ms); };
+      dd.classList.add("has-mega");
+      [dd, panel].forEach((el) => {
+        el.addEventListener("mouseenter", (e) => { if (desk.matches && e.pointerType !== "touch") later(true, panel.classList.contains("is-open") ? 0 : 120); });
+        el.addEventListener("mouseleave", () => { if (desk.matches) later(false, 200); });
+      });
+      if (btn) btn.addEventListener("click", (e) => { if (!desk.matches) return; e.stopImmediatePropagation(); setOpen(!panel.classList.contains("is-open")); }, true);
+      document.addEventListener("click", (e) => { if (!panel.contains(e.target) && !dd.contains(e.target)) setOpen(false); });
+      document.addEventListener("keydown", (e) => { if (e.key === "Escape" && panel.classList.contains("is-open")) { setOpen(false); if (btn) btn.focus(); } });
+      panel.addEventListener("focusout", (e) => { if (!panel.contains(e.relatedTarget) && !dd.contains(e.relatedTarget)) setOpen(false); });
+      const show = (id) => {
+        panel.querySelectorAll("[data-line]").forEach((x) => x.classList.toggle("is-active", x.dataset.line === id));
+      };
+      let st = null;
+      panel.querySelectorAll(".mega-lines a[data-line]").forEach((a) => {
+        a.addEventListener("mouseenter", () => { clearTimeout(st); st = setTimeout(() => show(a.dataset.line), 60); });
+        a.addEventListener("mouseleave", () => clearTimeout(st));
+        a.addEventListener("focus", () => show(a.dataset.line));
+        a.addEventListener("click", (e) => {
+          // Touch: first tap shows the machines, second tap opens the line page
+          if (!a.classList.contains("is-active") && !matchMedia("(hover: hover)").matches) { e.preventDefault(); show(a.dataset.line); }
+        });
+      });
+      if (desk.matches && dd.matches(":hover")) setOpen(true);
+      window.addEventListener("scroll", () => { if (panel.classList.contains("is-open") && window.scrollY > 0 && !header.classList.contains("header-scrolled")) setOpen(false); }, { passive: true });
+    }).catch(() => {});
+  })();
+
+  // Products page (2026-11-16): sticky product-line bar once the hero tabs scroll away,
+  // current line highlighted; long buyer-help sections fold into accordions so the
+  // machines come first. Content stays in the DOM (SEO), only folded.
+  (() => {
+    const hero = document.querySelector(".machines-hero");
+    const jump = hero && hero.querySelector(".line-jump");
+    if (!jump) return;
+    const bar = document.createElement("div");
+    bar.className = "line-bar";
+    const quote = hero.querySelector(".btn-primary");
+    bar.innerHTML = '<div class="line-bar-in"></div>';
+    const inner = bar.firstChild;
+    const ul = jump.cloneNode(true);
+    ul.removeAttribute("aria-label");
+    ul.className = "line-bar-list";
+    inner.appendChild(ul);
+    if (quote) { const q = quote.cloneNode(true); q.className = "line-bar-q"; inner.appendChild(q); }
+    document.body.appendChild(bar);
+    const header = document.querySelector(".site-header");
+    const place = () => { bar.style.top = (header ? Math.max(0, header.getBoundingClientRect().bottom) : 0) + "px"; };
+    new IntersectionObserver(([e]) => { place(); bar.classList.toggle("is-shown", !e.isIntersecting && e.boundingClientRect.top < 0); }).observe(jump);
+    window.addEventListener("scroll", place, { passive: true });
+    const links = [...ul.querySelectorAll("a[href^='#']")];
+    const secs = links.map((a) => document.querySelector(a.getAttribute("href"))).filter(Boolean);
+    const spy = () => {
+      const y = 200; let cur = null;
+      secs.forEach((s) => { if (s.getBoundingClientRect().top < y) cur = s.id; });
+      links.forEach((a) => {
+        const on = a.getAttribute("href") === "#" + cur;
+        if (on && !a.classList.contains("is-current")) ul.scrollTo({ left: a.offsetLeft - 12, behavior: "smooth" });
+        a.classList.toggle("is-current", on);
+      });
+    };
+    window.addEventListener("scroll", spy, { passive: true });
+  })();
+
+  // Fold long secondary sections (products page help blocks, homepage .fold-me)
+  (() => {
+    // Fold the long help sections
+    const sel = document.querySelector(".machines-hero") ? "#buyers-guide, #comparison, #industries, section.fold-me" : "section.fold-me";
+    const fold = [...document.querySelectorAll(sel)];
+    fold.forEach((sec) => {
+      const shell = sec.querySelector(".shell") || sec;
+      const h2 = shell.querySelector("h2");
+      if (!h2) return;
+      const d = document.createElement("details");
+      d.className = "fold";
+      const sum = document.createElement("summary");
+      sum.appendChild(h2.cloneNode(true));
+      d.appendChild(sum);
+      const body = document.createElement("div");
+      body.className = "fold-body";
+      [...shell.childNodes].forEach((n) => body.appendChild(n));
+      const hh = body.querySelector("h2"); if (hh) hh.remove();
+      d.appendChild(body);
+      shell.appendChild(d);
+      sec.classList.add("is-folded");
+    });
+  })();
+
+  // Insights hub (2026-11-16): show the first 6 guides per topic, "Show all" opens the
+  // rest; typing in the filter shows every match.
+  (() => {
+    const groups = [...document.querySelectorAll("[data-insight-group]")];
+    if (!groups.length) return;
+    const N = 6;
+    groups.forEach((g) => {
+      const arts = g.querySelectorAll(".insights-list article");
+      if (arts.length <= N + 2) return;
+      g.classList.add("ig-collapsed");
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = "ig-more";
+      b.textContent = "Show all " + arts.length + " guides";
+      b.addEventListener("click", () => { g.classList.remove("ig-collapsed"); b.remove(); });
+      g.appendChild(b);
+    });
+    const inp = document.getElementById("insightsFilter");
+    if (inp) inp.addEventListener("input", () => document.body.classList.toggle("ig-filtering", !!inp.value.trim()));
+  })();
+
   // Site search — button injected into the header; index lazy-loaded from
   // /search-index.json on first open (regen via _scripts/gen_search_index.py)
   (() => {
