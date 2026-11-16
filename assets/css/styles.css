@@ -5700,7 +5700,7 @@ main .btn, main button[type="submit"], .contact-form button[type="submit"] { tex
   .site-header-inner { align-items: center; }
   .site-header-inner > .site-search-btn, .site-header-inner > .nav-toggle, .site-header-inner > .lang-switcher { align-self: center; margin-top: 0; margin-bottom: 0; }
 }
-/* Chinese pages: no letter-spacing on CJK labels */
+/* zh pages: no letter-spacing on CJK labels */
 html[lang^="zh"] body *, html[lang^="zh"] .eyebrow, html[lang^="zh"] label { letter-spacing: 0 !important; }
 .cat-pill { transition: opacity .25s; }
 /* line hubs: space above group headings; spec table scrolls sideways on phones instead of 1-word columns */
@@ -5734,3 +5734,14 @@ html[lang^="zh"] body *, html[lang^="zh"] .eyebrow, html[lang^="zh"] label { let
 }
 body.menu-open::before { display: none; }
 @media (max-width: 900px) { .site-nav .nav-wa { align-self: stretch; box-sizing: border-box; max-width: 100%; font-size: .9rem; padding: .8rem .6rem; } }
+/* folded long sections (fold_long_pages_1116j): no big section padding / alternating bands around a closed accordion */
+section:has(> .shell > details.fold-sec:only-child), section:has(> .shell > details.fold-sec:first-child:last-child) { padding-block: 0 !important; background: transparent !important; border: 0 !important; }
+section:has(> .shell > details.fold-sec:only-child) + section:not(:has(> .shell > details.fold-sec)) { margin-top: 2.5rem; }
+details.fold-sec > .pd-acc-body { padding-bottom: 1.6rem; }
+details.fold-sec + details.fold-sec { border-top: 1px solid var(--border); }
+/* line hubs on phones: two cards per row, title only */
+@media (max-width: 640px) {
+  .machines-featured-grid { grid-template-columns: 1fr 1fr !important; gap: 12px !important; }
+  .machines-featured-grid .machines-card h3 { font-size: .92rem; line-height: 1.3; margin: .5rem 0 0; }
+  .machines-featured-grid .machines-card p { display: none; }
+}

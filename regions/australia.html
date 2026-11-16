@@ -23,7 +23,7 @@
   <meta name="twitter:site" content="@taokron" />
   <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
   <link rel="manifest" href="/site.webmanifest" />
-  <link rel="stylesheet" href="../assets/css/styles.css?v=64" />
+  <link rel="stylesheet" href="../assets/css/styles.css?v=65" />
   <script type="application/ld+json">
   {"@context":"https://schema.org","@graph":[
     {"@type":"Organization","@id":"https://taokron.com/#author-engineering","name":"Taokron Engineering Team","url":"https://taokron.com/about","description":"The Taokron engineering team: HVAC ductwork machinery specification, commissioning and service support.","parentOrganization":{"@id":"https://taokron.com/#org"},"knowsAbout":["HVAC duct machinery","Spiral tubeformer","TDF flange","Auto duct production line","SMACNA","AS/NZS 4254","EN 1505","EN 1506"]},
@@ -67,6 +67,7 @@
               <a href="../welding-automation/" data-i18n="nav.cat.welding">Welding &amp; Cutting Automation</a>
               <span class="nav-dd-group" data-i18n="nav.grp.components">Components</span>
               <a href="../duct-fittings/" data-i18n="nav.cat.fittings">Duct Fittings &amp; Components</a>
+              <a href="../duct-materials/" data-i18n="nav.cat.materials">Duct Materials</a>
             </div>
           </div>
           <a href="../insights/" data-i18n="nav.insights">Insights</a>
@@ -76,7 +77,7 @@
       </div>
     </div>
   </header>
-  <main id="main">
+  <main data-folded id="main">
     <nav class="breadcrumbs-wrap"><div class="shell"><nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="../" data-i18n="nav.home">Home</a></li><li><a href="../regions/" data-i18n="regions.eyebrow">Regions</a></li><li aria-current="page"><span data-i18n="regions.au.breadcrumb">Australia</span></li></ol></nav></div></nav>
     <section class="section page-hero bg-subtle">
       <div class="shell">
@@ -134,30 +135,30 @@
         <h2 data-i18n="regions.common.support">Local support</h2>
         <p data-i18n="regions.au.p.support">Australia office liaison available in Box Hill North, VIC. Spare parts are coordinated through the Taokron Australia office. Remote support is available via WhatsApp (+61 435 074 994) and email (sales@taokron.com), with engineer response within 12 hours.</p>
 
-        <h2 data-i18n="regions.au.h2.asnzs">AS/NZS 4254 and Australian construction standards</h2>
-        <p data-i18n-html="regions.au.p.asnzs">HVAC ductwork in Australia is governed by <strong>AS/NZS 4254.1</strong> (low-pressure) and <strong>AS/NZS 4254.2</strong> (medium and high-pressure) duct construction standards, which set minimum sheet gauges, reinforcement spacing, joint sealing classes and air-leakage limits. A common requirement on medium-pressure work is <strong>tight TDF flange seam control</strong> — this is a function of forming-station tolerance on the duct line, not just operator skill, and Taokron's SBAL-V auto duct line is specified accordingly with ±0.2 mm flange-bend tolerance as standard.</p>
+        <details class="pd-acc fold-sec"><summary><h2 data-i18n="regions.au.h2.asnzs">AS/NZS 4254 and Australian construction standards</h2></summary><div class="pd-acc-body">
+        <p data-i18n-html="regions.au.p.asnzs">HVAC ductwork in Australia is governed by <strong>AS/NZS 4254.1</strong> (low-pressure) and <strong>AS/NZS 4254.2</strong> (medium and high-pressure) duct construction standards, which set minimum sheet gauges, reinforcement spacing, joint sealing classes and air-leakage limits. A common requirement on medium-pressure work is <strong>tight TDF flange seam control</strong> — this is a function of forming-station tolerance on the duct line, not just operator skill, and Taokron's SBAL-V auto duct line is specified accordingly with ±0.2 mm flange-bend tolerance as standard.</p></div></details>
 
-        <h2 data-i18n="regions.au.h2.power">Power supply, voltage and electrical compliance</h2>
-        <p data-i18n-html="regions.au.p.power">Australian sites run <strong>415V three-phase / 50Hz</strong> as standard for industrial equipment, which matches Taokron's default European spec — no transformer or frequency conversion required. Taokron machines for Australia ship with electrical cabinets pre-wired to 415V/50Hz with Schneider, Siemens or Mitsubishi components compatible with local electrical compliance under AS/NZS 3000 (the Wiring Rules). Optional upgrades include emergency-stop circuits configured to local requirements and additional EMC filtering for sites with strict electromagnetic interference limits.</p>
+        <details class="pd-acc fold-sec"><summary><h2 data-i18n="regions.au.h2.power">Power supply, voltage and electrical compliance</h2></summary><div class="pd-acc-body">
+        <p data-i18n-html="regions.au.p.power">Australian sites run <strong>415V three-phase / 50Hz</strong> as standard for industrial equipment, which matches Taokron's default European spec — no transformer or frequency conversion required. Taokron machines for Australia ship with electrical cabinets pre-wired to 415V/50Hz with Schneider, Siemens or Mitsubishi components compatible with local electrical compliance under AS/NZS 3000 (the Wiring Rules). Optional upgrades include emergency-stop circuits configured to local requirements and additional EMC filtering for sites with strict electromagnetic interference limits.</p></div></details>
 
-        <h2 data-i18n="regions.au.h2.buyer">Australian buyer profile and project types</h2>
-        <p data-i18n-html="regions.au.p.buyer">Australian buyers tend to fall into four groups. <strong>Tier-one mechanical contractors</strong> running airport, hospital, mall and high-rise commercial projects in Sydney, Melbourne and Brisbane would typically look at a complete SBAL-V auto duct line plus a Φ100–1600 spiral tubeformer to cover both rectangular and round duct in a single shop. <strong>Specialist duct fabricators</strong> supplying multiple HVAC contractors tend to add gore-lockers, elbow makers and accessory fitting equipment to broaden their range. <strong>Mining and resource sector</strong> buyers in WA and Queensland typically prioritise robust mechanical construction and IP-rated electrical cabinets for remote-site environments. <strong>Cleanroom and pharmaceutical</strong> projects in Melbourne and Sydney biotech corridors typically call for stainless steel duct on dedicated stainless lines, often with closed welding and certified material traceability.</p>
+        <details class="pd-acc fold-sec"><summary><h2 data-i18n="regions.au.h2.buyer">Australian buyer profile and project types</h2></summary><div class="pd-acc-body">
+        <p data-i18n-html="regions.au.p.buyer">Australian buyers tend to fall into four groups. <strong>Tier-one mechanical contractors</strong> running airport, hospital, mall and high-rise commercial projects in Sydney, Melbourne and Brisbane would typically look at a complete SBAL-V auto duct line plus a Φ100–1600 spiral tubeformer to cover both rectangular and round duct in a single shop. <strong>Specialist duct fabricators</strong> supplying multiple HVAC contractors tend to add gore-lockers, elbow makers and accessory fitting equipment to broaden their range. <strong>Mining and resource sector</strong> buyers in WA and Queensland typically prioritise robust mechanical construction and IP-rated electrical cabinets for remote-site environments. <strong>Cleanroom and pharmaceutical</strong> projects in Melbourne and Sydney biotech corridors typically call for stainless steel duct on dedicated stainless lines, often with closed welding and certified material traceability.</p></div></details>
 
-        <h2 data-i18n="regions.au.h2.logistics">Logistics and lead time to Australia</h2>
-        <p data-i18n="regions.au.p.logistics">Taokron coordinates delivery and on-site installation Australia-wide — across Sydney, Melbourne, Brisbane, Adelaide, Perth and regional centres. Standard build time is about 30–45 days for single machines and 45–75 days for full auto duct lines, so total order-to-commissioning is approximately 2.5–3.5 months for a single machine and 3.5–5 months for a complete line. Taokron manages delivery scheduling and supplies full AS/NZS compliance documentation — CE declaration of conformity and machine test report as standard — so the fabricator's team can focus on site preparation for the installation and operator-training visit.</p>
+        <details class="pd-acc fold-sec"><summary><h2 data-i18n="regions.au.h2.logistics">Logistics and lead time to Australia</h2></summary><div class="pd-acc-body">
+        <p data-i18n="regions.au.p.logistics">Taokron coordinates delivery and on-site installation Australia-wide — across Sydney, Melbourne, Brisbane, Adelaide, Perth and regional centres. Standard build time is about 30–45 days for single machines and 45–75 days for full auto duct lines, so total order-to-commissioning is approximately 2.5–3.5 months for a single machine and 3.5–5 months for a complete line. Taokron manages delivery scheduling and supplies full AS/NZS compliance documentation — CE declaration of conformity and machine test report as standard — so the fabricator's team can focus on site preparation for the installation and operator-training visit.</p></div></details>
 
-        <h2 data-i18n="regions.au.h2.aftersales">After-sales: warranty, training and Box Hill North office</h2>
+        <details class="pd-acc fold-sec"><summary><h2 data-i18n="regions.au.h2.aftersales">After-sales: warranty, training and Box Hill North office</h2></summary><div class="pd-acc-body">
         <p data-i18n-html="regions.au.p.aftersales">Standard 12-month warranty on mechanical and electrical components, with spare parts such as bearings, drives and PLCs available after the warranty period. On-site installation and operator training are delivered by the Taokron team during commissioning and are quoted per engineer-day with the machine. The Taokron Australia office at <strong>5 Twyford Street, Box Hill North VIC 3129</strong> handles English-language pre-sales coordination, AS/NZS compliance documentation, and post-sale liaison for Australia and Pacific customers, with direct line on WhatsApp +61 435 074 994.</p>
 
-        <p class="cta-inline" data-i18n-html="regau.p_1"><a class="btn btn-primary" href="../contact?source=region-australia" data-i18n-html="regions.au.cta">Request a quotation for Australia &rarr;</a></p>
+        <p class="cta-inline" data-i18n-html="regau.p_1"><a class="btn btn-primary" href="../contact?source=region-australia" data-i18n-html="regions.au.cta">Request a quotation for Australia &rarr;</a></p></div></details>
 
-        <h2>Reference projects in Australia</h2>
+        <details class="pd-acc fold-sec"><summary><h2>Reference projects in Australia</h2></summary><div class="pd-acc-body">
         <p>Our two newest Australian installs, both with photos and video from site: <a href="../case-studies/australia-kavanagh-sydney-spiral-duct">Kavanagh Industries in Sydney</a>, an SBTF-1602 spiral tubeformer commissioned in October 2026, and <a href="../case-studies/australia-airtemp-canberra-duct-shop">Airtemp Canberra</a>, a complete duct shop commissioned in Fyshwick, ACT in September 2026.</p>
 
-        <p><strong>Meet us in Brisbane:</strong> Taokron exhibits at <a href="../arbs-qld-2027">ARBS QLD 2027</a>, 2 to 3 June 2027, Halls 3, Stand 122.</p>
+        <p><strong>Meet us in Brisbane:</strong> Taokron exhibits at <a href="../arbs-qld-2027">ARBS QLD 2027</a>, 2 to 3 June 2027, Halls 3, Stand 122.</p></div></details>
 
-        <h2 data-i18n="regions.au.h2.office">The Taokron Australia office and Pacific coverage</h2>
-        <p data-i18n-html="regions.au.p.office">The Taokron Australia office at 5 Twyford Street, Box&nbsp;Hill&nbsp;North VIC 3129 was established to give Australian and New Zealand customers a local-language presales contact, an Australian time-zone phone line, and continuous after-sales liaison in the Australian time zone. The Australia office handles enquiry intake, technical proposal preparation, AS/NZS compliance documentation and spare-parts coordination, and is the contact point for New Zealand and Pacific enquiries. The Taokron engineering team supports every machine, with routine commercial questions resolved through the Australia office in local business hours.</p>
+        <details class="pd-acc fold-sec"><summary><h2 data-i18n="regions.au.h2.office">The Taokron Australia office and Pacific coverage</h2></summary><div class="pd-acc-body">
+        <p data-i18n-html="regions.au.p.office">The Taokron Australia office at 5 Twyford Street, Box&nbsp;Hill&nbsp;North VIC 3129 was established to give Australian and New Zealand customers a local-language presales contact, an Australian time-zone phone line, and continuous after-sales liaison in the Australian time zone. The Australia office handles enquiry intake, technical proposal preparation, AS/NZS compliance documentation and spare-parts coordination, and is the contact point for New Zealand and Pacific enquiries. The Taokron engineering team supports every machine, with routine commercial questions resolved through the Australia office in local business hours.</p></div></details>
 
         <h2 data-i18n="regions.au.h2.faq">Frequently asked questions for Australian buyers</h2>
         <details><summary data-i18n="regions.au.faq.q1">Are Taokron machines compliant with AS/NZS 4254?</summary><p data-i18n-html="regions.au.faq.a1">Yes. The machines themselves are compliance-neutral &mdash; the standard governs duct construction &mdash; but the SBAL-V is specified to the tolerances Australian medium-pressure work requires, and Taokron engineers can advise on the right tooling configuration for each AS/NZS pressure class.</p></details>
@@ -165,11 +166,11 @@
         <details><summary data-i18n="regions.au.faq.q3">Does Taokron install and commission on site in Australia?</summary><p data-i18n-html="regions.au.faq.a3">Yes. A 3&ndash;7 day on-site installation, commissioning and operator-training visit is included with every machine purchase, coordinated through the Taokron Australia office in Box&nbsp;Hill&nbsp;North, VIC.</p></details>
         <details><summary data-i18n="regions.au.faq.q4">What is the typical lead time for a Taokron duct line in Australia?</summary><p data-i18n-html="regions.au.faq.a4">Allow roughly 4&ndash;5&nbsp;months from order to on-site commissioning for a single machine and 6&ndash;8&nbsp;months for a complete automatic duct line, covering build, delivery and installation. Taokron confirms a firm schedule at order.</p></details>
 
-        <h2 data-i18n="regions.common.casestudy">Case study from the region</h2>
+        <details class="pd-acc fold-sec"><summary><h2 data-i18n="regions.common.casestudy">Case study from the region</h2></summary><div class="pd-acc-body">
         <p><strong>Newest install, October 2026:</strong> <a href="../case-studies/australia-kavanagh-sydney-spiral-duct">Kavanagh Industries</a>, a commercial ductwork manufacturer in Smithfield, Sydney, added an SBTF-1602 spiral tubeformer for round duct from Φ80 to Φ1600 mm. We delivered it door to door, installed it and trained their operators on site.</p>
-        <p><strong>September 2026:</strong> <a href="../case-studies/australia-airtemp-canberra-duct-shop">Airtemp Canberra</a> commissioned a complete duct shop in Fyshwick, ACT: an SBAL-III auto duct line with coil rack, plasma cutter, TDF flange former, lockformer, folder, corner mounting machine, seam closer and roll bender. The case study has photos from commissioning week.</p>
+        <p><strong>September 2026:</strong> <a href="../case-studies/australia-airtemp-canberra-duct-shop">Airtemp Canberra</a> commissioned a complete duct shop in Fyshwick, ACT: an SBAL-III auto duct line with coil rack, plasma cutter, TDF flange former, lockformer, folder, corner mounting machine, seam closer and roll bender. The case study has photos from commissioning week.</p></div></details>
 
-        <h2 data-i18n="regions.common.other">Other regions we serve</h2>
+        <details class="pd-acc fold-sec"><summary><h2 data-i18n="regions.common.other">Other regions we serve</h2></summary><div class="pd-acc-body">
         <ul class="related-links">
           <li><a href="../insights/duct-machine-voltage-frequency-by-country">Duct Machine Voltage and Frequency by Country &rarr;</a></li>
           <li><a href="../insights/duct-machine-brands-who-owns-whom">Who Owns Which Duct Machine Brand? The 2026 Map &rarr;</a></li>
@@ -177,7 +178,7 @@
           <li data-i18n-html="regions.au.other.me"><a href="middle-east">HVAC Duct Machinery in the Middle East</a> &mdash; UAE, Saudi Arabia, Qatar, Oman.</li>
           <li data-i18n-html="regions.au.other.sea"><a href="southeast-asia">HVAC Duct Machinery in Southeast Asia</a> &mdash; Vietnam, Indonesia, Thailand, Malaysia, Philippines.</li>
           <li data-i18n-html="regions.common.allregions"><a href="./">All regions served by Taokron &rarr;</a></li>
-        </ul>
+        </ul></div></details>
 
         <aside class="related-guides">
           <p class="eyebrow" data-i18n="common.relatedguides">Related guides</p>
@@ -198,10 +199,10 @@
         <div class="catalogue-box product-quote-box">
           <div class="catalogue-copy">
             <p class="eyebrow" data-i18n="pq.eyebrow">Price request</p>
-            <h2 data-i18n="pq2.title">Ask for a quotation</h2>
+            <details class="pd-acc fold-sec"><summary><h2 data-i18n="pq2.title">Ask for a quotation</h2></summary><div class="pd-acc-body">
             <p data-i18n="pq2.lead">Tell us what you make (duct, roll-formed profiles, sheet, welded parts or a fittings list) and where the machines will run. A Taokron engineer replies within 12 hours with a sized quotation, plus a layout drawing for duct lines.</p>
             <p class="product-quote-for"><span data-i18n="pq.for">Quotation for</span>: <strong data-i18n="regions.au.title">HVAC Duct Machinery in Australia</strong></p>
-            <p class="catalogue-note"><span data-i18n="pq.note">Several machines or a complete duct line?</span> <a href="../contact?source=region-australia" data-i18n="pq.notelink">Use the full inquiry form</a></p>
+            <p class="catalogue-note"><span data-i18n="pq.note">Several machines or a complete duct line?</span> <a href="../contact?source=region-australia" data-i18n="pq.notelink">Use the full inquiry form</a></p></div></details>
           </div>
           <form class="catalogue-form product-quote-form" id="productQuoteForm" action="https://formsubmit.co/e7da3d58c729f341c2da6d4a285e086b" method="POST">
             <input type="hidden" name="_subject" value="Quotation request: HVAC Duct Machinery in Australia (taokron.com)" />

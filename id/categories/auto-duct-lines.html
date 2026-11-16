@@ -33,7 +33,7 @@
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="/site.webmanifest" rel="manifest"/>
 <script>document.documentElement.classList.add("js")</script>
-<link href="/assets/css/styles.css?v=64" rel="stylesheet"/>
+<link href="/assets/css/styles.css?v=65" rel="stylesheet"/>
 <script type="application/ld+json">
   {"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://taokron.com/#author-engineering", "name": "Taokron Engineering Team", "url": "https://taokron.com/about", "description": "The Taokron engineering team: HVAC ductwork machinery specification, commissioning and service support.", "parentOrganization": {"@id": "https://taokron.com/#org"}, "knowsAbout": ["HVAC duct machinery", "Spiral tubeformer", "TDF flange", "Auto duct production line", "SMACNA", "AS/NZS 4254", "EN 1505", "EN 1506"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://taokron.com/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://taokron.com/machines"}, {"@type": "ListItem", "position": 3, "name": "Auto Duct Production Lines", "item": "https://taokron.com/categories/auto-duct-lines"}]}, {"@type": "CollectionPage", "@id": "https://taokron.com/categories/auto-duct-lines#collection", "name": "Auto Duct Production Lines", "description": "U-shape rectangular duct fabrication lines from entry-level SBAL-II to flagship SBAL-V output — coil in, finished duct out.", "url": "https://taokron.com/categories/auto-duct-lines", "inLanguage": "id", "isPartOf": {"@id": "https://taokron.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://taokron.com/assets/images/sbal-v.jpg"}, "publisher": {"@id": "https://taokron.com/#org"}, "mainEntity": {"@id": "https://taokron.com/categories/auto-duct-lines#products"}, "datePublished": "2026-04-09T00:00:00+10:00", "dateModified": "2026-04-09T00:00:00+10:00", "lastReviewed": "2026-04-09", "reviewedBy": {"@id": "https://taokron.com/#author-engineering"}}, {"@type": "ItemList", "@id": "https://taokron.com/categories/auto-duct-lines#products", "name": "Auto Duct Production Lines", "numberOfItems": 4, "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://taokron.com/product/sbal-v", "name": "Auto Duct Line SBAL-V"}, {"@type": "ListItem", "position": 2, "url": "https://taokron.com/product/automatic-drive-cleat", "name": "Automatic C-Driven Slip Duct Line SBAL-V-1250C"}, {"@type": "ListItem", "position": 3, "url": "https://taokron.com/product/sbal-iii", "name": "Auto Duct Line SBAL-III"}, {"@type": "ListItem", "position": 4, "url": "https://taokron.com/product/rectangular-duct-line-ii", "name": "Auto Duct Line SBAL-II"}]}, {"@type": "FAQPage", "@id": "https://taokron.com/categories/auto-duct-lines#faq", "mainEntity": [{"@type": "Question", "name": "How much floor space do I need for an SBAL-V line?", "acceptedAnswer": {"@type": "Answer", "text": "A standard SBAL-V installation needs roughly 25 m length by 5 m width for the main line, plus a 4 m x 3 m area for coil decoiling at the feed end and a 3 m buffer at the exit for finished duct handling. We provide a to-scale GA drawing during quotation so you can plan the exact footprint against your bay."}}, {"@type": "Question", "name": "Can the line handle stainless steel?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — SBAL-V and SBAL-III are both rated for 304/316 stainless steel up to 1.2 mm. Stainless runs need slightly reduced speed and more frequent tool inspection, but the machine geometry does not change. If you plan majority-stainless production, we recommend specifying a stainless-duty tool set at order."}}, {"@type": "Question", "name": "What is the typical commissioning time?", "acceptedAnswer": {"@type": "Answer", "text": "Factory Acceptance Test (FAT) takes 3-5 working days with the customer present. On-site commissioning after delivery is typically 5-10 days with 1-2 Taokron engineers, including mechanical alignment, electrical hookup, PLC calibration and operator training on the first production run."}}, {"@type": "Question", "name": "Is training for our operators included?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Operator training is part of the commissioning visit and covers PLC operation, tooling changeover, preventive maintenance schedule and troubleshooting. We also maintain video training material and offer remote support via WhatsApp after commissioning."}}]}]}
   </script>
@@ -62,6 +62,7 @@
     <a href="/welding-automation/" data-i18n="nav.cat.welding">Otomasi las dan potong</a>
     <span class="nav-dd-group" data-i18n="nav.grp.components">Komponen</span>
     <a href="/duct-fittings/" data-i18n="nav.cat.fittings">Fitting dan komponen saluran</a>
+    <a href="/duct-materials/" data-i18n="nav.cat.materials">Material ducting</a>
   </div>
 </div>
 <a data-i18n="nav.insights" href="/id/insights/">Wawasan</a>
@@ -71,7 +72,7 @@
 </div>
 </div>
 </header>
-<main class="category-page" id="main">
+<main data-folded class="category-page" id="main">
 <nav class="breadcrumbs-wrap"><div class="shell"><nav aria-label="Breadcrumb" class="breadcrumbs"><ol><li><a data-i18n="nav.home" href="/id/">Beranda</a></li><li data-i18n-html="cat.autoductlines.li_1"><a href="/id/machines">Mesin</a></li><li aria-current="page" data-i18n-html="cat.autoductlines.li_2"><span>Lini Produksi Duct Otomatis</span></li></ol></nav></div></nav>
 <section class="section page-hero bg-subtle">
 <div class="shell">
@@ -228,30 +229,30 @@
 <div class="shell">
 <div class="content-narrow">
 <!-- batch27-cat-expansion -->
-<h2 data-i18n="cat.autoductlines.h2_6">Pola integrasi bengkel</h2>
-<p data-i18n-html="cat.autoductlines.p_16">Lini saluran otomatis Taokron adalah pusat bengkel saluran persegi HVAC modern dan menggantikan apa yang dulunya 6–8 stasiun terpisah. Pada tata letak tipikal, lini menempati satu lorong lurus 30 m dengan gudang gulungan di hulu, lini SBAL-V di tengah, dan buffer saluran jadi plus zona pengepakan di hilir. Pembentuk flensa TDF terintegrasi inline di SBAL-V, jadi tidak ada stasiun flensa terpisah. Sebagian besar bengkel SBAL-V juga punya lorong paralel dengan mesin saluran spiral untuk alur saluran bundar — Taokron memasok mesin yang serasi dan gambar tata letak kedua lorong dalam penawaran yang sama.</p>
-<h2 data-i18n="cat.autoductlines.h2_7">Panduan pembeli</h2>
-<p data-i18n-html="cat.autoductlines.p_17">Pembeli lini duct otomatis hampir selalu sedang meningkatkan dari bengkel manual atau semi-otomatis. Mereka telah mencapai batas biaya tenaga kerja, batas output, atau keduanya, dan menginginkan satu mesin yang memberikan throughput lebih tinggi dengan jumlah operator lebih sedikit. Pertanyaan awal yang tepat adalah target output harian dalam m²/shift: di bawah 800 m²/shift, SBAL-III biasanya merupakan pilihan yang lebih ekonomis; di atas 1.000 m²/shift, SBAL-V biasanya merupakan pilihan jangka panjang yang lebih baik. Insinyur Taokron akan menjalankan model TCO khusus proyek dari empat angka yang sudah Anda ketahui: target harian, biaya tenaga kerja per jam, biaya listrik, dan jumlah shift per hari.</p>
+<details class="pd-acc fold-sec"><summary><h2 data-i18n="cat.autoductlines.h2_6">Pola integrasi bengkel</h2></summary><div class="pd-acc-body">
+<p data-i18n-html="cat.autoductlines.p_16">Lini saluran otomatis Taokron adalah pusat bengkel saluran persegi HVAC modern dan menggantikan apa yang dulunya 6–8 stasiun terpisah. Pada tata letak tipikal, lini menempati satu lorong lurus 30 m dengan gudang gulungan di hulu, lini SBAL-V di tengah, dan buffer saluran jadi plus zona pengepakan di hilir. Pembentuk flensa TDF terintegrasi inline di SBAL-V, jadi tidak ada stasiun flensa terpisah. Sebagian besar bengkel SBAL-V juga punya lorong paralel dengan mesin saluran spiral untuk alur saluran bundar — Taokron memasok mesin yang serasi dan gambar tata letak kedua lorong dalam penawaran yang sama.</p></div></details>
+<details class="pd-acc fold-sec"><summary><h2 data-i18n="cat.autoductlines.h2_7">Panduan pembeli</h2></summary><div class="pd-acc-body">
+<p data-i18n-html="cat.autoductlines.p_17">Pembeli lini duct otomatis hampir selalu sedang meningkatkan dari bengkel manual atau semi-otomatis. Mereka telah mencapai batas biaya tenaga kerja, batas output, atau keduanya, dan menginginkan satu mesin yang memberikan throughput lebih tinggi dengan jumlah operator lebih sedikit. Pertanyaan awal yang tepat adalah target output harian dalam m²/shift: di bawah 800 m²/shift, SBAL-III biasanya merupakan pilihan yang lebih ekonomis; di atas 1.000 m²/shift, SBAL-V biasanya merupakan pilihan jangka panjang yang lebih baik. Insinyur Taokron akan menjalankan model TCO khusus proyek dari empat angka yang sudah Anda ketahui: target harian, biaya tenaga kerja per jam, biaya listrik, dan jumlah shift per hari.</p></div></details>
 </div>
 </div>
 </section>
 <section class="section bg-subtle reveal">
 <div class="shell">
 <div class="content-narrow">
-<h2 data-i18n="cat.autoductlines.h2_8">Kategori terkait</h2>
+<details class="pd-acc fold-sec"><summary><h2 data-i18n="cat.autoductlines.h2_8">Kategori terkait</h2></summary><div class="pd-acc-body">
 <ul class="related-cats">
 <li data-i18n-html="cat.autoductlines.li_3"><a href="/id/categories/spiral-duct-machinery"><strong>Mesin Duct Spiral</strong> — Tubeformer spiral dari Φ80 hingga Φ2500 mm, plus ovalizer, mesin flanging, dan gore-locker untuk duct bulat dan flat-oval.</a></li>
 <li data-i18n-html="cat.autoductlines.li_4"><a href="/id/categories/tdf-and-lockformer"><strong>Flange TDF, Lockformer dan Mesin Jahit</strong> — Mesin mandiri untuk pembentukan flange TDF, jahitan kunci Pittsburgh, penutupan cleat, flange bulat, dan penutupan jahitan ritsleting duct.</a></li>
 <li data-i18n-html="cat.autoductlines.li_5"><a href="/id/categories/cutting-and-forming"><strong>Mesin Potong, Bending dan Pembentukan</strong> — Pemotong plasma dan laser, mesin geser pelat, mesin slitting, mesin lipat, mesin rivet dan peralatan pembentukan pelengkap.</a></li>
 <li data-i18n-html="cat.autoductlines.li_6"><a href="/id/categories/flexible-duct-machinery"><strong>Mesin Duct Fleksibel</strong> — Pembentukan duct fleksibel aluminium (seri SBLR), insulasi, penyusutan, pembentukan duct kanvas dan mesin flex connector.</a></li>
 <li data-i18n-html="cat.autoductlines.li_7"><a href="/id/categories/duct-welding-machines"><strong>Mesin Las Duct</strong> — Las stitch, las seam, las titik, las siku besi otomatis, las elbow, las laser dan las frekuensi menengah untuk bengkel duct HVAC.</a></li>
-</ul>
+</ul></div></details>
 </div>
 </div>
 </section>
 <section class="section reveal">
 <div class="shell"><div class="content-narrow">
-<h2>Buyer's guides &amp; pricing</h2>
+<details class="pd-acc fold-sec"><summary><h2>Buyer's guides &amp; pricing</h2></summary><div class="pd-acc-body">
 <p>Comparing suppliers or budgeting a line? These vendor-neutral guides name the real manufacturers and give realistic 2026 price ranges.</p>
 <ul class="related-links">
 <li><a href="/insights/coil-line-comparison-iowa-precision-engel-vicon-firmac-taokron">Duct Coil Line Comparison 2026: Iowa Precision, Engel, Vicon, Firmac, Taokron →</a></li>
@@ -259,7 +260,7 @@
 <li><a href="/id/insights/best-auto-duct-line-manufacturers">Best Auto Duct Line Manufacturers (vendor-neutral comparison) →</a></li>
 <li><a href="/id/insights/how-much-does-a-duct-machine-cost">How Much Does a Duct Machine Cost? — 2026 price guide →</a></li>
 <li><a href="/id/insights/how-to-set-up-a-duct-fabrication-shop">How to Set Up a Duct Fabrication Shop →</a></li>
-</ul>
+</ul></div></details>
 </div></div>
 </section>
 <section class="section machines-cta reveal">
@@ -274,10 +275,10 @@
 <div class="catalogue-box product-quote-box">
 <div class="catalogue-copy">
 <p class="eyebrow" data-i18n="pq.eyebrow">Permintaan harga</p>
-<h2 data-i18n="pq2.title">Minta penawaran</h2>
+<details class="pd-acc fold-sec"><summary><h2 data-i18n="pq2.title">Minta penawaran</h2></summary><div class="pd-acc-body">
 <p data-i18n="pq2.lead">Beri tahu kami apa yang Anda produksi (saluran, profil roll-forming, pelat, komponen las, atau daftar fitting) dan di mana mesin akan beroperasi. Insinyur Taokron membalas dalam 12 jam dengan penawaran yang sesuai, ditambah gambar tata letak untuk jalur saluran.</p>
 <p class="product-quote-for"><span data-i18n="pq.for">Penawaran untuk</span>: <strong data-i18n="categories.autoductlines.title">Lini Produksi Saluran Otomatis</strong></p>
-<p class="catalogue-note"><span data-i18n="pq.note">Beberapa mesin atau satu lini saluran lengkap?</span> <a data-i18n="pq.notelink" href="/id/contact?source=category-auto-duct-lines">Gunakan formulir permintaan lengkap</a></p>
+<p class="catalogue-note"><span data-i18n="pq.note">Beberapa mesin atau satu lini saluran lengkap?</span> <a data-i18n="pq.notelink" href="/id/contact?source=category-auto-duct-lines">Gunakan formulir permintaan lengkap</a></p></div></details>
 </div>
 <form action="https://formsubmit.co/e7da3d58c729f341c2da6d4a285e086b" class="catalogue-form product-quote-form" id="productQuoteForm" method="POST">
 <input name="_subject" type="hidden" value="Quotation request: Auto Duct Production Lines (taokron.com)"/>

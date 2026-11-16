@@ -22,7 +22,7 @@
   <meta name="twitter:site" content="@taokron" />
   <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
   <link rel="manifest" href="/site.webmanifest" />
-  <link rel="stylesheet" href="../assets/css/styles.css?v=64" />
+  <link rel="stylesheet" href="../assets/css/styles.css?v=65" />
   <script type="application/ld+json">
   {"@context":"https://schema.org","@graph":[
     {"@type":"Organization","@id":"https://taokron.com/#author-engineering","name":"Taokron Engineering Team","url":"https://taokron.com/about","description":"Taokron senior engineers with 30+ years of combined experience in HVAC ductwork machinery design, commissioning and field service across 100+ countries.","parentOrganization":{"@id":"https://taokron.com/#org"},"knowsAbout":["Semiconductor cleanroom HVAC","ISO 14644 ISO 1-3","ULPA filtration","AMC control","Process exhaust scrubbers","SEMI standards","Stainless steel 304L 316L","Electropolish surface finish"]},
@@ -71,6 +71,7 @@
               <a href="../welding-automation/" data-i18n="nav.cat.welding">Welding &amp; Cutting Automation</a>
               <span class="nav-dd-group" data-i18n="nav.grp.components">Components</span>
               <a href="../duct-fittings/" data-i18n="nav.cat.fittings">Duct Fittings &amp; Components</a>
+              <a href="../duct-materials/" data-i18n="nav.cat.materials">Duct Materials</a>
             </div>
           </div>
           <a href="../insights/" data-i18n="nav.insights">Insights</a>
@@ -80,7 +81,7 @@
       </div>
     </div>
   </header>
-  <main id="main">
+  <main data-folded id="main">
     <nav class="breadcrumbs-wrap"><div class="shell"><nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="../">Home</a></li><li><a href="./">Industries</a></li><li aria-current="page"><span>Semiconductor</span></li></ol></nav></div></nav>
 
     <section class="section page-hero bg-subtle">
@@ -109,25 +110,25 @@
         </ul>
 
         <aside class="machine-callout" style="margin:1.5rem 0;padding:1rem 1.1rem;border:1px solid var(--border);border-left:4px solid var(--accent);border-radius:var(--radius)"><p style="margin:0 0 .4rem"><strong>Fab exhaust and cleanroom duct:</strong> <a href="../product/stainless-duct-forming">Stainless Duct Forming Machine</a> &middot; <a href="../product/sbtf-1602">Spiral Tubeformer SBTF-1602</a></p><p style="margin:0"><a href="#quote">Send your duct sizes and get a price within 12 hours &rarr;</a></p></aside>
-        <h2>Taokron machinery for semiconductor fab projects</h2>
+        <details class="pd-acc fold-sec"><summary><h2>Taokron machinery for semiconductor fab projects</h2></summary><div class="pd-acc-body">
         <ul>
           <li><strong>SBTF series spiral tubeformer (stainless variant):</strong> &Phi;80&ndash;&Phi;1,600 mm 304L and 316L stainless coil, mandrel-formed seam standard, orbital TIG longitudinal weld optional, electropolish-grade surface finish achievable, single operator. Typical fab application: ULPA-zone supply, sub-fab return, scrubber pre-treatment.</li>
           <li><strong>SBAL-V auto duct line (stainless variant):</strong> Up to 1,500 mm wide rectangular duct in 304L/316L stainless 0.6&ndash;1.5 mm gauge. TDF flange integration with stainless corner clips. Typical fab application: rectangular acid exhaust, base exhaust, sub-fab plenum return.</li>
           <li><strong>Orbital TIG welding station:</strong> Closed-loop weld parameters for full-penetration root pass plus two filler passes on round duct. Typical application: ULPA-zone supply, fluorine and HF acid exhaust.</li>
           <li><strong>Pickle and passivate equipment:</strong> ASTM A380/A967 surface treatment for non-electropolished stainless duct. Typical application: post-fabrication preparation for ISO Class 5&ndash;7 supply.</li>
           <li><strong>Electropolish equipment:</strong> Bath-type electropolish for round and rectangular sections to achieve Ra &le; 0.4 &micro;m. Typical application: ISO Class 1&ndash;3 lithography supply.</li>
-        </ul>
+        </ul></div></details>
 
-        <h2>Fab projects driving duct demand</h2>
+        <details class="pd-acc fold-sec"><summary><h2>Fab projects driving duct demand</h2></summary><div class="pd-acc-body">
         <p>The current global wave of fab construction includes TSMC Arizona (USD 65 billion total capex, two fabs), Intel Ohio (USD 28 billion, two fabs), Samsung Texas (USD 17 billion, Taylor fab), TSMC Japan Kumamoto (USD 8 billion, JASM joint venture), Micron Idaho and New York (USD 100 billion combined over decade), and GlobalFoundries Singapore Module 7 (USD 4 billion). Each of these projects carries a HVAC duct package equivalent to building a small cleanroom factory inside the fab shell. The duct is fabricated by the regional sheet-metal fabricators supplying these projects rather than by the fab itself &mdash; the wafer fab does not manufacture its own duct.</p>
-        <p>For fabricators evaluating a stainless capability investment to bid into the next wave of fab packages: a stainless-capable SBAL-V auto duct line is a turnkey-tier capital purchase once freight, customs and commissioning are included, with the stainless SBTF spiral tubeformer sitting a band below. Request a current quotation for landed pricing to your port.</p>
+        <p>For fabricators evaluating a stainless capability investment to bid into the next wave of fab packages: a stainless-capable SBAL-V auto duct line is a turnkey-tier capital purchase once freight, customs and commissioning are included, with the stainless SBTF spiral tubeformer sitting a band below. Request a current quotation for landed pricing to your port.</p></div></details>
 
       </div></div>
     </section>
 
     <aside class="section bg-subtle">
       <div class="shell"><div class="content-narrow">
-        <h2>Related guides for semiconductor projects</h2>
+        <details class="pd-acc fold-sec"><summary><h2>Related guides for semiconductor projects</h2></summary><div class="pd-acc-body">
         <ul>
           <li><a href="../insights/duct-machine-factory-acceptance-test-checklist">Duct Machine Factory Acceptance Test Checklist</a></li>
           <li><a href="../insights/how-to-compare-duct-machine-quotations">How to Compare Duct Machine Quotations Line by Line</a></li>
@@ -138,7 +139,7 @@
           <li><a href="cleanroom">Cleanroom industry hub (general)</a></li>
           <li><a href="../categories/spiral-duct-machinery">SBTF spiral tubeformer category</a></li>
           <li><a href="../categories/auto-duct-lines">SBAL-V auto duct line category</a></li>
-        </ul>
+        </ul></div></details>
       </div></div>
     </aside>
 
@@ -165,10 +166,10 @@
         <div class="catalogue-box product-quote-box">
           <div class="catalogue-copy">
             <p class="eyebrow" data-i18n="pq.eyebrow">Price request</p>
-            <h2 data-i18n="pq2.title">Ask for a quotation</h2>
+            <details class="pd-acc fold-sec"><summary><h2 data-i18n="pq2.title">Ask for a quotation</h2></summary><div class="pd-acc-body">
             <p data-i18n="pq2.lead">Tell us what you make (duct, roll-formed profiles, sheet, welded parts or a fittings list) and where the machines will run. A Taokron engineer replies within 12 hours with a sized quotation, plus a layout drawing for duct lines.</p>
             <p class="product-quote-for"><span data-i18n="pq.for">Quotation for</span>: <strong>HVAC Duct Machinery for Semiconductor Fabrication Facilities</strong></p>
-            <p class="catalogue-note"><span data-i18n="pq.note">Several machines or a complete duct line?</span> <a href="../contact?source=industry-semiconductor" data-i18n="pq.notelink">Use the full inquiry form</a></p>
+            <p class="catalogue-note"><span data-i18n="pq.note">Several machines or a complete duct line?</span> <a href="../contact?source=industry-semiconductor" data-i18n="pq.notelink">Use the full inquiry form</a></p></div></details>
           </div>
           <form class="catalogue-form product-quote-form" id="productQuoteForm" action="https://formsubmit.co/e7da3d58c729f341c2da6d4a285e086b" method="POST">
             <input type="hidden" name="_subject" value="Quotation request: HVAC Duct Machinery for Semiconductor Fabrication Facilities (taokron.com)" />

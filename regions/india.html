@@ -24,7 +24,7 @@
   <meta name="twitter:site" content="@taokron" />
   <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
   <link rel="manifest" href="/site.webmanifest" />
-  <link rel="stylesheet" href="../assets/css/styles.css?v=64" />
+  <link rel="stylesheet" href="../assets/css/styles.css?v=65" />
   <script type="application/ld+json">
   {"@context":"https://schema.org","@graph":[
     {"@type":"Organization","@id":"https://taokron.com/#author-engineering","name":"Taokron Engineering Team","url":"https://taokron.com/about","description":"The Taokron engineering team: HVAC ductwork machinery specification, commissioning and service support.","parentOrganization":{"@id":"https://taokron.com/#org"},"knowsAbout":["HVAC duct machinery","Spiral tubeformer","TDF flange","Auto duct production line","BIS standards","PLI scheme","Make in India"]},
@@ -72,6 +72,7 @@
               <a href="../welding-automation/" data-i18n="nav.cat.welding">Welding &amp; Cutting Automation</a>
               <span class="nav-dd-group" data-i18n="nav.grp.components">Components</span>
               <a href="../duct-fittings/" data-i18n="nav.cat.fittings">Duct Fittings &amp; Components</a>
+              <a href="../duct-materials/" data-i18n="nav.cat.materials">Duct Materials</a>
             </div>
           </div>
           <a href="../insights/" data-i18n="nav.insights">Insights</a>
@@ -81,7 +82,7 @@
       </div>
     </div>
   </header>
-  <main id="main">
+  <main data-folded id="main">
     <nav class="breadcrumbs-wrap"><div class="shell"><nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="../">Home</a></li><li><a href="../regions/">Regions</a></li><li aria-current="page"><span>India</span></li></ol></nav></div></nav>
 
     <section class="section page-hero bg-subtle">
@@ -112,7 +113,7 @@
         </ul>
 
         <aside class="machine-callout" style="margin:1.5rem 0;padding:1rem 1.1rem;border:1px solid var(--border);border-left:4px solid var(--accent);border-radius:var(--radius)"><p style="margin:0 0 .4rem"><strong>Setting up or upgrading a duct shop in this region?</strong> <a href="../product/sbal-iii">Auto Duct Line SBAL-III</a> &middot; <a href="../product/sbtf-1500">Spiral Tubeformer SBTF-1500</a></p><p style="margin:0"><a href="#quote">Send your duct sizes and get a price within 12 hours &rarr;</a></p></aside>
-        <h2>Compliance and standards</h2>
+        <details class="pd-acc fold-sec"><summary><h2>Compliance and standards</h2></summary><div class="pd-acc-body">
         <ul>
           <li><strong>National Building Code 2016</strong> Volume 2 covers HVAC general requirements.</li>
           <li><strong>Energy Conservation Building Code (ECBC) 2017</strong> covers energy efficiency including duct insulation R-values by climate zone (5 zones across India).</li>
@@ -121,9 +122,9 @@
           <li><strong>ISHRAE Handbook</strong> (Indian Society of Heating, Refrigerating and Air Conditioning Engineers) the dominant local design reference.</li>
           <li><strong>IS 4047</strong> cable colour coding; <strong>IS 13947</strong> panel components; <strong>IS 8623</strong> enclosure ingress protection.</li>
           <li><strong>PESO</strong> certification required for hazardous area work (chemical, fertiliser, refining).</li>
-        </ul>
+        </ul></div></details>
 
-        <h2>Logistics and shipping</h2>
+        <details class="pd-acc fold-sec"><summary><h2>Logistics and shipping</h2></summary><div class="pd-acc-body">
         <p>Machines ship by sea from the factory&apos;s port of loading to all major Indian ports. Transit time depends on the route and sailing, and is confirmed in the quotation. Main destination ports by region:</p>
         <ul>
           <li><strong>Western India:</strong> Nhava Sheva (JNPT, Mumbai gateway); Mundra (Gujarat); Hazira (Surat).</li>
@@ -131,10 +132,10 @@
           <li><strong>Eastern India:</strong> Vishakhapatnam (AP and central India); Krishnapatnam (AP); Kolkata Haldia (Eastern India and Northeast).</li>
           <li><strong>Special economic zones:</strong> JNPT Free Trade Warehousing Zone, Mundra SEZ, Ennore SEZ, Visakhapatnam SEZ, Cochin Smart City SEZ.</li>
         </ul>
-        <p>Standard shipping is 40-foot high-cube container for machines under 25 tonnes; larger machines on flat-rack via Nhava Sheva or Chennai. Buyers can choose CIF (Taokron handles freight and marine insurance to nominated port) or DDP for Mumbai/Pune/Bangalore/Chennai (Taokron handles door-to-door including Indian customs entry).</p>
+        <p>Standard shipping is 40-foot high-cube container for machines under 25 tonnes; larger machines on flat-rack via Nhava Sheva or Chennai. Buyers can choose CIF (Taokron handles freight and marine insurance to nominated port) or DDP for Mumbai/Pune/Bangalore/Chennai (Taokron handles door-to-door including Indian customs entry).</p></div></details>
 
-        <h2>Customs and import duties</h2>
-        <p>For HVAC duct forming machinery under HS 8479.89, standard Indian customs entry is basic customs duty 7.5%, IGST 18% (reclaimable for GST-registered importers) and social welfare surcharge 10% on the customs duty. Duty treatment depends on the HS classification and the country of origin of the goods; confirm the current rate and any applicable duties with your own Indian customs broker before importing.</p>
+        <details class="pd-acc fold-sec"><summary><h2>Customs and import duties</h2></summary><div class="pd-acc-body">
+        <p>For HVAC duct forming machinery under HS 8479.89, standard Indian customs entry is basic customs duty 7.5%, IGST 18% (reclaimable for GST-registered importers) and social welfare surcharge 10% on the customs duty. Duty treatment depends on the HS classification and the country of origin of the goods; confirm the current rate and any applicable duties with your own Indian customs broker before importing.</p></div></details>
 
         <h2 id="installed-in-india">Installed in India: our machines in Indian duct shops</h2>
         <p>These photos and clips come from a June 2026 visit to Indian duct shops that run our machines: auto duct lines, spiral tubeformers, TDF flange machines, lockformers and plasma tables. Our engineers commissioned the machines on site and trained the operators. Ask us on WhatsApp for more photos and videos from Indian installations.</p>
@@ -160,21 +161,21 @@
 <figure class="case-figure" style="margin:0"><video controls muted playsinline preload="none" poster="/assets/images/case-studies/india/india-video-5-poster.jpg" width="1280" height="720" style="width:100%;height:auto;max-height:520px;border-radius:8px;background:#000"><source src="/assets/videos/india/india-5.mp4" type="video/mp4"></video><figcaption style="font-size:.9rem;opacity:.75;margin-top:.4rem">A busy duct shop running our machines.</figcaption></figure>
         </div>
 
-        <h2>Taokron machinery for Indian projects</h2>
+        <details class="pd-acc fold-sec"><summary><h2>Taokron machinery for Indian projects</h2></summary><div class="pd-acc-body">
         <ul>
           <li><strong>SBAL-V auto duct production line:</strong> Suited to data centre and PLI-scheme-manufacturing duct fabrication. 415V/50Hz factory wiring, English HMI with optional Hindi.</li>
           <li><strong>SBAL-III auto duct line:</strong> Lower-volume alternative for shops with mixed commercial work.</li>
           <li><strong>SBTF spiral tubeformer:</strong> Round duct for industrial ventilation, automotive paint shops, large-volume commercial.</li>
           <li><strong>TDF flange former:</strong> Tight-leakage SMACNA Class A for data centre and pharma cleanroom.</li>
           <li><strong>Stainless variants:</strong> Available for pharma cleanroom (Hyderabad pharma cluster) and food contact zones.</li>
-        </ul>
+        </ul></div></details>
 
       </div></div>
     </section>
 
     <aside class="section bg-subtle">
       <div class="shell"><div class="content-narrow">
-        <h2>Related guides for Indian buyers</h2>
+        <details class="pd-acc fold-sec"><summary><h2>Related guides for Indian buyers</h2></summary><div class="pd-acc-body">
         <ul>
           <li><a href="../insights/nepal-hvac-duct-fabrication-market">HVAC Duct Fabrication in Nepal 2026: Market, Standards and Machines</a></li>
           <li><a href="../insights/sri-lanka-hvac-duct-fabrication-market">HVAC Duct Fabrication in Sri Lanka 2026: Market, Standards and Machines</a></li>
@@ -188,7 +189,7 @@
           <li><a href="../insights/hvac-duct-machine-buyers-checklist">HVAC Duct Machine Buyer&rsquo;s Checklist (47 points)</a></li>
           <li><a href="../insights/auto-duct-line-roi-cost-analysis">Auto Duct Line ROI Analysis</a></li>
           <li><a href="../insights/importing-duct-machinery-internationally">Importing HVAC Duct Machinery Internationally</a></li>
-        </ul>
+        </ul></div></details>
       </div></div>
     </aside>
 
@@ -207,10 +208,10 @@
         <div class="catalogue-box product-quote-box">
           <div class="catalogue-copy">
             <p class="eyebrow" data-i18n="pq.eyebrow">Price request</p>
-            <h2 data-i18n="pq2.title">Ask for a quotation</h2>
+            <details class="pd-acc fold-sec"><summary><h2 data-i18n="pq2.title">Ask for a quotation</h2></summary><div class="pd-acc-body">
             <p data-i18n="pq2.lead">Tell us what you make (duct, roll-formed profiles, sheet, welded parts or a fittings list) and where the machines will run. A Taokron engineer replies within 12 hours with a sized quotation, plus a layout drawing for duct lines.</p>
             <p class="product-quote-for"><span data-i18n="pq.for">Quotation for</span>: <strong>HVAC Duct Machinery for India</strong></p>
-            <p class="catalogue-note"><span data-i18n="pq.note">Several machines or a complete duct line?</span> <a href="../contact?source=region-india" data-i18n="pq.notelink">Use the full inquiry form</a></p>
+            <p class="catalogue-note"><span data-i18n="pq.note">Several machines or a complete duct line?</span> <a href="../contact?source=region-india" data-i18n="pq.notelink">Use the full inquiry form</a></p></div></details>
           </div>
           <form class="catalogue-form product-quote-form" id="productQuoteForm" action="https://formsubmit.co/e7da3d58c729f341c2da6d4a285e086b" method="POST">
             <input type="hidden" name="_subject" value="Quotation request: HVAC Duct Machinery for India (taokron.com)" />

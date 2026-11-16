@@ -22,7 +22,7 @@
   <meta name="twitter:site" content="@taokron" />
   <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
   <link rel="manifest" href="/site.webmanifest" />
-  <link rel="stylesheet" href="../assets/css/styles.css?v=64" />
+  <link rel="stylesheet" href="../assets/css/styles.css?v=65" />
   <script type="application/ld+json">
   {"@context":"https://schema.org","@graph":[
     {"@type":"Organization","@id":"https://taokron.com/#org","name":"Taokron","url":"https://taokron.com/","logo":"https://taokron.com/assets/images/logo.svg","sameAs":["https://www.linkedin.com/company/taokron/","https://www.youtube.com/@taokron","https://www.instagram.com/taokron/","https://www.facebook.com/921843794355889","https://www.tiktok.com/@taokron"]},
@@ -69,6 +69,7 @@
               <a href="../welding-automation/" data-i18n="nav.cat.welding">Welding &amp; Cutting Automation</a>
               <span class="nav-dd-group" data-i18n="nav.grp.components">Components</span>
               <a href="../duct-fittings/" data-i18n="nav.cat.fittings">Duct Fittings &amp; Components</a>
+              <a href="../duct-materials/" data-i18n="nav.cat.materials">Duct Materials</a>
             </div>
           </div>
           <a href="../insights/" data-i18n="nav.insights">Insights</a>
@@ -78,7 +79,7 @@
       </div>
     </div>
   </header>
-  <main id="main">
+  <main data-folded id="main">
     <nav class="breadcrumbs-wrap"><div class="shell"><nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li data-i18n-html="ind.food.li1"><a href="../" data-i18n="nav.home">Home</a></li><li data-i18n-html="ind.food.li2"><a href="./">Industries</a></li><li aria-current="page" data-i18n-html="ind.foodprocessing.li_1"><span>Food Processing</span></li></ol></nav></div></nav>
     <section class="section page-hero bg-subtle">
       <div class="shell">
@@ -116,7 +117,7 @@
         <p data-i18n-html="ind.food.p5">For the HVAC duct machine selection decision, the practical impact of all six standards is the same: <strong>stainless steel coil, TIG-welded longitudinal seam, Ra 0.8&nbsp;&micro;m surface finish or better on food-contact surfaces, 2B mill finish on overhead supply, crevice-free joints, drainable horizontal runs</strong>. A general-purpose SBAL-III running galvanized coil with a Pittsburgh lockformer cannot deliver any of those things without a substantial retooling &mdash; which is why food-plant work calls for an SBAL-V in stainless configuration from the start.</p>
 
         <aside class="machine-callout" style="margin:1.5rem 0;padding:1rem 1.1rem;border:1px solid var(--border);border-left:4px solid var(--accent);border-radius:var(--radius)"><p style="margin:0 0 .4rem"><strong>Food plants mix stainless and galvanised duct.</strong> <a href="../product/stainless-duct-forming">Stainless Duct Forming Machine</a> &middot; <a href="../product/sbal-iii">Auto Duct Line SBAL-III</a></p><p style="margin:0"><a href="#quote">Send your duct sizes and get a price within 12 hours &rarr;</a></p></aside>
-        <h2 data-i18n="ind.food.h2.zone-by-zone-duct-specification">Zone-by-zone duct specification</h2>
+        <details class="pd-acc fold-sec"><summary><h2 data-i18n="ind.food.h2.zone-by-zone-duct-specification">Zone-by-zone duct specification</h2></summary><div class="pd-acc-body">
         <p data-i18n="ind.food.p6">Inside a typical food processing plant, the HVAC duct specification changes substantially from zone to zone:</p>
         <ul>
           <li data-i18n-html="ind.food.li9"><strong>Cold storage and blast freezer rooms (-18 to -40&nbsp;&deg;C)</strong> &mdash; 304 stainless, fully insulated with closed-cell foam, welded seam, hermetic. Any leakage at this temperature freezes and becomes a long-term ice dam. Spiral tubeformer with automatic seam welding is the standard construction. Air change rate is typically 15&ndash;25 per hour, with high velocity return to prevent stratification.</li>
@@ -126,13 +127,13 @@
           <li data-i18n-html="ind.food.li13"><strong>CIP / cleaning chemistry rooms</strong> &mdash; 316 stainless everywhere because of the chloride and caustic exposure. Welded seam. Dedicated exhaust with fume control.</li>
           <li data-i18n-html="ind.food.li14"><strong>Mechanical penthouse and plant rooms</strong> &mdash; galvanized steel is acceptable because these zones are separated from product by at least one fire barrier. Pittsburgh-lock and TDF flange are fine here. This is the cost-savings zone that lets the overall project stay on budget.</li>
         </ul>
-        <p data-i18n-html="ind.food.p7">For a mid-sized dairy plant with 8,000&nbsp;m&sup2; of food zone ductwork, the stainless-versus-galvanized split is typically 60&nbsp;percent stainless (process zones) and 40&nbsp;percent galvanized (mechanical and non-food areas). The auto duct line has to be configured for both, which is why the SBAL-V with interchangeable tooling is the standard Taokron recommendation.</p>
+        <p data-i18n-html="ind.food.p7">For a mid-sized dairy plant with 8,000&nbsp;m&sup2; of food zone ductwork, the stainless-versus-galvanized split is typically 60&nbsp;percent stainless (process zones) and 40&nbsp;percent galvanized (mechanical and non-food areas). The auto duct line has to be configured for both, which is why the SBAL-V with interchangeable tooling is the standard Taokron recommendation.</p></div></details>
 
-        <h2 data-i18n="ind.food.h2.why-the-pittsburgh-lock-disqualifies-a-m">Why the Pittsburgh lock disqualifies a machine for food zones</h2>
+        <details class="pd-acc fold-sec"><summary><h2 data-i18n="ind.food.h2.why-the-pittsburgh-lock-disqualifies-a-m">Why the Pittsburgh lock disqualifies a machine for food zones</h2></summary><div class="pd-acc-body">
         <p data-i18n-html="ind.food.p8">The Pittsburgh lock is the universal longitudinal seam on commercial HVAC duct &mdash; cheap, fast, mechanical, easy to produce on any SBLC-series lockformer. It is also disqualified from food-zone ductwork because of its geometry. A Pittsburgh seam is a 5-bend interlocked profile that leaves a narrow crevice roughly 1.5&nbsp;mm deep running the full length of the duct. That crevice is large enough for food pathogens (Listeria, Salmonella, E.&nbsp;coli) to colonize and small enough that CIP cleaning chemistry cannot reliably reach and kill the microbial population. EHEDG, 3-A and FSMA all explicitly prohibit crevices deeper than 0.8&nbsp;mm on food-contact or Zone&nbsp;2 surfaces, which Pittsburgh-lock fails by nearly 2&times;.</p>
-        <p data-i18n-html="ind.food.p9">The practical alternative is a fully-welded longitudinal seam, produced on a dedicated TIG seam welder or a laser seam welder running in line with the forming station. Taokron supplies the <a href="../product/stitch-welder">stitch welder</a>, the <a href="../product/seam-welder">SBFN seam welder</a> and the <a href="../product/handheld-laser-welding">handheld laser welder</a> as downstream stations to the SBAL-V auto duct line, producing fully-welded stainless rectangular duct at 400&ndash;900&nbsp;m&sup2; per day depending on the seam length per metre. That throughput is roughly 40&ndash;50&nbsp;percent of a galvanized Pittsburgh-lock line, which is the single biggest cost impact of going sanitary &mdash; not the machine price, but the reduced throughput on the same shift.</p>
+        <p data-i18n-html="ind.food.p9">The practical alternative is a fully-welded longitudinal seam, produced on a dedicated TIG seam welder or a laser seam welder running in line with the forming station. Taokron supplies the <a href="../product/stitch-welder">stitch welder</a>, the <a href="../product/seam-welder">SBFN seam welder</a> and the <a href="../product/handheld-laser-welding">handheld laser welder</a> as downstream stations to the SBAL-V auto duct line, producing fully-welded stainless rectangular duct at 400&ndash;900&nbsp;m&sup2; per day depending on the seam length per metre. That throughput is roughly 40&ndash;50&nbsp;percent of a galvanized Pittsburgh-lock line, which is the single biggest cost impact of going sanitary &mdash; not the machine price, but the reduced throughput on the same shift.</p></div></details>
 
-        <h2 data-i18n="ind.food.h2.recommended-sbkj-machines-for-food-proce">Recommended Taokron machines for food processing</h2>
+        <details class="pd-acc fold-sec"><summary><h2 data-i18n="ind.food.h2.recommended-sbkj-machines-for-food-proce">Recommended Taokron machines for food processing</h2></summary><div class="pd-acc-body">
         <ul>
           <li data-i18n-html="ind.food.li15"><strong><a href="../product/sbal-v">SBAL-V auto duct line (stainless configuration)</a></strong> &mdash; flagship sanitary rectangular duct line. Stainless rollers, reduced speed, PTFE-lined coil drives, optional TIG welded seam station. Throughput 900&ndash;1,500&nbsp;m&sup2;/shift on 1.0&nbsp;mm 304 stainless. The standard recommendation for any food-plant contractor producing more than 4,000&nbsp;m&sup2;/month of sanitary duct.</li>
           <li data-i18n-html="ind.food.li16"><strong><a href="../product/sbal-iii">SBAL-III auto duct line (stainless)</a></strong> &mdash; mid-range alternative for contractors with lower throughput needs or smaller shop floor. Stainless-capable from the factory, 600&ndash;1,000&nbsp;m&sup2;/shift on 1.0&nbsp;mm 304. Lower capital cost than the SBAL-V and a better fit for dairy plants doing expansion work on an existing ductwork system.</li>
@@ -142,32 +143,32 @@
           <li data-i18n-html="ind.food.li20"><strong><a href="../product/stitch-welder">Stitch welder</a></strong> &mdash; for tack-welding flanges and fittings during assembly. Used downstream of the main forming line.</li>
           <li data-i18n-html="ind.food.li21"><strong><a href="../product/handheld-laser-welding">Handheld laser welder</a></strong> &mdash; for field repairs, modifications and the non-standard fittings that every food plant needs. Produces a narrow, clean weld bead that requires minimal grinding before passivation.</li>
           <li data-i18n-html="ind.food.li22"><strong><a href="../product/plasma-cutter">Plasma cutter</a></strong> &mdash; for blanking stainless sheet into the custom shapes needed for transitions, takeoffs and sanitary hoods. Laser is the upgrade for plants producing more than 15,000&nbsp;m&sup2;/year of custom sanitary fittings.</li>
-        </ul>
+        </ul></div></details>
 
-        <h2 data-i18n="ind.food.h2.cold-storage-is-its-own-sub-problem">Cold storage is its own sub-problem</h2>
+        <details class="pd-acc fold-sec"><summary><h2 data-i18n="ind.food.h2.cold-storage-is-its-own-sub-problem">Cold storage is its own sub-problem</h2></summary><div class="pd-acc-body">
         <p data-i18n-html="ind.food.p10">Within the food processing industry, cold storage is a distinct and more demanding sub-problem that deserves its own design treatment. A blast freezer running at -35&nbsp;&deg;C and 90&nbsp;percent RH is constantly driving moisture into every seam, every flange, every insulation penetration, and every thermal bridge. Any duct leakage at this temperature immediately condenses and freezes, becoming a long-term ice dam that blocks airflow, damages the duct, and requires a shutdown to defrost. The correct design is <strong>hermetic welded construction</strong> &mdash; continuously-welded spiral tubeformer output, not Pittsburgh-lock, not TDF flange. Flanges for access doors and takeoff connections are welded rather than bolted and gasketed. Hangers are thermally broken with polymer spacers to prevent ice formation at the attachment points. The entire duct is fully insulated with 75&ndash;100&nbsp;mm closed-cell polyurethane foam with a continuous vapour barrier on the warm side.</p>
-        <p data-i18n-html="ind.food.p11">Taokron&apos;s cold-storage specification is a stainless SBTF-1602 spiral tubeformer with the automatic seam welder upgrade, producing hermetic &Phi;400&ndash;&Phi;1,250&nbsp;mm round duct at 150&ndash;250&nbsp;m/day. For the large trunks, the SBTF-2020 extends the range to &Phi;2,500&nbsp;mm. Rectangular duct is avoided in cold storage wherever possible because round duct has less surface area per CFM and therefore less thermal bridge.</p>
+        <p data-i18n-html="ind.food.p11">Taokron&apos;s cold-storage specification is a stainless SBTF-1602 spiral tubeformer with the automatic seam welder upgrade, producing hermetic &Phi;400&ndash;&Phi;1,250&nbsp;mm round duct at 150&ndash;250&nbsp;m/day. For the large trunks, the SBTF-2020 extends the range to &Phi;2,500&nbsp;mm. Rectangular duct is avoided in cold storage wherever possible because round duct has less surface area per CFM and therefore less thermal bridge.</p></div></details>
 
-        <h2 data-i18n="ind.food.h2.daily-volume-sizing-for-a-food-plant-con">Daily volume sizing for a food-plant contractor</h2>
+        <details class="pd-acc fold-sec"><summary><h2 data-i18n="ind.food.h2.daily-volume-sizing-for-a-food-plant-con">Daily volume sizing for a food-plant contractor</h2></summary><div class="pd-acc-body">
         <p data-i18n="ind.food.p12">A food processing mechanical contractor bidding a tier-one plant retrofit typically needs to size the ductwork machine purchase against a specific project pipeline. Our sizing rule of thumb is:</p>
         <ul>
           <li data-i18n-html="ind.food.li23"><strong>Small plant / dairy retrofit (&lt;3,000&nbsp;m&sup2;/month sanitary duct)</strong> &mdash; SBAL-III stainless is enough. One operator plus a helper, 600&nbsp;m&sup2;/shift, single shift per day. Pair with an SBTF-1500 spiral tubeformer for the round runs.</li>
           <li data-i18n-html="ind.food.li24"><strong>Mid-size plant / meat or beverage expansion (3,000&ndash;8,000&nbsp;m&sup2;/month)</strong> &mdash; SBAL-V stainless is the standard recommendation. 1,200&nbsp;m&sup2;/shift with one operator, single or double shift depending on the timeline. Pair with an SBTF-1602 spiral tubeformer and an SBFN seam welder.</li>
           <li data-i18n-html="ind.food.li25"><strong>Large plant / greenfield food processing facility (&gt;8,000&nbsp;m&sup2;/month)</strong> &mdash; SBAL-V stainless plus a dedicated SBAL-III for galvanized mechanical penthouse work. 1,500&nbsp;m&sup2;/shift on the stainless line, double shift. Pair with an SBTF-2020 for the main trunks and an SBFN seam welder plus a handheld laser welder for field fittings.</li>
         </ul>
-        <p data-i18n-html="ind.food.p13">These are throughput envelopes, not absolute rules &mdash; a contractor with a long project pipeline at a single plant can often justify a larger machine than the monthly volume suggests, because the machine amortises across multiple phases of the build.</p>
+        <p data-i18n-html="ind.food.p13">These are throughput envelopes, not absolute rules &mdash; a contractor with a long project pipeline at a single plant can often justify a larger machine than the monthly volume suggests, because the machine amortises across multiple phases of the build.</p></div></details>
 
-        <h2 data-i18n="ind.food.h2.five-common-mistakes-first-time-food-pla">Five common mistakes first-time food-plant builders make</h2>
+        <details class="pd-acc fold-sec"><summary><h2 data-i18n="ind.food.h2.five-common-mistakes-first-time-food-pla">Five common mistakes first-time food-plant builders make</h2></summary><div class="pd-acc-body">
         <ol>
           <li data-i18n-html="ind.food.li26"><strong>Specifying galvanized duct in wet zones because it&apos;s cheaper.</strong> The zinc coating fails under daily caustic washdown within 12&ndash;18 months, exposing carbon steel that then contaminates the airstream with rust particles. Every saved dollar on material cost comes back as a rework bill plus lost production during the shutdown. Go stainless from day one in any zone subject to washdown.</li>
           <li data-i18n-html="ind.food.li27"><strong>Using Pittsburgh-lock seam in food zones because the lockformer is already on the shop floor.</strong> Pittsburgh-lock fails the EHEDG, 3-A and FSMA crevice requirements. The duct will fail the environmental monitoring program audit and have to be re-fabricated in welded construction. The right answer is to specify a TIG seam welder on the SBAL-V from the start.</li>
           <li data-i18n-html="ind.food.li28"><strong>Undersizing the drainage slope on horizontal runs.</strong> Food zone horizontals must be sloped at 3&deg; minimum toward a drain point or a condensate catch, per EHEDG Doc 8. A flat run will pool condensate inside the duct, which becomes a microbial growth site. This is a design error, not a machine error, but it&apos;s routinely missed by first-time food-plant designers.</li>
           <li data-i18n-html="ind.food.li29"><strong>Omitting the passivation step on welded seams.</strong> TIG welding disturbs the chromium oxide passive layer on 304/316 stainless, leaving a heat-affected zone that corrodes rapidly under food-zone chemistry. Passivation with 20&ndash;30&nbsp;percent nitric acid after welding restores the passive layer and is a non-negotiable step for any food project. Skipping it results in rust bloom at every weld within months.</li>
           <li data-i18n-html="ind.food.li30"><strong>Treating the mechanical penthouse and the process zone as one spec.</strong> The mechanical penthouse does not need to be stainless. Running 304 stainless everywhere adds 2&ndash;3&times; the material cost without any food safety benefit. Split the specification at the fire barrier: stainless welded in the process zone, galvanized Pittsburgh-lock in the mechanical penthouse. This is the single biggest cost-saving decision on a food-plant duct package.</li>
-        </ol>
+        </ol></div></details>
 
-        <h2 data-i18n="ind.food.h2.typical-capital-cost-envelope-for-a-food">Typical capital cost envelope for a food-processing duct line</h2>
-        <p data-i18n-html="ind.food.p14">For a contractor setting up a dedicated food-processing ductwork fabrication shop, the capital budget runs from an entry configuration through to a full turnkey stainless line. A typical build covers the <a href="../product/sbal-v">SBAL-V</a> stainless configuration (module count varies), the <a href="../product/sbtf-1602">SBTF-1602</a> stainless spiral tubeformer, the <a href="../product/seam-welder">SBFN seam welder</a>, a <a href="../product/plasma-cutter">plasma cutter</a> for custom fittings, and the ancillary tooling, coil storage and first-year spare parts kit. The <a href="../pricing-and-lead-time">pricing and lead time guide</a> covers each line item, and the Taokron team will prepare a current quotation on request. On top of the machines themselves, a contractor should also budget for the stainless-compatible workshop infrastructure: polymer-lined coil racks, stainless cutting tables, a separated fabrication bay with positive ventilation to prevent carbon steel contamination, and a passivation dip tank for post-weld treatment.</p>
+        <details class="pd-acc fold-sec"><summary><h2 data-i18n="ind.food.h2.typical-capital-cost-envelope-for-a-food">Typical capital cost envelope for a food-processing duct line</h2></summary><div class="pd-acc-body">
+        <p data-i18n-html="ind.food.p14">For a contractor setting up a dedicated food-processing ductwork fabrication shop, the capital budget runs from an entry configuration through to a full turnkey stainless line. A typical build covers the <a href="../product/sbal-v">SBAL-V</a> stainless configuration (module count varies), the <a href="../product/sbtf-1602">SBTF-1602</a> stainless spiral tubeformer, the <a href="../product/seam-welder">SBFN seam welder</a>, a <a href="../product/plasma-cutter">plasma cutter</a> for custom fittings, and the ancillary tooling, coil storage and first-year spare parts kit. The <a href="../pricing-and-lead-time">pricing and lead time guide</a> covers each line item, and the Taokron team will prepare a current quotation on request. On top of the machines themselves, a contractor should also budget for the stainless-compatible workshop infrastructure: polymer-lined coil racks, stainless cutting tables, a separated fabrication bay with positive ventilation to prevent carbon steel contamination, and a passivation dip tank for post-weld treatment.</p></div></details>
 
         <h2 data-i18n="ind.food.h2.related-pages">Related pages</h2>
         <aside class="related-guides">
@@ -218,10 +219,10 @@
         <div class="catalogue-box product-quote-box">
           <div class="catalogue-copy">
             <p class="eyebrow" data-i18n="pq.eyebrow">Price request</p>
-            <h2 data-i18n="pq2.title">Ask for a quotation</h2>
+            <details class="pd-acc fold-sec"><summary><h2 data-i18n="pq2.title">Ask for a quotation</h2></summary><div class="pd-acc-body">
             <p data-i18n="pq2.lead">Tell us what you make (duct, roll-formed profiles, sheet, welded parts or a fittings list) and where the machines will run. A Taokron engineer replies within 12 hours with a sized quotation, plus a layout drawing for duct lines.</p>
             <p class="product-quote-for"><span data-i18n="pq.for">Quotation for</span>: <strong data-i18n="ind.food.title">HVAC Duct Machinery for Food Processing</strong></p>
-            <p class="catalogue-note"><span data-i18n="pq.note">Several machines or a complete duct line?</span> <a href="../contact?source=industry-food-processing" data-i18n="pq.notelink">Use the full inquiry form</a></p>
+            <p class="catalogue-note"><span data-i18n="pq.note">Several machines or a complete duct line?</span> <a href="../contact?source=industry-food-processing" data-i18n="pq.notelink">Use the full inquiry form</a></p></div></details>
           </div>
           <form class="catalogue-form product-quote-form" id="productQuoteForm" action="https://formsubmit.co/e7da3d58c729f341c2da6d4a285e086b" method="POST">
             <input type="hidden" name="_subject" value="Quotation request: HVAC Duct Machinery for Food Processing (taokron.com)" />
@@ -340,6 +341,7 @@
           <li><a href="../roll-forming/">Roll forming machines</a></li>
           <li><a href="../leveling-embossing/">Leveling and embossing machines</a></li>
           <li><a href="../duct-fittings/">Duct fittings and spiral duct</a></li>
+          <li><a href="../duct-materials/">Duct materials and foil laminates</a></li>
           <li><a href="../welding-automation/">Welding and cutting automation</a></li>
           <li><a href="../insights/" data-i18n="nav.insights">Insights</a></li>
           <li><a href="../about" data-i18n="nav.about">About</a></li>

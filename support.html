@@ -28,7 +28,7 @@
   <meta name="twitter:site" content="@taokron" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="manifest" href="/site.webmanifest" />
-  <link rel="stylesheet" href="assets/css/styles.css?v=64" />
+  <link rel="stylesheet" href="assets/css/styles.css?v=65" />
   <script type="application/ld+json">
   {"@context":"https://schema.org","@graph":[
     {"@type":"Organization","@id":"https://taokron.com/#org","name":"Taokron","alternateName":"Taokron Australia","url":"https://taokron.com/","logo":"https://taokron.com/assets/images/logo.svg","description":"Australia-based supplier of HVAC ductwork machinery — spiral tubeformers, auto duct production lines, TDF flange formers and lockformers. 5,000+ machines installed across 100+ countries.","address":{"@type":"PostalAddress","streetAddress":"5 Twyford Street","addressLocality":"Box Hill North","addressRegion":"VIC","postalCode":"3129","addressCountry":"AU"},"sameAs":["https://www.linkedin.com/company/taokron/","https://www.youtube.com/@taokron","https://www.instagram.com/taokron/","https://www.facebook.com/921843794355889","https://www.tiktok.com/@taokron"]},
@@ -86,6 +86,7 @@
               <a href="welding-automation/" data-i18n="nav.cat.welding">Welding &amp; Cutting Automation</a>
               <span class="nav-dd-group" data-i18n="nav.grp.components">Components</span>
               <a href="duct-fittings/" data-i18n="nav.cat.fittings">Duct Fittings &amp; Components</a>
+              <a href="duct-materials/" data-i18n="nav.cat.materials">Duct Materials</a>
             </div>
           </div>
           <a href="insights/" data-i18n="nav.insights">Insights</a>
@@ -96,7 +97,7 @@
     </div>
   </header>
 
-  <main id="main">
+  <main data-folded id="main">
     <nav class="breadcrumbs-wrap"><div class="shell"><nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="./" data-i18n="nav.home">Home</a></li><li aria-current="page"><span data-i18n="support.breadcrumb">Support</span></li></ol></nav></div></nav>
     <section class="section page-hero">
       <div class="shell">
@@ -130,7 +131,7 @@
         <h2 data-i18n="support.fat.title">Factory Acceptance Test &mdash; the machine is proven before it ships</h2>
         <p data-i18n="support.fat.body">Every auto duct line and every major machine passes a Factory Acceptance Test at the production facility before it is released for shipment. The FAT is not a token demonstration: it runs the full forming cycle on your own coil specification, measures dimensional tolerances, verifies TDF and Pittsburgh seam quality, and produces a signed PLC cycle log. Buyers attend the FAT in person or join by video call, so the machine is proven to your standard before it ever leaves for your port. The full manufacturing and quality-control workflow that leads up to the FAT is documented on the <a href="quality" data-i18n="support.fat.qclink">quality control page</a>.</p>
 
-        <h2 data-i18n="support.commissioning.title">On-site installation and commissioning</h2>
+        <details class="pd-acc fold-sec"><summary><h2 data-i18n="support.commissioning.title">On-site installation and commissioning</h2></summary><div class="pd-acc-body">
         <p data-i18n="support.commissioning.body">On-site installation supervision by Taokron engineers is available for every auto duct line. A commissioning visit is typically 1 to 2 engineers for 5 to 10 days for a single line, and 3 to 7 days for a standalone machine. Installation days are quoted per engineer-day alongside the machine, so the quotation shows the planned days up front. The engineers do not simply hand over a crate — they take the machine all the way to verified production:</p>
         <figure class="fac-fig"><picture><source srcset="assets/images/service/tk-install-handover-usa.webp" type="image/webp"><img src="assets/images/service/tk-install-handover-usa.jpg" alt="Handover after installation and commissioning of a duct line in the USA, October 2026" width="1200" height="896" loading="lazy" decoding="async"></picture><figcaption>Handover after installation and commissioning of a duct line in the USA, October 2026</figcaption></figure>
         <ul>
@@ -140,28 +141,28 @@
           <li data-i18n="support.commissioning.li4">First production run and first-article duct produced against your project standard</li>
           <li data-i18n="support.commissioning.li5">Sign-off only once the line is producing to tolerance at the rated output</li>
         </ul>
-        <p data-i18n-html="support.commissioning.notes">Workshop preparation before the engineers arrive &mdash; concrete slab, electrical connection, compressed-air line and coil handling &mdash; is the buyer's responsibility and is the single biggest factor in how fast commissioning completes. The <a href="insights/hvac-duct-factory-layout">HVAC duct factory layout guide</a> and the <a href="pricing-and-lead-time" data-i18n="nav.pricing">pricing &amp; lead time</a> page set out exactly what needs to be ready.</p>
+        <p data-i18n-html="support.commissioning.notes">Workshop preparation before the engineers arrive &mdash; concrete slab, electrical connection, compressed-air line and coil handling &mdash; is the buyer's responsibility and is the single biggest factor in how fast commissioning completes. The <a href="insights/hvac-duct-factory-layout">HVAC duct factory layout guide</a> and the <a href="pricing-and-lead-time" data-i18n="nav.pricing">pricing &amp; lead time</a> page set out exactly what needs to be ready.</p></div></details>
 
-        <h2 data-i18n="support.training.title">Operator and maintenance training</h2>
-        <p data-i18n="support.training.body">A machine is only as productive as the people running it. Taokron delivers hands-on operator and maintenance training at the customer's factory during commissioning. Training is practical, on the actual machine, and covers PLC operation and recipe setup, tooling changeover between gauges and profiles, the preventive-maintenance schedule, and first-line troubleshooting. The goal is a team that can run and maintain the line independently, not one that has to call for every adjustment.</p>
+        <details class="pd-acc fold-sec"><summary><h2 data-i18n="support.training.title">Operator and maintenance training</h2></summary><div class="pd-acc-body">
+        <p data-i18n="support.training.body">A machine is only as productive as the people running it. Taokron delivers hands-on operator and maintenance training at the customer's factory during commissioning. Training is practical, on the actual machine, and covers PLC operation and recipe setup, tooling changeover between gauges and profiles, the preventive-maintenance schedule, and first-line troubleshooting. The goal is a team that can run and maintain the line independently, not one that has to call for every adjustment.</p></div></details>
 
-        <h2 data-i18n="support.warranty.title">The 12-month warranty</h2>
-        <p data-i18n="support.warranty.body">Every Taokron duct machine carries a 12-month standard warranty that runs from the day the machine arrives at your factory, not the date of shipment. The warranty covers all mechanical and electrical components against defects, excluding normal wearing parts such as forming rolls, cutting blades, drive belts and bearings, which are consumables replaced on a maintenance schedule. Preventive-maintenance recommendations are provided at hand-over, and following them is what keeps both the warranty and the machine's long-term reliability intact.</p>
+        <details class="pd-acc fold-sec"><summary><h2 data-i18n="support.warranty.title">The 12-month warranty</h2></summary><div class="pd-acc-body">
+        <p data-i18n="support.warranty.body">Every Taokron duct machine carries a 12-month standard warranty that runs from the day the machine arrives at your factory, not the date of shipment. The warranty covers all mechanical and electrical components against defects, excluding normal wearing parts such as forming rolls, cutting blades, drive belts and bearings, which are consumables replaced on a maintenance schedule. Preventive-maintenance recommendations are provided at hand-over, and following them is what keeps both the warranty and the machine's long-term reliability intact.</p></div></details>
 
-        <h2 data-i18n="support.techsupport.title">Technical support: remote first</h2>
+        <details class="pd-acc fold-sec"><summary><h2 data-i18n="support.techsupport.title">Technical support: remote first</h2></summary><div class="pd-acc-body">
         <p data-i18n="support.techsupport.body">Technical support is provided via WhatsApp or video call, and we usually reply within 2 hours (time zones permitting). The majority of issues &mdash; a PLC alarm, a tooling adjustment, a tolerance drift &mdash; can be diagnosed remotely from the machine&apos;s build record. On-site visits are scheduled for complex mechanical work that genuinely needs hands on the machine. The support model is built for remote diagnosis first, which keeps a machine on the far side of the world from sitting idle while a part or an engineer is in transit.</p>
-        <p data-i18n-html="support.techsupport.direct"><strong>Already running a Taokron machine?</strong> Reach after-sales support directly at <a href="mailto:sales@taokron.com">sales@taokron.com</a> or on <a href="https://wa.me/61435074994" target="_blank" rel="noopener">WhatsApp +61&nbsp;435&nbsp;074&nbsp;994</a> &mdash; have your machine serial number ready so the engineer can pull your build record straight away.</p>
+        <p data-i18n-html="support.techsupport.direct"><strong>Already running a Taokron machine?</strong> Reach after-sales support directly at <a href="mailto:sales@taokron.com">sales@taokron.com</a> or on <a href="https://wa.me/61435074994" target="_blank" rel="noopener">WhatsApp +61&nbsp;435&nbsp;074&nbsp;994</a> &mdash; have your machine serial number ready so the engineer can pull your build record straight away.</p></div></details>
 
-        <h2 data-i18n="support.parts.title">Spare parts support</h2>
-        <p data-i18n="support.parts.body">Most Taokron machines have very few wearing parts (on the SBTF-1602 spiral tubeformer it is mainly the slitter knife), so the spare parts packed with each machine are set per model. Common parts can be sent by air freight, with the freight paid by the buyer. Parts are ordered against the serialised build record, which means the part supplied is matched to your exact machine and its build configuration rather than a generic equivalent.</p>
+        <details class="pd-acc fold-sec"><summary><h2 data-i18n="support.parts.title">Spare parts support</h2></summary><div class="pd-acc-body">
+        <p data-i18n="support.parts.body">Most Taokron machines have very few wearing parts (on the SBTF-1602 spiral tubeformer it is mainly the slitter knife), so the spare parts packed with each machine are set per model. Common parts can be sent by air freight, with the freight paid by the buyer. Parts are ordered against the serialised build record, which means the part supplied is matched to your exact machine and its build configuration rather than a generic equivalent.</p></div></details>
 
-        <h2 data-i18n="support.lifespan.title">Designed for 15 to 20 years of service</h2>
+        <details class="pd-acc fold-sec"><summary><h2 data-i18n="support.lifespan.title">Designed for 15 to 20 years of service</h2></summary><div class="pd-acc-body">
         <p data-i18n="support.lifespan.body">Taokron machines are engineered for a 15 to 20 year service life under normal use with proper preventive maintenance. Reaching the top of that range is not luck &mdash; it comes from following the maintenance schedule provided at training, keeping the few wearing parts in stock so a worn knife or blade is changed before it damages anything downstream, and using original spare parts ordered against the build record. The total-cost-of-ownership breakdown on the <a href="pricing-and-lead-time" data-i18n="nav.pricing">pricing &amp; lead time</a> page shows why the low unscheduled-downtime figure over a ten-year horizon, not the headline capital cost, is the number that decides the real cost of a machine.</p>
-        <figure class="fac-fig"><picture><source srcset="assets/images/service/tk-service-spiral-16-years.webp" type="image/webp"><img src="assets/images/service/tk-service-spiral-16-years.jpg" alt="A spiral tubeformer in Melbourne, 16 years in production, on its first service call (May 2026)" width="1200" height="900" loading="lazy" decoding="async"></picture><figcaption>A spiral tubeformer in Melbourne, 16 years in production, on its first service call (May 2026)</figcaption></figure>
+        <figure class="fac-fig"><picture><source srcset="assets/images/service/tk-service-spiral-16-years.webp" type="image/webp"><img src="assets/images/service/tk-service-spiral-16-years.jpg" alt="A spiral tubeformer in Melbourne, 16 years in production, on its first service call (May 2026)" width="1200" height="900" loading="lazy" decoding="async"></picture><figcaption>A spiral tubeformer in Melbourne, 16 years in production, on its first service call (May 2026)</figcaption></figure></div></details>
 
-        <h2 data-i18n="support.global.title">Machines in 100+ countries</h2>
+        <details class="pd-acc fold-sec"><summary><h2 data-i18n="support.global.title">Machines in 100+ countries</h2></summary><div class="pd-acc-body">
         <p data-i18n="support.global.body">Over 5,000 Taokron machines are installed in 100+ countries across six continents &mdash; including Australia, Saudi Arabia, the UAE, Singapore, Indonesia, Malaysia, Vietnam, the UK, Germany, France, Russia, Brazil and Mexico. The after-sales model described on this page applies wherever the machine lands: a proven FAT before it ships, engineers on site for commissioning and training, a warranty that starts when the machine arrives at your factory, remote technical support, and original spare parts on request.</p>
-        <p>See it on a real site: the <a href="case-studies/australia-airtemp-canberra-duct-shop">Airtemp Canberra case study</a> shows an 8-machine duct shop installed and commissioned by our engineer in September 2026, with photos and video. For round duct, the <a href="case-studies/australia-kavanagh-sydney-spiral-duct">Kavanagh Industries case study</a> shows an SBTF-1602 spiral tubeformer installed in Sydney in October 2026.</p>
+        <p>See it on a real site: the <a href="case-studies/australia-airtemp-canberra-duct-shop">Airtemp Canberra case study</a> shows an 8-machine duct shop installed and commissioned by our engineer in September 2026, with photos and video. For round duct, the <a href="case-studies/australia-kavanagh-sydney-spiral-duct">Kavanagh Industries case study</a> shows an SBTF-1602 spiral tubeformer installed in Sydney in October 2026.</p></div></details>
 
         <h2 data-i18n="support.faq.title">After-sales support FAQ</h2>
         <details><summary data-i18n="support.faq.q1">What warranty does Taokron offer on its duct machines?</summary><p data-i18n="support.faq.a1">Every Taokron duct machine carries a 12-month standard warranty from the day the machine arrives at your factory, covering all mechanical and electrical components except normal wearing parts. Preventive-maintenance recommendations are provided at hand-over, and original spare parts are available on request.</p></details>
@@ -189,10 +190,10 @@
         <div class="catalogue-box product-quote-box page-quote page-quote-narrow" id="quote">
           <div class="catalogue-copy">
             <p class="eyebrow" data-i18n="pq.eyebrow">Price request</p>
-            <h2 data-i18n="pq2.title">Ask for a quotation</h2>
+            <details class="pd-acc fold-sec"><summary><h2 data-i18n="pq2.title">Ask for a quotation</h2></summary><div class="pd-acc-body">
             <p data-i18n="pq2.lead">Tell us what you make (duct, roll-formed profiles, sheet, welded parts or a fittings list) and where the machines will run. A Taokron engineer replies within 12 hours with a sized quotation, plus a layout drawing for duct lines.</p>
             <p class="product-quote-for"><span data-i18n="ev.page">Page</span>: <strong data-i18n="support.title">Installation, commissioning, warranty and after-sales support</strong></p>
-            <p class="catalogue-note"><span data-i18n="pq.note">Several machines or a complete duct line?</span> <a href="contact?source=support" data-i18n="pq.notelink">Use the full inquiry form</a></p>
+            <p class="catalogue-note"><span data-i18n="pq.note">Several machines or a complete duct line?</span> <a href="contact?source=support" data-i18n="pq.notelink">Use the full inquiry form</a></p></div></details>
           </div>
           <form class="catalogue-form product-quote-form" id="productQuoteForm" action="https://formsubmit.co/e7da3d58c729f341c2da6d4a285e086b" method="POST">
             <input type="hidden" name="_subject" value="Quotation request: Installation, commissioning, warranty and after-sales support (taokron.com)" />
@@ -297,6 +298,7 @@
           <li><a href="roll-forming/">Roll forming machines</a></li>
           <li><a href="leveling-embossing/">Leveling and embossing machines</a></li>
           <li><a href="duct-fittings/">Duct fittings and spiral duct</a></li>
+          <li><a href="duct-materials/">Duct materials and foil laminates</a></li>
           <li><a href="welding-automation/">Welding and cutting automation</a></li>
           <li><a href="insights/" data-i18n="nav.insights">Insights</a></li>
           <li><a href="about" data-i18n="nav.about">About</a></li>

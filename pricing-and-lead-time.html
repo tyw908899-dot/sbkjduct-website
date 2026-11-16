@@ -24,7 +24,7 @@
   <meta name="twitter:site" content="@taokron" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="manifest" href="/site.webmanifest" />
-  <link rel="stylesheet" href="assets/css/styles.css?v=64" />
+  <link rel="stylesheet" href="assets/css/styles.css?v=65" />
   <script type="application/ld+json">
   {"@context":"https://schema.org","@graph":[
     {"@type":"Organization","@id":"https://taokron.com/#author-engineering","name":"Taokron Engineering Team","url":"https://taokron.com/about","description":"Taokron engineers covering HVAC ductwork machinery design, commissioning and field service.","parentOrganization":{"@id":"https://taokron.com/#org"},"knowsAbout":["HVAC duct machinery pricing","Capital equipment budgeting","Lead time planning","Machinery import payment terms","Total cost of ownership"]},
@@ -75,6 +75,7 @@
               <a href="welding-automation/" data-i18n="nav.cat.welding">Welding &amp; Cutting Automation</a>
               <span class="nav-dd-group" data-i18n="nav.grp.components">Components</span>
               <a href="duct-fittings/" data-i18n="nav.cat.fittings">Duct Fittings &amp; Components</a>
+              <a href="duct-materials/" data-i18n="nav.cat.materials">Duct Materials</a>
             </div>
           </div>
           <a href="insights/" data-i18n="nav.insights">Insights</a>
@@ -85,7 +86,7 @@
     </div>
   </header>
 
-  <main id="main">
+  <main data-folded id="main">
     <nav class="breadcrumbs-wrap"><div class="shell"><nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="./" data-i18n="nav.home">Home</a></li><li aria-current="page"><span data-i18n="pricing.breadcrumb">Pricing &amp; Lead Time</span></li></ol></nav></div></nav>
     <section class="section page-hero">
       <div class="shell">
@@ -181,7 +182,7 @@
           <li data-i18n-html="pricing.variables.li6"><strong>Commissioning and training scope.</strong> On-site installation, commissioning and operator training in the buyer&apos;s workshop are quoted per engineer-day plus travel, so the quotation shows how many days are planned. Longer training, a second operator shift, a translator or extra hand-over documentation simply add days.</li>
         </ol>
 
-        <h2 data-i18n="pricing.included.title">What is included in every Taokron machine price</h2>
+        <details class="pd-acc fold-sec"><summary><h2 data-i18n="pricing.included.title">What is included in every Taokron machine price</h2></summary><div class="pd-acc-body">
         <p data-i18n="pricing.included.body">Every Taokron machine quotation includes the items below in the headline price. If a quotation excludes any of these items the quotation is incomplete and the buyer should ask for a revised quote:</p>
         <ul>
           <li data-i18n="pricing.included.li1">The machine with standard tooling configured for the buyer's specified gauge range</li>
@@ -193,9 +194,9 @@
           <li data-i18n="pricing.included.li8">12-month warranty on all mechanical and electrical components except wearing parts</li>
           <li data-i18n="pricing.included.li9">Spare parts availability against the serialised build record</li>
         </ul>
-        <p data-i18n-html="pricing.included.support">How each of these is delivered after the order &mdash; the Factory Acceptance Test, on-site commissioning, operator training, the 12-month warranty and remote support &mdash; is set out in full on the <a href="support">installation, commissioning and after-sales support page</a>.</p>
+        <p data-i18n-html="pricing.included.support">How each of these is delivered after the order &mdash; the Factory Acceptance Test, on-site commissioning, operator training, the 12-month warranty and remote support &mdash; is set out in full on the <a href="support">installation, commissioning and after-sales support page</a>.</p></div></details>
 
-        <h2 data-i18n="pricing.separate.title">What is quoted separately from the machine price</h2>
+        <details class="pd-acc fold-sec"><summary><h2 data-i18n="pricing.separate.title">What is quoted separately from the machine price</h2></summary><div class="pd-acc-body">
         <p data-i18n="pricing.separate.body">The items below are always quoted separately because the cost varies dramatically with destination country, buyer site conditions and buyer preferences. Taokron provides budget estimates for each of these on request at the quotation stage so buyers can build a complete landed capital budget.</p>
         <ul>
           <li>On-site installation, commissioning and operator training by the Taokron team, quoted per engineer-day plus travel</li>
@@ -206,9 +207,9 @@
           <li data-i18n="pricing.separate.li5">Local installation labour to rig the machine, level it and connect services</li>
           <li data-i18n-html="pricing.separate.li6">Local engineer travel and accommodation for the commissioning period (for a 5&ndash;7 day commissioning visit, depending on destination)</li>
           <li data-i18n-html="pricing.separate.li7">Additional operator training beyond the standard 3&ndash;7 day scope</li>
-        </ul>
+        </ul></div></details>
 
-        <h2 data-i18n="pricing.payment.title">Payment terms and trade finance</h2>
+        <details class="pd-acc fold-sec"><summary><h2 data-i18n="pricing.payment.title">Payment terms and trade finance</h2></summary><div class="pd-acc-body">
         <p data-i18n="pricing.payment.body">Taokron standard payment terms are engineered for both small first-time buyers and large repeat customers. Every term below is negotiable for repeat customers or large fleet orders, but the standard opening position is:</p>
         <ul>
           <li data-i18n-html="pricing.payment.li1"><strong>T/T (telegraphic transfer) 30 / 70.</strong> 30% deposit on order confirmation, 70% balance against copy of bill of lading after FAT. This is the default term across all machine categories.</li>
@@ -216,9 +217,9 @@
           <li data-i18n-html="pricing.payment.li3"><strong>Third-party trade escrow.</strong> Accepted for first-time buyers. A recognised B2B trade platform holds the payment and handles any dispute until the machine has shipped.</li>
           <li data-i18n-html="pricing.payment.li4"><strong>Extended payment terms.</strong> Repeat customers with a clean payment history and fleet buyers (three or more machines in a single order) may negotiate extended terms such as 20% deposit / 60% after FAT / 20% 90 days after delivery, or 30% deposit / 40% after FAT / 30% after commissioning sign-off.</li>
         </ul>
-        <p data-i18n-html="pricing.payment.notes">The <a href="insights/importing-duct-machinery-internationally" data-i18n="footer.ins.importing">importing HVAC duct machinery globally guide</a> covers the full trade-finance workflow including L/C drafting, ICC Uniform Customs and Practice compliance, and the document pack every buyer should require at shipment.</p>
+        <p data-i18n-html="pricing.payment.notes">The <a href="insights/importing-duct-machinery-internationally" data-i18n="footer.ins.importing">importing HVAC duct machinery globally guide</a> covers the full trade-finance workflow including L/C drafting, ICC Uniform Customs and Practice compliance, and the document pack every buyer should require at shipment.</p></div></details>
 
-        <h2 data-i18n="pricing.tco.title">Total cost of ownership over a ten-year horizon</h2>
+        <details class="pd-acc fold-sec"><summary><h2 data-i18n="pricing.tco.title">Total cost of ownership over a ten-year horizon</h2></summary><div class="pd-acc-body">
         <p data-i18n="pricing.tco.body">The headline capital cost is only part of the total cost of owning an HVAC duct machine. The 10-year total cost of ownership (TCO) of an SBAL-III, for example, typically breaks down roughly as follows for a workshop running one 8-hour shift per day, 300 days per year:</p>
         <ul>
           <li data-i18n-html="pricing.tco.li1"><strong>Capital (year 0):</strong> 55&ndash;60% &mdash; machine price, freight, installation, commissioning</li>
@@ -228,9 +229,9 @@
           <li data-i18n-html="pricing.tco.li5"><strong>Operator training and labour efficiency (years 1&ndash;10):</strong> 4&ndash;6% &mdash; initial training amortised, top-up training at year 3 and year 6</li>
           <li data-i18n-html="pricing.tco.li6"><strong>Unscheduled downtime and emergency repairs (years 1&ndash;10):</strong> 2&ndash;4%</li>
         </ul>
-        <p data-i18n-html="pricing.tco.notes">Unscheduled downtime is the line item most affected by preventive maintenance and by holding critical spares on site, so a buyer with a 10-year horizon should budget for both rather than judge a machine on headline capital cost alone.</p>
+        <p data-i18n-html="pricing.tco.notes">Unscheduled downtime is the line item most affected by preventive maintenance and by holding critical spares on site, so a buyer with a 10-year horizon should budget for both rather than judge a machine on headline capital cost alone.</p></div></details>
 
-        <h2 data-i18n="pricing.budget.title">How to budget for a complete HVAC duct workshop</h2>
+        <details class="pd-acc fold-sec"><summary><h2 data-i18n="pricing.budget.title">How to budget for a complete HVAC duct workshop</h2></summary><div class="pd-acc-body">
         <p data-i18n-html="pricing.budget.body">Buyers planning a complete HVAC duct workshop from scratch typically need four machine families plus workshop infrastructure. A realistic 2026 budget for a mid-sized rectangular-and-round duct workshop producing 1,200 m&sup2;/day is:</p>
         <ul>
           <li data-i18n-html="pricing.budget.li1"><strong>Rectangular duct line (SBAL-III):</strong> Mid-range tier</li>
@@ -242,7 +243,7 @@
           <li data-i18n-html="pricing.budget.li7"><strong>Workshop infrastructure (slab, electrical, cranes):</strong> varies dramatically by country</li>
           <li data-i18n-html="pricing.budget.li8"><strong>Total landed workshop budget:</strong> request a costed worksheet from Taokron engineering</li>
         </ul>
-        <p data-i18n-html="pricing.budget.notes">The full layout planning for this class of workshop is covered in the <a href="insights/hvac-duct-factory-layout" data-i18n="footer.ins.layout">HVAC duct factory layout planning guide</a>. Taokron also prepares free workshop layout sketches as part of every multi-machine quotation, showing where each machine sits relative to the coil store, the cutting bay, the assembly area and the loading dock.</p>
+        <p data-i18n-html="pricing.budget.notes">The full layout planning for this class of workshop is covered in the <a href="insights/hvac-duct-factory-layout" data-i18n="footer.ins.layout">HVAC duct factory layout planning guide</a>. Taokron also prepares free workshop layout sketches as part of every multi-machine quotation, showing where each machine sits relative to the coil store, the cutting bay, the assembly area and the loading dock.</p></div></details>
 
         <h2 data-i18n="pricing.faq.title">Frequently asked questions about Taokron pricing and lead times</h2>
         <details><summary data-i18n="pricing.faq.q1">How much does an HVAC auto duct line cost in 2026?</summary><p data-i18n-html="pricing.faq.a1">Taokron auto duct lines span three budget tiers: an entry-tier SBAL-II covering 500&ndash;800 m&sup2;/day, a mid-range <a href="product/sbal-iii">SBAL-III</a> covering 1,200&ndash;1,800 m&sup2;/day at about USD 20,000&ndash;35,000 FOB, and a turnkey <a href="product/sbal-v">SBAL-V</a> U-cell covering 2,000&ndash;2,500 m&sup2;/day at about USD 60,000&ndash;80,000 FOB. The price moves with gauge range, PLC language and optional modules; your quotation gives the exact figure. All quotes are FOB with export packing.</p></details>
@@ -251,14 +252,14 @@
         <details><summary data-i18n="pricing.faq.q4">What payment terms does Taokron accept?</summary><p data-i18n="pricing.faq.a4">Taokron standard payment terms are 30% deposit by T/T on order confirmation and 70% balance by T/T against copy of the bill of lading after Factory Acceptance Test. Irrevocable at-sight L/C is accepted for larger orders. Extended terms may be negotiated for repeat customers or large fleet orders.</p></details>
         <details><summary data-i18n="pricing.faq.q5">What is included in the quoted machine price?</summary><p data-i18n-html="pricing.faq.a5">The quoted Taokron machine price always includes the machine itself with standard tooling, the Factory Acceptance Test, the operator manual and electrical schematic in English, the CE Declaration of Conformity, the standard spare-parts kit for the first 12 months of operation, export packing in fumigated wooden crates. On-site installation, commissioning and operator training are quoted per engineer-day. Freight, import duty, local installation labour and civil works are quoted separately because they vary by destination.</p></details>
 
-        <h2 data-i18n="pricing.sensitivity.title">Budget sensitivity by end-use industry</h2>
-        <p data-i18n-html="pricing.sensitivity.body">The capital cost ranges above are baseline figures for a generic commercial HVAC duct shop. End-use industry shifts the budget noticeably: a <a href="industries/data-center">data center</a> ductwork line typically runs 15&ndash;30% higher than baseline because Seal Class A closers, leak-test rigs and 1.5 mm stainless tooling add cost; a <a href="industries/cleanroom">pharmaceutical or semiconductor cleanroom</a> line runs 25&ndash;40% higher because a TIG seam welder, 316L stainless tooling upgrades and Ra 0.8 &micro;m surface finish are usually required; a <a href="industries/hospital">hospital</a> ductwork line runs 10&ndash;20% higher because isolation-room pressure testing, SMACNA Seal Class A and 304 stainless for wet zones are typically specified. The <a href="industries/">HVAC duct machinery by industry</a> guide walks through the machine selection and specification changes for each vertical and is the reference buyers use before locking a configuration.</p>
+        <details class="pd-acc fold-sec"><summary><h2 data-i18n="pricing.sensitivity.title">Budget sensitivity by end-use industry</h2></summary><div class="pd-acc-body">
+        <p data-i18n-html="pricing.sensitivity.body">The capital cost ranges above are baseline figures for a generic commercial HVAC duct shop. End-use industry shifts the budget noticeably: a <a href="industries/data-center">data center</a> ductwork line typically runs 15&ndash;30% higher than baseline because Seal Class A closers, leak-test rigs and 1.5 mm stainless tooling add cost; a <a href="industries/cleanroom">pharmaceutical or semiconductor cleanroom</a> line runs 25&ndash;40% higher because a TIG seam welder, 316L stainless tooling upgrades and Ra 0.8 &micro;m surface finish are usually required; a <a href="industries/hospital">hospital</a> ductwork line runs 10&ndash;20% higher because isolation-room pressure testing, SMACNA Seal Class A and 304 stainless for wet zones are typically specified. The <a href="industries/">HVAC duct machinery by industry</a> guide walks through the machine selection and specification changes for each vertical and is the reference buyers use before locking a configuration.</p></div></details>
 
-        <h2 data-i18n="pricing.live.title">How to get a live quotation with a specific price</h2>
+        <details class="pd-acc fold-sec"><summary><h2 data-i18n="pricing.live.title">How to get a live quotation with a specific price</h2></summary><div class="pd-acc-body">
         <p data-i18n-html="pricing.live.body">The ranges on this page are indicative 2026 budget figures. To get a live quotation with a specific price, a binding lead time and an itemised budget for your exact configuration, send an enquiry through the <a href="contact">contact page</a> with (1) the duct size range you need to produce, (2) the daily output target in m&sup2; or m, (3) the material and gauge range, (4) the country of installation and the local voltage/frequency, and (5) any specific constraints (PLC language, certifications, floor space, existing machines). A Taokron engineer replies within 12 hours with a machine configuration suggestion, a workshop layout sketch, an itemised budget and a binding lead time.</p>
 
         <p>Not sure of your output yet? Work it out with the free <a href="tools/duct-calculator">duct calculator</a>, then go through the <a href="tools/machine-selection-checklist">machine selection checklist</a>.</p>
-        <p class="cta-inline" data-i18n-html="pricing.p_1"><a class="btn btn-primary" href="contact?source=pricing" data-i18n-html="pricing.cta">Request a live quotation in 12 hours &rarr;</a></p>
+        <p class="cta-inline" data-i18n-html="pricing.p_1"><a class="btn btn-primary" href="contact?source=pricing" data-i18n-html="pricing.cta">Request a live quotation in 12 hours &rarr;</a></p></div></details>
 
       </div></div>
     </section>
@@ -273,10 +274,10 @@
         <div class="catalogue-box product-quote-box page-quote page-quote-narrow" id="quote">
           <div class="catalogue-copy">
             <p class="eyebrow" data-i18n="pq.eyebrow">Price request</p>
-            <h2 data-i18n="pq2.title">Ask for a quotation</h2>
+            <details class="pd-acc fold-sec"><summary><h2 data-i18n="pq2.title">Ask for a quotation</h2></summary><div class="pd-acc-body">
             <p data-i18n="pq2.lead">Tell us what you make (duct, roll-formed profiles, sheet, welded parts or a fittings list) and where the machines will run. A Taokron engineer replies within 12 hours with a sized quotation, plus a layout drawing for duct lines.</p>
             <p class="product-quote-for"><span data-i18n="ev.page">Page</span>: <strong data-i18n="pricing.title">HVAC duct machine prices and lead times</strong></p>
-            <p class="catalogue-note"><span data-i18n="pq.note">Several machines or a complete duct line?</span> <a href="contact?source=pricing" data-i18n="pq.notelink">Use the full inquiry form</a></p>
+            <p class="catalogue-note"><span data-i18n="pq.note">Several machines or a complete duct line?</span> <a href="contact?source=pricing" data-i18n="pq.notelink">Use the full inquiry form</a></p></div></details>
           </div>
           <form class="catalogue-form product-quote-form" id="productQuoteForm" action="https://formsubmit.co/e7da3d58c729f341c2da6d4a285e086b" method="POST">
             <input type="hidden" name="_subject" value="Quotation request: HVAC duct machine prices and lead times (taokron.com)" />
@@ -365,7 +366,7 @@
     <section class="section buyer-guides bg-subtle">
       <div class="shell"><div class="content-narrow">
         <p class="eyebrow">Buyer's guides</p>
-        <h2>Putting a price in context</h2>
+        <details class="pd-acc fold-sec"><summary><h2>Putting a price in context</h2></summary><div class="pd-acc-body">
         <p>A price only means something next to what it includes and what the alternatives cost to run.</p>
         <ul class="related-links">
           <li><a href="insights/how-to-compare-duct-machine-quotations">How to compare duct machine quotations line by line &rarr;</a></li>
@@ -374,7 +375,7 @@
           <li><a href="insights/duct-machine-brands-who-owns-whom">Who owns which duct machine brand? &rarr;</a></li>
           <li><a href="tools/duct-calculator">Duct calculator: sheet weight and spiral output per shift &rarr;</a></li>
           <li><a href="tools/machine-selection-checklist">Machine selection checklist: what to decide before buying &rarr;</a></li>
-        </ul>
+        </ul></div></details>
       </div></div>
     </section>
   </main>
@@ -396,6 +397,7 @@
           <li><a href="roll-forming/">Roll forming machines</a></li>
           <li><a href="leveling-embossing/">Leveling and embossing machines</a></li>
           <li><a href="duct-fittings/">Duct fittings and spiral duct</a></li>
+          <li><a href="duct-materials/">Duct materials and foil laminates</a></li>
           <li><a href="welding-automation/">Welding and cutting automation</a></li>
           <li><a href="insights/" data-i18n="nav.insights">Insights</a></li>
           <li><a href="about" data-i18n="nav.about">About</a></li>

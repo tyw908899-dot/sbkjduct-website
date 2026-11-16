@@ -23,7 +23,7 @@
   <meta name="twitter:site" content="@taokron" />
   <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
   <link rel="manifest" href="/site.webmanifest" />
-  <link rel="stylesheet" href="../assets/css/styles.css?v=64" />
+  <link rel="stylesheet" href="../assets/css/styles.css?v=65" />
   <script type="application/ld+json">
   {"@context":"https://schema.org","@graph":[
     {"@type":"Organization","@id":"https://taokron.com/#author-engineering","name":"Taokron Engineering Team","url":"https://taokron.com/about","description":"The Taokron engineering team: HVAC ductwork machinery specification, commissioning and service support.","parentOrganization":{"@id":"https://taokron.com/#org"},"knowsAbout":["HVAC duct machinery","Spiral tubeformer","TDF flange","Auto duct production line","SMACNA","ASHRAE 90.1","International Mechanical Code","NFPA 90A","UL 181"]},
@@ -71,6 +71,7 @@
               <a href="../welding-automation/" data-i18n="nav.cat.welding">Welding &amp; Cutting Automation</a>
               <span class="nav-dd-group" data-i18n="nav.grp.components">Components</span>
               <a href="../duct-fittings/" data-i18n="nav.cat.fittings">Duct Fittings &amp; Components</a>
+              <a href="../duct-materials/" data-i18n="nav.cat.materials">Duct Materials</a>
             </div>
           </div>
           <a href="../insights/" data-i18n="nav.insights">Insights</a>
@@ -80,7 +81,7 @@
       </div>
     </div>
   </header>
-  <main id="main">
+  <main data-folded id="main">
     <nav class="breadcrumbs-wrap"><div class="shell"><nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="../">Home</a></li><li><a href="../regions/">Regions</a></li><li aria-current="page"><span>North America</span></li></ol></nav></div></nav>
 
     <section class="section page-hero bg-subtle">
@@ -111,7 +112,7 @@
         </ul>
 
         <aside class="machine-callout" style="margin:1.5rem 0;padding:1rem 1.1rem;border:1px solid var(--border);border-left:4px solid var(--accent);border-radius:var(--radius)"><p style="margin:0 0 .4rem"><strong>Setting up or upgrading a duct shop in this region?</strong> <a href="../product/sbal-iii">Auto Duct Line SBAL-III</a> &middot; <a href="../product/sbtf-1500">Spiral Tubeformer SBTF-1500</a></p><p style="margin:0"><a href="#quote">Send your duct sizes and get a price within 12 hours &rarr;</a></p></aside>
-        <h2>Electrical and machine specifications for North America</h2>
+        <details class="pd-acc fold-sec"><summary><h2>Electrical and machine specifications for North America</h2></summary><div class="pd-acc-body">
         <p>Taokron machinery destined for North American installations is configured at the factory to match local power and inspection requirements:</p>
         <ul>
           <li><strong>Power:</strong> 480V three-phase 60Hz standard; 208V and 240V configurations available for smaller machines.</li>
@@ -120,9 +121,9 @@
           <li><strong>NEC:</strong> Panels are designed with NEC Article 670 industrial machinery requirements in mind; SCCR marking and any field evaluation your AHJ requires are confirmed at order stage.</li>
           <li><strong>Safety:</strong> Interlocked guards, e-stops on safety relay, light curtains where specified, designed with reference to ANSI B11.19.</li>
           <li><strong>Documentation:</strong> Wiring diagrams, ladder logic backup, operator manuals and maintenance schedule in English, certified bill of materials.</li>
-        </ul>
+        </ul></div></details>
 
-        <h2>Logistics and shipping</h2>
+        <details class="pd-acc fold-sec"><summary><h2>Logistics and shipping</h2></summary><div class="pd-acc-body">
         <p>Machines ship by sea from the factory&apos;s port of loading to all major North American ports. Transit time depends on the route and sailing, and is confirmed in the quotation. Main destination ports:</p>
         <ul>
           <li><strong>US West Coast</strong> (Los Angeles/Long Beach, Oakland, Seattle).</li>
@@ -132,18 +133,18 @@
           <li><strong>Canada East Coast</strong> (Halifax, Montreal).</li>
           <li><strong>Mexico</strong> (Manzanillo, Lazaro Cardenas) for west-coast Pacific receivers; Veracruz for east-coast and central Mexico via the Gulf.</li>
         </ul>
-        <p>Standard shipping is 40-foot high-cube container for machines under 25 tonnes; larger machines move on 40-foot flat-rack or as break-bulk consignments. Buyers can choose CIF (Taokron handles freight and marine insurance to nominated port) or DDP (Taokron handles door-to-door including US customs entry, duty payment and inland trucking). For most first-time buyers we recommend CIF with their own US customs broker.</p>
+        <p>Standard shipping is 40-foot high-cube container for machines under 25 tonnes; larger machines move on 40-foot flat-rack or as break-bulk consignments. Buyers can choose CIF (Taokron handles freight and marine insurance to nominated port) or DDP (Taokron handles door-to-door including US customs entry, duty payment and inland trucking). For most first-time buyers we recommend CIF with their own US customs broker.</p></div></details>
 
-        <h2>Customs and import documentation</h2>
+        <details class="pd-acc fold-sec"><summary><h2>Customs and import documentation</h2></summary><div class="pd-acc-body">
         <ul>
           <li><strong>HS code:</strong> 8479.89 (machinery with individual functions) for most Taokron duct machinery; 8462.49 for some forming machines.</li>
           <li><strong>US import:</strong> Commercial invoice, packing list, bill of lading, ISF 10+2 filing, ACE entry, Form 7501 with HTS classification.</li>
           <li><strong>Duty and origin:</strong> Duty treatment depends on the HS classification and the country of origin of the goods. Confirm the applicable duty rate and any Section 301 exposure with your own US customs broker before importing.</li>
           <li><strong>Canada import:</strong> Standard MFN rates apply (typically 0% or low single digits for HVAC machinery); confirm classification with your Canadian customs broker.</li>
           <li><strong>Mexico import:</strong> Standard MFN rates apply, with IMMEX program eligibility for export-bound finished duct.</li>
-        </ul>
+        </ul></div></details>
 
-        <h2>Installation supervision in North America</h2>
+        <details class="pd-acc fold-sec"><summary><h2>Installation supervision in North America</h2></summary><div class="pd-acc-body">
         <p>Taokron engineers supervise installation and train your operators at your shop, quoted per engineer-day. Engineers travel on B-1 business visitor visas (US) or visitor work permits (Canada). Standard agenda:</p>
         <ol>
           <li><strong>Day 1:</strong> Site walkthrough, foundation inspection, utilities verification (power, air, hydraulic).</li>
@@ -152,9 +153,9 @@
           <li><strong>Day 6&ndash;7:</strong> Operator training (4&ndash;8 hours), maintenance training (4&ndash;8 hours), first-article production runs.</li>
           <li><strong>Day 8&ndash;10:</strong> Acceptance test against contract specification, documentation handover, signed commissioning report.</li>
         </ol>
-        <p>OSHA 10 or OSHA 30 cards, MSHA cards (for mining customers) and client-specific contractor passes are arranged in advance with the buyer.</p>
+        <p>OSHA 10 or OSHA 30 cards, MSHA cards (for mining customers) and client-specific contractor passes are arranged in advance with the buyer.</p></div></details>
 
-        <h2>Industries driving duct demand in North America</h2>
+        <details class="pd-acc fold-sec"><summary><h2>Industries driving duct demand in North America</h2></summary><div class="pd-acc-body">
         <ul>
           <li><strong>Data centres:</strong> Texas, Northern Virginia, Phoenix, Iowa &mdash; hyperscale build-outs requiring 50,000&ndash;200,000 m² of duct per facility.</li>
           <li><strong>Semiconductor:</strong> Arizona (TSMC, Intel), Ohio (Intel), Texas (Samsung) &mdash; Class 100/1,000 cleanroom duct in 304L/316L stainless.</li>
@@ -163,9 +164,9 @@
           <li><strong>Education:</strong> University and K-12 mechanical retrofits driven by ESSER funding.</li>
           <li><strong>Food processing:</strong> Beef, poultry, dairy and beverage plants in the Midwest, Texas and California.</li>
           <li><strong>Federal projects:</strong> Subject to Buy American Act and BABA &mdash; Taokron machinery is the equipment, not the duct content; confirm specific waiver requirements with the contracting officer.</li>
-        </ul>
+        </ul></div></details>
 
-        <h2>Frequently asked questions for North American buyers</h2>
+        <details class="pd-acc fold-sec"><summary><h2>Frequently asked questions for North American buyers</h2></summary><div class="pd-acc-body">
 
         <h3>What is the typical price for an SBAL-V auto duct line in the US?</h3>
         <p>A complete SBAL-V auto duct line sits in our turnkey pricing band; the landed cost depends on configuration (working width, plasma vs notch corner punch, TDF integration, run-out tooling), your coil specification, throughput target and US destination port, plus freight, marine insurance, US customs and installation supervision quoted per engineer-day. Request a quotation for a firm landed figure. <a href="../pricing-and-lead-time">Pricing and lead time guide</a>.</p>
@@ -177,14 +178,14 @@
         <p>Standard warranty is 12 months from the day the machine arrives at your factory or 18 months from bill of lading, whichever is sooner. Warranty claims are handled by the Taokron Australia office &mdash; replacement parts are sent by air courier (DHL or FedEx priority freight) and on-site engineer travel is at Taokron&rsquo;s cost for warranty-covered failures.</p>
 
         <h3>Does Taokron exhibit at AHR Expo or other US trade shows?</h3>
-        <p>Taokron plans to exhibit at AHR Expo 2027 (Las Vegas). Other shows in the current programme are Chillventa 2026 and EuroBLECH 2026 in Germany, and ARBS QLD 2027. Contact <a href="../contact">sales</a> for the current schedule.</p>
+        <p>Taokron plans to exhibit at AHR Expo 2027 (Las Vegas). Other shows in the current programme are Chillventa 2026 and EuroBLECH 2026 in Germany, and ARBS QLD 2027. Contact <a href="../contact">sales</a> for the current schedule.</p></div></details>
 
       </div></div>
     </section>
 
     <aside class="section bg-subtle">
       <div class="shell"><div class="content-narrow">
-        <h2>Related guides for North American buyers</h2>
+        <details class="pd-acc fold-sec"><summary><h2>Related guides for North American buyers</h2></summary><div class="pd-acc-body">
         <ul>
           <li><a href="../insights/duct-machine-voltage-frequency-by-country">Duct Machine Voltage and Frequency by Country</a></li>
           <li><a href="../insights/duct-machine-brands-who-owns-whom">Who Owns Which Duct Machine Brand? The 2026 Map</a></li>
@@ -197,7 +198,7 @@
           <li><a href="../insights/data-centre-hvac-duct-manufacturing">Data Centre HVAC Duct Manufacturing</a></li>
           <li><a href="../insights/hvac-duct-machine-buyers-checklist">HVAC Duct Machine Buyer&rsquo;s Checklist (47 points)</a></li>
           <li><a href="../insights/importing-duct-machinery-internationally">Importing HVAC Duct Machinery Internationally</a></li>
-        </ul>
+        </ul></div></details>
       </div></div>
     </aside>
 
@@ -216,10 +217,10 @@
         <div class="catalogue-box product-quote-box">
           <div class="catalogue-copy">
             <p class="eyebrow" data-i18n="pq.eyebrow">Price request</p>
-            <h2 data-i18n="pq2.title">Ask for a quotation</h2>
+            <details class="pd-acc fold-sec"><summary><h2 data-i18n="pq2.title">Ask for a quotation</h2></summary><div class="pd-acc-body">
             <p data-i18n="pq2.lead">Tell us what you make (duct, roll-formed profiles, sheet, welded parts or a fittings list) and where the machines will run. A Taokron engineer replies within 12 hours with a sized quotation, plus a layout drawing for duct lines.</p>
             <p class="product-quote-for"><span data-i18n="pq.for">Quotation for</span>: <strong>HVAC Duct Machinery for North America</strong></p>
-            <p class="catalogue-note"><span data-i18n="pq.note">Several machines or a complete duct line?</span> <a href="../contact?source=region-north-america" data-i18n="pq.notelink">Use the full inquiry form</a></p>
+            <p class="catalogue-note"><span data-i18n="pq.note">Several machines or a complete duct line?</span> <a href="../contact?source=region-north-america" data-i18n="pq.notelink">Use the full inquiry form</a></p></div></details>
           </div>
           <form class="catalogue-form product-quote-form" id="productQuoteForm" action="https://formsubmit.co/e7da3d58c729f341c2da6d4a285e086b" method="POST">
             <input type="hidden" name="_subject" value="Quotation request: HVAC Duct Machinery for North America (taokron.com)" />

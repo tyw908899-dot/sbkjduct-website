@@ -24,7 +24,7 @@
   <meta name="twitter:site" content="@taokron" />
   <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
   <link rel="manifest" href="/site.webmanifest" />
-  <link rel="stylesheet" href="../assets/css/styles.css?v=64" />
+  <link rel="stylesheet" href="../assets/css/styles.css?v=65" />
   <script type="application/ld+json">
   {"@context":"https://schema.org","@graph":[
     {"@type":"Organization","@id":"https://taokron.com/#author-engineering","name":"Taokron Engineering Team","url":"https://taokron.com/about","description":"The Taokron engineering team: HVAC ductwork machinery specification, commissioning and service support.","parentOrganization":{"@id":"https://taokron.com/#org"},"knowsAbout":["HVAC duct machinery","Spiral tubeformer","TDF flange","Auto duct production line","SMACNA","AS/NZS 4254","EN 1505","EN 1506"]},
@@ -68,6 +68,7 @@
               <a href="../welding-automation/" data-i18n="nav.cat.welding">Welding &amp; Cutting Automation</a>
               <span class="nav-dd-group" data-i18n="nav.grp.components">Components</span>
               <a href="../duct-fittings/" data-i18n="nav.cat.fittings">Duct Fittings &amp; Components</a>
+              <a href="../duct-materials/" data-i18n="nav.cat.materials">Duct Materials</a>
             </div>
           </div>
           <a href="../insights/" data-i18n="nav.insights">Insights</a>
@@ -77,7 +78,7 @@
       </div>
     </div>
   </header>
-  <main id="main">
+  <main data-folded id="main">
     <nav class="breadcrumbs-wrap"><div class="shell"><nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="../" data-i18n="nav.home">Home</a></li><li><a href="../regions/" data-i18n="regions.eyebrow">Regions</a></li><li aria-current="page"><span data-i18n="regions.sea.breadcrumb">Southeast Asia</span></li></ol></nav></div></nav>
     <section class="section page-hero bg-subtle">
       <div class="shell">
@@ -115,22 +116,22 @@
         <h2 data-i18n="regions.sea.h2.country">Country-by-country notes</h2>
         <p data-i18n-html="regions.sea.p.country">ASEAN HVAC duct fabrication varies considerably by country, and Taokron machine specifications usually shift to match. <strong>Singapore</strong> projects almost always specify TDF flange on rectangular duct, with strict SS 553 air-tightness requirements; the SBAL-V auto duct line plus a Φ100–1600 spiral tubeformer is the typical baseline. <strong>Indonesia</strong> spans a wider range — large Jakarta and Surabaya contractors run full SBAL-V lines, while smaller fabricators outside the major metros still favour the SBAL-III or stand-alone spiral tubeformers with manual TDF assembly. <strong>Malaysia</strong> and <strong>Thailand</strong> sit between the two: SS-aligned construction in Kuala Lumpur and Bangkok metros, more cost-sensitive equipment selection in industrial corridor projects. <strong>Vietnam</strong> is a fast-growing ASEAN market, driven by FDI manufacturing build-outs in Hanoi, Ho Chi Minh and Hai Phong; many of these projects specify both spiral and rectangular lines. <strong>Philippines</strong> demand concentrates around the BGC, Cebu and Davao metros for commercial HVAC, with periodic spikes for cleanroom and electronics-fab projects.</p>
 
-        <h2 data-i18n="regions.sea.h2.tropical">Tropical climate engineering</h2>
-        <p data-i18n-html="regions.sea.p.tropical">Year-round high humidity, frequent thunderstorms and salt-laden coastal air present three machinery considerations specific to ASEAN. First, <strong>electrical cabinet sealing</strong> matters — Taokron machines for ASEAN can be specified with IP54 cabinets, conformally coated PCBs on the PLC and drives, and silica-gel desiccant packs for the long sea voyage. Second, <strong>coil specification</strong> typically defaults to G90 or G115 galvanized steel rather than G60 to extend the in-service life of the finished duct in coastal environments. Third, <strong>power supply</strong> across ASEAN is mostly 380V/415V at 50Hz, but Philippines and parts of Indonesia run 230V single-phase in some industrial sites — Taokron machines ship with the correct primary winding for the destination on every order, configured against the buyer's confirmation at the technical proposal stage.</p>
+        <details class="pd-acc fold-sec"><summary><h2 data-i18n="regions.sea.h2.tropical">Tropical climate engineering</h2></summary><div class="pd-acc-body">
+        <p data-i18n-html="regions.sea.p.tropical">Year-round high humidity, frequent thunderstorms and salt-laden coastal air present three machinery considerations specific to ASEAN. First, <strong>electrical cabinet sealing</strong> matters — Taokron machines for ASEAN can be specified with IP54 cabinets, conformally coated PCBs on the PLC and drives, and silica-gel desiccant packs for the long sea voyage. Second, <strong>coil specification</strong> typically defaults to G90 or G115 galvanized steel rather than G60 to extend the in-service life of the finished duct in coastal environments. Third, <strong>power supply</strong> across ASEAN is mostly 380V/415V at 50Hz, but Philippines and parts of Indonesia run 230V single-phase in some industrial sites — Taokron machines ship with the correct primary winding for the destination on every order, configured against the buyer's confirmation at the technical proposal stage.</p></div></details>
 
-        <h2 data-i18n="regions.sea.h2.logistics">Logistics, transit time and customs</h2>
-        <p data-i18n="regions.sea.p.logistics">Machines ship by sea from the factory's port of loading to all major ASEAN ports, including Singapore, Port Klang (Malaysia), Tanjung Priok (Jakarta), Laem Chabang (Thailand), Cat Lai (Ho Chi Minh), Hai Phong (Vietnam) and Manila. Sea freight time depends on the route and sailing, and we confirm it in the quotation. Taokron ships on FOB or CIF destination terms; CIF is often preferred for smaller buyers since Taokron books the freight. Customs clearance is generally straightforward in ASEAN — Taokron supplies the commercial invoice, packing list, certificate of origin, and CE declaration as standard documentation. HVAC machinery under HS code 8479.89 typically attracts a low or 0% import duty across most ASEAN markets; confirm the current duty rate with your own customs broker before importing.</p>
+        <details class="pd-acc fold-sec"><summary><h2 data-i18n="regions.sea.h2.logistics">Logistics, transit time and customs</h2></summary><div class="pd-acc-body">
+        <p data-i18n="regions.sea.p.logistics">Machines ship by sea from the factory's port of loading to all major ASEAN ports, including Singapore, Port Klang (Malaysia), Tanjung Priok (Jakarta), Laem Chabang (Thailand), Cat Lai (Ho Chi Minh), Hai Phong (Vietnam) and Manila. Sea freight time depends on the route and sailing, and we confirm it in the quotation. Taokron ships on FOB or CIF destination terms; CIF is often preferred for smaller buyers since Taokron books the freight. Customs clearance is generally straightforward in ASEAN — Taokron supplies the commercial invoice, packing list, certificate of origin, and CE declaration as standard documentation. HVAC machinery under HS code 8479.89 typically attracts a low or 0% import duty across most ASEAN markets; confirm the current duty rate with your own customs broker before importing.</p></div></details>
 
-        <h2 data-i18n="regions.sea.h2.aftersales">After-sales: warranty and on-site training</h2>
+        <details class="pd-acc fold-sec"><summary><h2 data-i18n="regions.sea.h2.aftersales">After-sales: warranty and on-site training</h2></summary><div class="pd-acc-body">
         <p data-i18n="regions.sea.p.aftersales">Standard 12-month warranty on mechanical and electrical components, with spare parts such as bearings, drives and PLCs available after the warranty period. On-site installation and operator training are delivered by the Taokron team during commissioning and are quoted per engineer-day with the machine. Extended after-sales arrangements, such as preventive maintenance visits or refresher training for new operators, can be discussed on request.</p>
 
-        <p class="cta-inline" data-i18n-html="regasean.p_1"><a class="btn btn-primary" href="../contact?source=region-southeast-asia" data-i18n-html="regions.sea.cta">Request a quotation for Southeast Asia &rarr;</a></p>
+        <p class="cta-inline" data-i18n-html="regasean.p_1"><a class="btn btn-primary" href="../contact?source=region-southeast-asia" data-i18n-html="regions.sea.cta">Request a quotation for Southeast Asia &rarr;</a></p></div></details>
 
-        <h2 data-i18n="regions.sea.h2.currency">Currency, payment and Letter of Credit terms</h2>
-        <p data-i18n-html="regions.sea.p.currency">Most ASEAN buyers settle Taokron orders in USD, with a 30&nbsp;percent deposit on contract signing and 70&nbsp;percent against shipping documents at the destination port. Taokron accepts wire transfer, irrevocable Letter of Credit at sight (LC), and irrevocable LC payable 30/60/90 days after sight for repeat customers with established payment history. For first-time buyers, Taokron also accepts third-party escrow services for smaller first orders &mdash; this is a useful confidence-building option that we recommend for new buyers who have not yet visited our production line.</p>
+        <details class="pd-acc fold-sec"><summary><h2 data-i18n="regions.sea.h2.currency">Currency, payment and Letter of Credit terms</h2></summary><div class="pd-acc-body">
+        <p data-i18n-html="regions.sea.p.currency">Most ASEAN buyers settle Taokron orders in USD, with a 30&nbsp;percent deposit on contract signing and 70&nbsp;percent against shipping documents at the destination port. Taokron accepts wire transfer, irrevocable Letter of Credit at sight (LC), and irrevocable LC payable 30/60/90 days after sight for repeat customers with established payment history. For first-time buyers, Taokron also accepts third-party escrow services for smaller first orders &mdash; this is a useful confidence-building option that we recommend for new buyers who have not yet visited our production line.</p></div></details>
 
-        <h2 data-i18n="regions.sea.h2.language">Local language and operator training</h2>
-        <p data-i18n-html="regions.sea.p.language">Taokron commissioning engineers work in English, which is the standard for industrial commissioning across ASEAN. For sites where the operators do not speak English, interpreter support can be arranged on request for the on-site training week, and operator manuals can be translated into Bahasa Indonesia, Vietnamese, Thai, and Tagalog on request. A common approach is to nominate one English-speaking lead operator who is trained in depth and then cascades the knowledge to the rest of the team after Taokron engineers leave site &mdash; this is the lowest-friction model for sites where the operator pool turns over more frequently than the Taokron machine ever needs maintenance.</p>
+        <details class="pd-acc fold-sec"><summary><h2 data-i18n="regions.sea.h2.language">Local language and operator training</h2></summary><div class="pd-acc-body">
+        <p data-i18n-html="regions.sea.p.language">Taokron commissioning engineers work in English, which is the standard for industrial commissioning across ASEAN. For sites where the operators do not speak English, interpreter support can be arranged on request for the on-site training week, and operator manuals can be translated into Bahasa Indonesia, Vietnamese, Thai, and Tagalog on request. A common approach is to nominate one English-speaking lead operator who is trained in depth and then cascades the knowledge to the rest of the team after Taokron engineers leave site &mdash; this is the lowest-friction model for sites where the operator pool turns over more frequently than the Taokron machine ever needs maintenance.</p></div></details>
 
         <h2 data-i18n="regions.sea.h2.faq">Frequently asked questions for ASEAN buyers</h2>
         <details><summary data-i18n="regions.sea.faq.q1">What import duty applies to Taokron machinery in ASEAN?</summary><p data-i18n-html="regions.sea.faq.a1">HVAC ductwork machinery under HS code 8479.89 typically attracts a low or 0&nbsp;percent import duty across most ASEAN markets. Duty treatment depends on the HS classification and the country of origin of the goods; confirm the current rate and any applicable duties with your own customs broker before importing.</p></details>
@@ -139,7 +140,7 @@
 <details class="faq-item"><summary>Does Taokron accept Letter of Credit for ASEAN buyers?</summary><p>Yes. Irrevocable LC at sight is the standard option for ASEAN buyers. Taokron also accepts deferred LC (30, 60 or 90 days after sight) for repeat buyers with established payment history.</p></details>
 
 
-        <h2 data-i18n="regions.common.other">Other regions we serve</h2>
+        <details class="pd-acc fold-sec"><summary><h2 data-i18n="regions.common.other">Other regions we serve</h2></summary><div class="pd-acc-body">
         <ul class="related-links">
           <li><a href="../insights/duct-machine-voltage-frequency-by-country">Duct Machine Voltage and Frequency by Country &rarr;</a></li>
           <li><a href="../insights/duct-machine-brands-who-owns-whom">Who Owns Which Duct Machine Brand? The 2026 Map &rarr;</a></li>
@@ -147,7 +148,7 @@
           <li data-i18n-html="regions.sea.other.au"><a href="australia">HVAC Duct Machinery in Australia</a> &mdash; Sydney, Melbourne, Brisbane, Perth, Adelaide.</li>
           <li data-i18n-html="regions.sea.other.me"><a href="middle-east">HVAC Duct Machinery in the Middle East</a> &mdash; UAE, Saudi Arabia, Qatar, Oman.</li>
           <li data-i18n-html="regions.common.allregions"><a href="./">All regions served by Taokron &rarr;</a></li>
-        </ul>
+        </ul></div></details>
 
         <aside class="related-guides">
           <p class="eyebrow" data-i18n="common.relatedguides">Related guides</p>
@@ -168,10 +169,10 @@
         <div class="catalogue-box product-quote-box">
           <div class="catalogue-copy">
             <p class="eyebrow" data-i18n="pq.eyebrow">Price request</p>
-            <h2 data-i18n="pq2.title">Ask for a quotation</h2>
+            <details class="pd-acc fold-sec"><summary><h2 data-i18n="pq2.title">Ask for a quotation</h2></summary><div class="pd-acc-body">
             <p data-i18n="pq2.lead">Tell us what you make (duct, roll-formed profiles, sheet, welded parts or a fittings list) and where the machines will run. A Taokron engineer replies within 12 hours with a sized quotation, plus a layout drawing for duct lines.</p>
             <p class="product-quote-for"><span data-i18n="pq.for">Quotation for</span>: <strong data-i18n="regions.sea.title">HVAC Duct Machinery in Southeast Asia</strong></p>
-            <p class="catalogue-note"><span data-i18n="pq.note">Several machines or a complete duct line?</span> <a href="../contact?source=region-southeast-asia" data-i18n="pq.notelink">Use the full inquiry form</a></p>
+            <p class="catalogue-note"><span data-i18n="pq.note">Several machines or a complete duct line?</span> <a href="../contact?source=region-southeast-asia" data-i18n="pq.notelink">Use the full inquiry form</a></p></div></details>
           </div>
           <form class="catalogue-form product-quote-form" id="productQuoteForm" action="https://formsubmit.co/e7da3d58c729f341c2da6d4a285e086b" method="POST">
             <input type="hidden" name="_subject" value="Quotation request: HVAC Duct Machinery in Southeast Asia (taokron.com)" />

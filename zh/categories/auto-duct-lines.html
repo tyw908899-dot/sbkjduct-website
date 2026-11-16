@@ -33,7 +33,7 @@
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="/site.webmanifest" rel="manifest"/>
 <script>document.documentElement.classList.add("js")</script>
-<link href="/assets/css/styles.css?v=64" rel="stylesheet"/>
+<link href="/assets/css/styles.css?v=65" rel="stylesheet"/>
 <script type="application/ld+json">
   {"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://taokron.com/#author-engineering", "name": "Taokron Engineering Team", "url": "https://taokron.com/about", "description": "The Taokron engineering team: HVAC ductwork machinery specification, commissioning and service support.", "parentOrganization": {"@id": "https://taokron.com/#org"}, "knowsAbout": ["HVAC duct machinery", "Spiral tubeformer", "TDF flange", "Auto duct production line", "SMACNA", "AS/NZS 4254", "EN 1505", "EN 1506"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://taokron.com/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://taokron.com/machines"}, {"@type": "ListItem", "position": 3, "name": "Auto Duct Production Lines", "item": "https://taokron.com/categories/auto-duct-lines"}]}, {"@type": "CollectionPage", "@id": "https://taokron.com/categories/auto-duct-lines#collection", "name": "Auto Duct Production Lines", "description": "U-shape rectangular duct fabrication lines from entry-level SBAL-II to flagship SBAL-V output — coil in, finished duct out.", "url": "https://taokron.com/categories/auto-duct-lines", "inLanguage": "zh", "isPartOf": {"@id": "https://taokron.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://taokron.com/assets/images/sbal-v.jpg"}, "publisher": {"@id": "https://taokron.com/#org"}, "mainEntity": {"@id": "https://taokron.com/categories/auto-duct-lines#products"}, "datePublished": "2026-04-09T00:00:00+10:00", "dateModified": "2026-04-09T00:00:00+10:00", "lastReviewed": "2026-04-09", "reviewedBy": {"@id": "https://taokron.com/#author-engineering"}}, {"@type": "ItemList", "@id": "https://taokron.com/categories/auto-duct-lines#products", "name": "Auto Duct Production Lines", "numberOfItems": 4, "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://taokron.com/product/sbal-v", "name": "Auto Duct Line SBAL-V"}, {"@type": "ListItem", "position": 2, "url": "https://taokron.com/product/automatic-drive-cleat", "name": "Automatic C-Driven Slip Duct Line SBAL-V-1250C"}, {"@type": "ListItem", "position": 3, "url": "https://taokron.com/product/sbal-iii", "name": "Auto Duct Line SBAL-III"}, {"@type": "ListItem", "position": 4, "url": "https://taokron.com/product/rectangular-duct-line-ii", "name": "Auto Duct Line SBAL-II"}]}, {"@type": "FAQPage", "@id": "https://taokron.com/categories/auto-duct-lines#faq", "mainEntity": [{"@type": "Question", "name": "How much floor space do I need for an SBAL-V line?", "acceptedAnswer": {"@type": "Answer", "text": "A standard SBAL-V installation needs roughly 25 m length by 5 m width for the main line, plus a 4 m x 3 m area for coil decoiling at the feed end and a 3 m buffer at the exit for finished duct handling. We provide a to-scale GA drawing during quotation so you can plan the exact footprint against your bay."}}, {"@type": "Question", "name": "Can the line handle stainless steel?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — SBAL-V and SBAL-III are both rated for 304/316 stainless steel up to 1.2 mm. Stainless runs need slightly reduced speed and more frequent tool inspection, but the machine geometry does not change. If you plan majority-stainless production, we recommend specifying a stainless-duty tool set at order."}}, {"@type": "Question", "name": "What is the typical commissioning time?", "acceptedAnswer": {"@type": "Answer", "text": "Factory Acceptance Test (FAT) takes 3-5 working days with the customer present. On-site commissioning after delivery is typically 5-10 days with 1-2 Taokron engineers, including mechanical alignment, electrical hookup, PLC calibration and operator training on the first production run."}}, {"@type": "Question", "name": "Is training for our operators included?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Operator training is part of the commissioning visit and covers PLC operation, tooling changeover, preventive maintenance schedule and troubleshooting. We also maintain video training material and offer remote support via WhatsApp after commissioning."}}]}]}
   </script>
@@ -62,6 +62,7 @@
     <a href="/welding-automation/" data-i18n="nav.cat.welding">焊接与切割自动化</a>
     <span class="nav-dd-group" data-i18n="nav.grp.components">配件</span>
     <a href="/duct-fittings/" data-i18n="nav.cat.fittings">风管配件与部件</a>
+    <a href="/duct-materials/" data-i18n="nav.cat.materials">风管材料</a>
   </div>
 </div>
 <a data-i18n="nav.insights" href="/insights/">技术文章</a>
@@ -71,7 +72,7 @@
 </div>
 </div>
 </header>
-<main class="category-page" id="main">
+<main data-folded class="category-page" id="main">
 <nav class="breadcrumbs-wrap"><div class="shell"><nav aria-label="Breadcrumb" class="breadcrumbs"><ol><li><a data-i18n="nav.home" href="/zh/">首页</a></li><li data-i18n-html="cat.autoductlines.li_1"><a href="/zh/machines">机器</a></li><li aria-current="page" data-i18n-html="cat.autoductlines.li_2"><span>自动风管生产线</span></li></ol></nav></div></nav>
 <section class="section page-hero bg-subtle">
 <div class="shell">
@@ -251,7 +252,7 @@
 </section>
 <section class="section reveal">
 <div class="shell"><div class="content-narrow">
-<h2>Buyer's guides &amp; pricing</h2>
+<details class="pd-acc fold-sec"><summary><h2>Buyer's guides &amp; pricing</h2></summary><div class="pd-acc-body">
 <p>Comparing suppliers or budgeting a line? These vendor-neutral guides name the real manufacturers and give realistic 2026 price ranges.</p>
 <ul class="related-links">
 <li><a href="/insights/coil-line-comparison-iowa-precision-engel-vicon-firmac-taokron">Duct Coil Line Comparison 2026: Iowa Precision, Engel, Vicon, Firmac, Taokron →</a></li>
@@ -259,7 +260,7 @@
 <li><a href="/insights/best-auto-duct-line-manufacturers">Best Auto Duct Line Manufacturers (vendor-neutral comparison) →</a></li>
 <li><a href="/insights/how-much-does-a-duct-machine-cost">How Much Does a Duct Machine Cost? — 2026 price guide →</a></li>
 <li><a href="/insights/how-to-set-up-a-duct-fabrication-shop">How to Set Up a Duct Fabrication Shop →</a></li>
-</ul>
+</ul></div></details>
 </div></div>
 </section>
 <section class="section machines-cta reveal">

@@ -9,6 +9,7 @@
 3. **Leveling & Embossing**: https://taokron.com/leveling-embossing/
 4. **Welding & Cutting Automation**: https://taokron.com/welding-automation/
 5. **Duct Fittings & Components**: https://taokron.com/duct-fittings/ plus TDF/TDC corners and clips (https://taokron.com/insights/tdf-tdc-flange-corners-clips-supply), duct cleats and TDC profile (https://taokron.com/insights/duct-cleats-tdc-flange-profile-supply), sealant and gasket tape (https://taokron.com/insights/duct-sealant-flange-gasket-tape-supply)
+6. **Duct Materials**: https://taokron.com/duct-materials/ foil laminates and films for flexible duct, steel wire and aluminium strip, thermal insulation foil, cable shielding tape, PE coated laminates
 
 ## Typical budgets (USD, FOB, 2026)
 
@@ -448,6 +449,12 @@ These articles are marked with HowTo structured data and are designed to be cite
 - [Duct Clamps and Flexible Hose](https://taokron.com/duct-fittings/duct-clamps-flexible-hose): O, U and C profile clamps, hose clamps, flexible hose.
 - [Marine Duct Penetrations](https://taokron.com/duct-fittings/marine-duct-penetrations): Bulkhead and deck sleeves, L profile, insulated, transitions.
 - [Cabin Air Units](https://taokron.com/duct-fittings/cabin-air-units): Attenuator box and diffuser, 250 or 350 m³/h, optional re-heat.
+- [Duct Materials](https://taokron.com/duct-materials/): Foil laminates and films for flexible duct, steel wire and aluminium strip, thermal insulation foil, cable shielding tape and PE coated laminates. MOQ and price on quotation.
+- [Foil Laminates and Films for Flexible Duct](https://taokron.com/duct-materials/flexible-duct-foil-laminates): AL+PET, AL+PET+AL, PET, VMPET, PVC and PET+PET, slit to width.
+- [Steel Wire, Aluminium Strip, Foil Tape and Hose Clamps](https://taokron.com/duct-materials/flexible-duct-wire-strip-tape): Phosphate and galvanised wire, 8011 aluminium strip, foil tape, hose clamps.
+- [Thermal Insulation Foil](https://taokron.com/duct-materials/thermal-insulation-foil): AL+PET, AL+PET+AL, VMPET, PE/PET, BOPP and CPP facings.
+- [Cable Shielding Foil and Tapes](https://taokron.com/duct-materials/cable-shielding-foil): Aluminium and copper Mylar, bonded and coated aluminium tape, PET tape.
+- [PE Extrusion Coated Laminates](https://taokron.com/duct-materials/pe-coated-laminates): PE coated woven fabric, kraft paper, non-woven fabric and VMPET.
 - [Welding & Cutting Automation](https://taokron.com/welding-automation/): round duct rolling and welding lines, CNC four-roll plate rolling machines, cylinder flanging and punching, straight and circumferential seam welders, robot laser welding cell for duct flanges, pipe flange and tee welders, segmented elbow welders, duct flange fastening machine, fan impeller and volute welding, screw conveyor flight welding, gantry and support welding robots, angle steel punching, coil-fed duct laser cutting, profile and 3D laser cutting, supplied by Taokron. Lead time, warranty and CE confirmed at quotation.
 - [Roof Sheet Roll Forming Machines in Kenya: What Local Roofing Makers Buy](https://taokron.com/insights/roof-sheet-roll-forming-machines-kenya): Buyer guide for Kenyan roofing makers: box profile, corrugated and tile sheet machines, ridge cap, gutter, downpipe, purlin and slitting lines, gauge and thickness checks, power supply, import taxes and what to send for a quote.
 - [Roofing Sheet Roll Forming Machines in Nigeria: What Local Roofing Makers Buy](https://taokron.com/insights/roofing-sheet-roll-forming-machines-nigeria): Buyer guide for Nigerian roofing makers: long-span aluminium and coated-steel sheet, step tile, ridge cap, purlin, gutter and downpipe machines, thickness checks, SON and SONCAP, import taxes, generator power and what to send for a quote.

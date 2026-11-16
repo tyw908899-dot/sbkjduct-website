@@ -24,7 +24,7 @@
   <meta name="twitter:site" content="@taokron" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="manifest" href="/site.webmanifest" />
-  <link rel="stylesheet" href="assets/css/styles.css?v=64" />
+  <link rel="stylesheet" href="assets/css/styles.css?v=65" />
   <script type="application/ld+json">
   {"@context":"https://schema.org","@graph":[
     {"@type":"Organization","@id":"https://taokron.com/#author-engineering","name":"Taokron Engineering Team","url":"https://taokron.com/about","description":"Taokron engineers covering HVAC ductwork machinery design, commissioning and field service.","parentOrganization":{"@id":"https://taokron.com/#org"},"knowsAbout":["HVAC duct machinery","ISO 9001:2015","CE marking","Factory acceptance testing","Quality control","SMACNA"]},
@@ -77,6 +77,7 @@
               <a href="welding-automation/" data-i18n="nav.cat.welding">Welding &amp; Cutting Automation</a>
               <span class="nav-dd-group" data-i18n="nav.grp.components">Components</span>
               <a href="duct-fittings/" data-i18n="nav.cat.fittings">Duct Fittings &amp; Components</a>
+              <a href="duct-materials/" data-i18n="nav.cat.materials">Duct Materials</a>
             </div>
           </div>
           <a href="insights/" data-i18n="nav.insights">Insights</a>
@@ -87,7 +88,7 @@
     </div>
   </header>
 
-  <main id="main">
+  <main data-folded id="main">
     <nav class="breadcrumbs-wrap"><div class="shell"><nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="./" data-i18n="nav.home">Home</a></li><li aria-current="page"><span data-i18n="nav.quality">Quality</span></li></ol></nav></div></nav>
     <section class="section page-hero">
       <div class="shell">
@@ -117,14 +118,14 @@
         <p data-i18n-html="quality.qc2.body">Taokron machines are built around a sequence of machining and assembly stations: structural steel cutting and welding, machined surface preparation, sub-assembly of forming heads or fold stations, electrical cabinet build, and final integration. Each station has a dedicated inspection step with a checklist signed by the operator and counter-signed by the QC engineer for that area. Critical-to-function dimensions &mdash; spindle alignment, roller parallelism, hydraulic pressure setting, motor torque calibration &mdash; are recorded against the drawing tolerance, not just visually checked. Any deviation triggers a re-work order before the sub-assembly moves to the next station. The machine cannot reach the test bay until every in-process checklist is complete.</p>
         <figure class="fac-fig"><picture><source srcset="assets/images/factory/tk-quality-roll-measuring.webp" type="image/webp"><img src="assets/images/factory/tk-quality-roll-measuring.jpg" alt="Checking machined forming parts with a caliper during manufacture" width="960" height="720" loading="lazy" decoding="async"></picture><figcaption>Checking machined forming parts with a caliper during manufacture</figcaption></figure>
 
-        <h2 data-i18n="quality.qc3.title">3. Functional and electrical machine testing</h2>
+        <details class="pd-acc fold-sec"><summary><h2 data-i18n="quality.qc3.title">3. Functional and electrical machine testing</h2></summary><div class="pd-acc-body">
         <p data-i18n-html="quality.qc3.body">Once the machine is fully assembled, it moves to the dedicated test bay where Taokron runs the full electrical safety, PLC program, mechanical run-in and load test. Insulation resistance, earth bond continuity and emergency stop function are tested to IEC 60204-1 standards before the machine is energised. The PLC program is loaded from a checksummed master copy and verified against the build sheet. The machine then runs the full diameter program (or duct size program for rectangular machines) at no-load and at design load using Taokron stock galvanised coil. Cycle times, motor currents, hydraulic pressures and seam quality are recorded. Any deviation from the design envelope triggers a hold and an engineering review.</p>
-        <figure class="fac-fig"><picture><source srcset="assets/images/factory/tk-factory-line-assembly.webp" type="image/webp"><img src="assets/images/factory/tk-factory-line-assembly.jpg" alt="An auto duct line running its test program before FAT" width="960" height="720" loading="lazy" decoding="async"></picture><figcaption>An auto duct line running its test program before FAT</figcaption></figure>
+        <figure class="fac-fig"><picture><source srcset="assets/images/factory/tk-factory-line-assembly.webp" type="image/webp"><img src="assets/images/factory/tk-factory-line-assembly.jpg" alt="An auto duct line running its test program before FAT" width="960" height="720" loading="lazy" decoding="async"></picture><figcaption>An auto duct line running its test program before FAT</figcaption></figure></div></details>
 
-        <h2 data-i18n="quality.qc4.title">4. Pre-shipment factory acceptance test (FAT)</h2>
-        <p data-i18n-html="quality.qc4.body">The FAT is the final QC stage and the most important one for the buyer. Taokron schedules the FAT date with you at order confirmation and sends a formal invitation 2&ndash;3 weeks ahead. The test runs 1&ndash;2 days at the production facility and includes: a walk-around of the assembled machine; a full diameter or duct size program run using your nominated coil and your target output; measurement of seam continuity, straightness, cut squareness, and tolerance; review of the build sheet, electrical schematic, lubrication chart and operator manual; and a Q&amp;A session with the Taokron project engineer who will travel for commissioning. The buyer&apos;s authorised engineer signs the FAT report alongside the Taokron engineer. A signed FAT report is the trigger for final payment release on most contracts.</p>
+        <details class="pd-acc fold-sec"><summary><h2 data-i18n="quality.qc4.title">4. Pre-shipment factory acceptance test (FAT)</h2></summary><div class="pd-acc-body">
+        <p data-i18n-html="quality.qc4.body">The FAT is the final QC stage and the most important one for the buyer. Taokron schedules the FAT date with you at order confirmation and sends a formal invitation 2&ndash;3 weeks ahead. The test runs 1&ndash;2 days at the production facility and includes: a walk-around of the assembled machine; a full diameter or duct size program run using your nominated coil and your target output; measurement of seam continuity, straightness, cut squareness, and tolerance; review of the build sheet, electrical schematic, lubrication chart and operator manual; and a Q&amp;A session with the Taokron project engineer who will travel for commissioning. The buyer&apos;s authorised engineer signs the FAT report alongside the Taokron engineer. A signed FAT report is the trigger for final payment release on most contracts.</p></div></details>
 
-        <h2 data-i18n="quality.standards.title">Standards and certifications</h2>
+        <details class="pd-acc fold-sec"><summary><h2 data-i18n="quality.standards.title">Standards and certifications</h2></summary><div class="pd-acc-body">
         <p data-i18n="quality.standards.intro">Taokron operates under the following formal standards and certifications:</p>
         <ul>
           <li data-i18n-html="quality.standards.iso"><strong>ISO 9001:2015</strong> &mdash; quality management system covering the design, manufacture, FAT and after-sales service of HVAC ductwork machinery at the production facility. Audited annually by an accredited certification body.</li>
@@ -132,14 +133,14 @@
           <li data-i18n-html="quality.standards.smacna"><strong>SMACNA HVAC Duct Construction Standards</strong> &mdash; Taokron machines are designed to produce duct that meets SMACNA gauge, seam and pressure-class requirements out of the box.</li>
           <li data-i18n-html="quality.standards.en1505"><strong>EN 1505 / EN 1506</strong> &mdash; rectangular and round duct dimensional standards for the European market; Taokron tooling is available in metric and imperial profiles to match.</li>
           <li data-i18n-html="quality.standards.asnzs"><strong>AS/NZS 4254</strong> &mdash; Australian and New Zealand HVAC duct construction standard, supported by the Taokron Australia office in Box Hill North, VIC.</li>
-        </ul>
+        </ul></div></details>
 
-        <h2 data-i18n="quality.docs.title">Document pack that ships with every machine</h2>
-        <p data-i18n-html="quality.docs.body">Every Taokron machine arrives at your factory with a complete document pack in a sealed waterproof envelope inside the electrical cabinet. The standard contents are: signed FAT report; CE Declaration of Conformity (where applicable); ISO 9001 certificate copy; operator manual in English (and additional languages on request); electrical schematic; pneumatic and hydraulic schematic where applicable; spare parts list with Taokron part numbers; lubrication chart; and warranty card. Buyers can also request a detailed QC trace report covering every in-process checklist sign-off &mdash; this is sometimes required by buyers in regulated industries (pharmaceutical, semiconductor, aerospace) and Taokron can produce it on request.</p>
+        <details class="pd-acc fold-sec"><summary><h2 data-i18n="quality.docs.title">Document pack that ships with every machine</h2></summary><div class="pd-acc-body">
+        <p data-i18n-html="quality.docs.body">Every Taokron machine arrives at your factory with a complete document pack in a sealed waterproof envelope inside the electrical cabinet. The standard contents are: signed FAT report; CE Declaration of Conformity (where applicable); ISO 9001 certificate copy; operator manual in English (and additional languages on request); electrical schematic; pneumatic and hydraulic schematic where applicable; spare parts list with Taokron part numbers; lubrication chart; and warranty card. Buyers can also request a detailed QC trace report covering every in-process checklist sign-off &mdash; this is sometimes required by buyers in regulated industries (pharmaceutical, semiconductor, aerospace) and Taokron can produce it on request.</p></div></details>
 
-        <h2 data-i18n="quality.fail.title">What happens if something fails QC after delivery</h2>
+        <details class="pd-acc fold-sec"><summary><h2 data-i18n="quality.fail.title">What happens if something fails QC after delivery</h2></summary><div class="pd-acc-body">
         <p data-i18n-html="quality.fail.body">Taokron standard warranty is 12 months from the day the machine arrives at your factory, covering all mechanical and electrical components except wearing parts. Within the warranty period, Taokron will diagnose any quality-related fault remotely (we hold the machine schematic and the PLC backup) and either ship a replacement part by air freight or dispatch a technician to the buyer&apos;s factory, depending on the fault. After the warranty period, Taokron continues to supply spare parts on request. Contact Taokron early, before a problem becomes a stoppage.</p>
-        <p data-i18n-html="quality.fail.support">The full after-sales process &mdash; on-site installation and commissioning, operator training, the 12-month warranty, remote technical support and spare parts &mdash; is set out on the <a href="support">installation, commissioning and after-sales support page</a>.</p>
+        <p data-i18n-html="quality.fail.support">The full after-sales process &mdash; on-site installation and commissioning, operator training, the 12-month warranty, remote technical support and spare parts &mdash; is set out on the <a href="support">installation, commissioning and after-sales support page</a>.</p></div></details>
 
         <h2 data-i18n="common.faqheading">Frequently asked questions</h2>
         <details><summary data-i18n="quality.faq.q1">Is Taokron ISO 9001:2015 certified?</summary><p data-i18n-html="quality.faq.a1">Yes. Taokron holds an active ISO 9001:2015 quality management certificate covering the design and manufacture of HVAC ductwork machinery at the production facility. The certificate is renewed on schedule and audited by an accredited certification body.</p></details>
@@ -163,10 +164,10 @@
         <div class="catalogue-box product-quote-box page-quote page-quote-narrow" id="quote">
           <div class="catalogue-copy">
             <p class="eyebrow" data-i18n="pq.eyebrow">Price request</p>
-            <h2 data-i18n="pq2.title">Ask for a quotation</h2>
+            <details class="pd-acc fold-sec"><summary><h2 data-i18n="pq2.title">Ask for a quotation</h2></summary><div class="pd-acc-body">
             <p data-i18n="pq2.lead">Tell us what you make (duct, roll-formed profiles, sheet, welded parts or a fittings list) and where the machines will run. A Taokron engineer replies within 12 hours with a sized quotation, plus a layout drawing for duct lines.</p>
             <p class="product-quote-for"><span data-i18n="ev.page">Page</span>: <strong data-i18n="quality.title">Quality control that keeps your line running</strong></p>
-            <p class="catalogue-note"><span data-i18n="pq.note">Several machines or a complete duct line?</span> <a href="contact?source=quality" data-i18n="pq.notelink">Use the full inquiry form</a></p>
+            <p class="catalogue-note"><span data-i18n="pq.note">Several machines or a complete duct line?</span> <a href="contact?source=quality" data-i18n="pq.notelink">Use the full inquiry form</a></p></div></details>
           </div>
           <form class="catalogue-form product-quote-form" id="productQuoteForm" action="https://formsubmit.co/e7da3d58c729f341c2da6d4a285e086b" method="POST">
             <input type="hidden" name="_subject" value="Quotation request: Quality control that keeps your line running (taokron.com)" />
@@ -280,6 +281,7 @@
           <li><a href="roll-forming/">Roll forming machines</a></li>
           <li><a href="leveling-embossing/">Leveling and embossing machines</a></li>
           <li><a href="duct-fittings/">Duct fittings and spiral duct</a></li>
+          <li><a href="duct-materials/">Duct materials and foil laminates</a></li>
           <li><a href="welding-automation/">Welding and cutting automation</a></li>
           <li><a href="insights/" data-i18n="nav.insights">Insights</a></li>
           <li><a href="about" data-i18n="nav.about">About</a></li>

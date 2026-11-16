@@ -32,7 +32,7 @@
 <meta content="@taokron" name="twitter:site"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="/site.webmanifest" rel="manifest"/>
-<link href="/assets/css/styles.css?v=64" rel="stylesheet"/>
+<link href="/assets/css/styles.css?v=65" rel="stylesheet"/>
 <script type="application/ld+json">
   {"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://taokron.com/#author-engineering", "name": "Taokron Engineering Team", "url": "https://taokron.com/about", "description": "The Taokron engineering team: HVAC ductwork machinery specification, commissioning and service support.", "parentOrganization": {"@id": "https://taokron.com/#org"}, "knowsAbout": ["HVAC duct machinery", "Spiral tubeformer", "TDF flange", "Auto duct production line", "SMACNA", "AS/NZS 4254", "EN 1505", "EN 1506"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://taokron.com/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://taokron.com/machines"}, {"@type": "ListItem", "position": 3, "name": "Categories", "item": "https://taokron.com/categories/"}]}, {"@type": "CollectionPage", "@id": "https://taokron.com/categories/#collection", "name": "HVAC Duct Machinery Categories", "description": "Six categories covering the full Taokron ductwork machinery portfolio: auto duct lines, spiral, TDF and lockformer, cutting and forming, flexible duct and welding.", "url": "https://taokron.com/categories/", "inLanguage": "pt", "isPartOf": {"@id": "https://taokron.com/#website"}, "publisher": {"@id": "https://taokron.com/#org"}, "datePublished": "2026-04-09T00:00:00+10:00", "dateModified": "2026-04-09T00:00:00+10:00", "lastReviewed": "2026-04-09", "reviewedBy": {"@id": "https://taokron.com/#author-engineering"}}]}
   </script>
@@ -71,6 +71,7 @@
     <a href="/welding-automation/" data-i18n="nav.cat.welding">Automação de solda e corte</a>
     <span class="nav-dd-group" data-i18n="nav.grp.components">Componentes</span>
     <a href="/duct-fittings/" data-i18n="nav.cat.fittings">Conexões e componentes para dutos</a>
+    <a href="/duct-materials/" data-i18n="nav.cat.materials">Materiais para dutos</a>
   </div>
 </div>
 <a data-i18n="nav.insights" href="/pt/insights/">Artigos</a>
@@ -80,7 +81,7 @@
 </div>
 </div>
 </header>
-<main class="category-page" id="main">
+<main data-folded class="category-page" id="main">
 <nav class="breadcrumbs-wrap"><div class="shell"><nav aria-label="Breadcrumb" class="breadcrumbs"><ol><li><a data-i18n="nav.home" href="/pt/">Início</a></li><li data-i18n-html="cat.catindex.li_1"><a href="/pt/machines">Máquinas</a></li><li aria-current="page" data-i18n-html="cat.catindex.li_2"><span>Categorias</span></li></ol></nav></div></nav>
 <section class="section page-hero bg-subtle">
 <div class="shell">
@@ -96,8 +97,8 @@
 <p data-i18n-html="cat.catindex.p_1">A maioria das empreiteiras HVAC compra primeiro uma categoria e depois um modelo específico — você sabe que precisa de <em>uma linha automática de dutos</em> antes de decidir entre SBAL-V e SBAL-III. Estas páginas de categoria agrupam o portfólio Taokron por aplicação para que veja a gama completa lado a lado, compare os modelos topo de gama entre si, leia o guia do comprador daquela categoria e só então entre nas páginas de produto individuais. Cada página de categoria é escrita pela Engenharia e Qualidade Taokron e revisada na data mostrada no rodapé da página.</p>
 <h2 data-i18n="cat.catindex.h2_2">O que cada página de categoria contém</h2>
 <p data-i18n-html="cat.catindex.p_2">Cada uma das seis páginas de categoria segue a mesma estrutura, para que você circule entre elas rapidamente sem precisar reaprender o layout. Você encontra uma visão geral de 250 palavras apresentando a aplicação e o perfil do comprador, uma grade com todas as máquinas da categoria, com miniaturas e uma frase de apresentação para cada uma, uma tabela comparativa de especificações num relance que coloca os modelos topo de linha lado a lado nos parâmetros que realmente importam (produção, faixa de espessuras, sistema de controle, potência), um miniguia <strong>Como escolher</strong> escrito por engenheiros da Taokron que conduz você pelo processo de decisão, uma seção de normas e conformidade que cita as normas SMACNA / EN / AS/NZS / GB específicas com as quais cada categoria está alinhada, um FAQ de 4 perguntas sobre as dúvidas mais comuns dos compradores e, por fim, um bloco de categorias relacionadas para que você passe à próxima categoria provável sem voltar a este portal.</p>
-<h2 data-i18n="cat.catindex.h2_3">Como usar este hub</h2>
-<p data-i18n-html="cat.catindex.p_3">Comece pela categoria que melhor corresponde à sua <em>aplicação</em>, não à máquina que usa hoje. Se fabrica duto retangular a partir de bobina, comece pelas Linhas Automáticas de Produção. Se fabrica duto redondo, comece pelas Máquinas de Dutos Espirais. Se já tem linha de conformação e precisa adicionar fechamento TDF ou Pittsburgh, vá direto a TDF e Lockformer. Se está montando a oficina do zero, comece por Corte e Conformação para ver como a bobina crua é preparada antes de chegar a qualquer formadora. As Máquinas de Dutos Flexíveis são um mundo próprio — não se sobrepõem às categorias de duto rígido. As Máquinas de Soldagem aplicam-se a oficinas de duto inox, pressurizado ou com flange redondo, e normalmente são adicionadas junto a outra categoria em vez de substituí-la. Na dúvida, envie-nos a especificação do projeto e diremos qual categoria ler primeiro.</p>
+<details class="pd-acc fold-sec"><summary><h2 data-i18n="cat.catindex.h2_3">Como usar este hub</h2></summary><div class="pd-acc-body">
+<p data-i18n-html="cat.catindex.p_3">Comece pela categoria que melhor corresponde à sua <em>aplicação</em>, não à máquina que usa hoje. Se fabrica duto retangular a partir de bobina, comece pelas Linhas Automáticas de Produção. Se fabrica duto redondo, comece pelas Máquinas de Dutos Espirais. Se já tem linha de conformação e precisa adicionar fechamento TDF ou Pittsburgh, vá direto a TDF e Lockformer. Se está montando a oficina do zero, comece por Corte e Conformação para ver como a bobina crua é preparada antes de chegar a qualquer formadora. As Máquinas de Dutos Flexíveis são um mundo próprio — não se sobrepõem às categorias de duto rígido. As Máquinas de Soldagem aplicam-se a oficinas de duto inox, pressurizado ou com flange redondo, e normalmente são adicionadas junto a outra categoria em vez de substituí-la. Na dúvida, envie-nos a especificação do projeto e diremos qual categoria ler primeiro.</p></div></details>
 </div>
 </div>
 </section>
@@ -241,10 +242,10 @@
 </section>
 <section class="section machines-cta">
 <div class="shell text-center">
-<h2 data-i18n="cat.catindex.h2_7">Não sabe qual categoria se encaixa?</h2>
+<details class="pd-acc fold-sec"><summary><h2 data-i18n="cat.catindex.h2_7">Não sabe qual categoria se encaixa?</h2></summary><div class="pd-acc-body">
 <p data-i18n-html="cat.catindex.p_21">Envie-nos o resumo do seu projeto — os engenheiros da Taokron recomendam a família de máquinas certa em 12 horas.</p>
 <a class="btn btn-primary" data-i18n="common.requestquote12" href="#quote">Cotação em 12 horas</a>
-<p data-i18n-html="cat.catindex.p_22" style="margin-top:clamp(20px,2.5vw,32px);font-size:0.95rem;">Comparando a Taokron com outros fornecedores de maquinário de dutos HVAC? A página <a href="/why-choose-taokron"><strong>por que escolher a Taokron</strong></a> expõe as dez razões pelas quais os compradores escolhem a Taokron — e os três cenários em que a Taokron não é a opção certa.</p>
+<p data-i18n-html="cat.catindex.p_22" style="margin-top:clamp(20px,2.5vw,32px);font-size:0.95rem;">Comparando a Taokron com outros fornecedores de maquinário de dutos HVAC? A página <a href="/why-choose-taokron"><strong>por que escolher a Taokron</strong></a> expõe as dez razões pelas quais os compradores escolhem a Taokron — e os três cenários em que a Taokron não é a opção certa.</p></div></details>
 </div>
 </section>
 <section class="section page-quote" id="quote">
@@ -252,10 +253,10 @@
 <div class="catalogue-box product-quote-box">
 <div class="catalogue-copy">
 <p class="eyebrow" data-i18n="pq.eyebrow">Pedido de preço</p>
-<h2 data-i18n="pq2.title">Solicite uma cotação</h2>
+<details class="pd-acc fold-sec"><summary><h2 data-i18n="pq2.title">Solicite uma cotação</h2></summary><div class="pd-acc-body">
 <p data-i18n="pq2.lead">Diga-nos o que você fabrica (duto, perfis conformados, chapa, peças soldadas ou uma lista de conexões) e onde as máquinas vão operar. Um engenheiro da Taokron responde em 12 horas com uma cotação dimensionada, além de um desenho de layout para as linhas de dutos.</p>
 <p class="product-quote-for"><span data-i18n="pq.for">Cotação para</span>: <strong data-i18n="categories.title">Categorias de Máquinas Taokron</strong></p>
-<p class="catalogue-note"><span data-i18n="pq.note">Várias máquinas ou uma linha completa de dutos?</span> <a data-i18n="pq.notelink" href="/pt/contact?source=category-hub">Use o formulário completo de consulta</a></p>
+<p class="catalogue-note"><span data-i18n="pq.note">Várias máquinas ou uma linha completa de dutos?</span> <a data-i18n="pq.notelink" href="/pt/contact?source=category-hub">Use o formulário completo de consulta</a></p></div></details>
 </div>
 <form action="https://formsubmit.co/e7da3d58c729f341c2da6d4a285e086b" class="catalogue-form product-quote-form" id="productQuoteForm" method="POST">
 <input name="_subject" type="hidden" value="Quotation request: HVAC Duct Machinery by Category (taokron.com)"/>

@@ -32,7 +32,7 @@
   <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
   <link rel="manifest" href="/site.webmanifest" />
   <script>document.documentElement.classList.add("js")</script>
-  <link rel="stylesheet" href="../assets/css/styles.css?v=64" />
+  <link rel="stylesheet" href="../assets/css/styles.css?v=65" />
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://taokron.com/#author-engineering", "name": "Taokron Engineering Team", "url": "https://taokron.com/about", "description": "The Taokron engineering team: HVAC ductwork machinery specification, commissioning and service support.", "parentOrganization": {"@id": "https://taokron.com/#org"}, "knowsAbout": ["HVAC duct machinery", "Spiral tubeformer", "TDF flange", "Auto duct production line", "SMACNA", "AS/NZS 4254", "EN 1505", "EN 1506"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://taokron.com/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://taokron.com/machines"}, {"@type": "ListItem", "position": 3, "name": "Auto Duct Production Lines", "item": "https://taokron.com/categories/auto-duct-lines"}]}, {"@type": "CollectionPage", "@id": "https://taokron.com/categories/auto-duct-lines#collection", "name": "Auto Duct Production Lines", "description": "U-shape rectangular duct fabrication lines from entry-level SBAL-II to flagship SBAL-V output — coil in, finished duct out.", "url": "https://taokron.com/categories/auto-duct-lines", "inLanguage": "en", "isPartOf": {"@id": "https://taokron.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://taokron.com/assets/images/sbal-v.jpg"}, "publisher": {"@id": "https://taokron.com/#org"}, "mainEntity": {"@id": "https://taokron.com/categories/auto-duct-lines#products"}, "datePublished": "2026-04-09T00:00:00+10:00", "dateModified": "2026-04-09T00:00:00+10:00", "lastReviewed": "2026-04-09", "reviewedBy": {"@id": "https://taokron.com/#author-engineering"}}, {"@type": "ItemList", "@id": "https://taokron.com/categories/auto-duct-lines#products", "name": "Auto Duct Production Lines", "numberOfItems": 4, "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://taokron.com/product/sbal-v", "name": "Auto Duct Line SBAL-V"}, {"@type": "ListItem", "position": 2, "url": "https://taokron.com/product/automatic-drive-cleat", "name": "Automatic C-Driven Slip Duct Line SBAL-V-1250C"}, {"@type": "ListItem", "position": 3, "url": "https://taokron.com/product/sbal-iii", "name": "Auto Duct Line SBAL-III"}, {"@type": "ListItem", "position": 4, "url": "https://taokron.com/product/rectangular-duct-line-ii", "name": "Auto Duct Line SBAL-II"}]}, {"@type": "FAQPage", "@id": "https://taokron.com/categories/auto-duct-lines#faq", "mainEntity": [{"@type": "Question", "name": "How much floor space do I need for an SBAL-V line?", "acceptedAnswer": {"@type": "Answer", "text": "A standard SBAL-V installation needs roughly 25 m length by 5 m width for the main line, plus a 4 m x 3 m area for coil decoiling at the feed end and a 3 m buffer at the exit for finished duct handling. We provide a to-scale GA drawing during quotation so you can plan the exact footprint against your bay."}}, {"@type": "Question", "name": "Can the line handle stainless steel?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — SBAL-V and SBAL-III are both rated for 304/316 stainless steel up to 1.2 mm. Stainless runs need slightly reduced speed and more frequent tool inspection, but the machine geometry does not change. If you plan majority-stainless production, we recommend specifying a stainless-duty tool set at order."}}, {"@type": "Question", "name": "What is the typical commissioning time?", "acceptedAnswer": {"@type": "Answer", "text": "Factory Acceptance Test (FAT) takes 3-5 working days with the customer present. On-site commissioning after delivery is typically 5-10 days with 1-2 Taokron engineers, including mechanical alignment, electrical hookup, PLC calibration and operator training on the first production run."}}, {"@type": "Question", "name": "Is training for our operators included?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Operator training is part of the commissioning visit and covers PLC operation, tooling changeover, preventive maintenance schedule and troubleshooting. We also maintain video training material and offer remote support via WhatsApp after commissioning."}}]}]}
   </script>
@@ -61,6 +61,7 @@
               <a href="../welding-automation/" data-i18n="nav.cat.welding">Welding &amp; Cutting Automation</a>
               <span class="nav-dd-group" data-i18n="nav.grp.components">Components</span>
               <a href="../duct-fittings/" data-i18n="nav.cat.fittings">Duct Fittings &amp; Components</a>
+              <a href="../duct-materials/" data-i18n="nav.cat.materials">Duct Materials</a>
             </div>
           </div>
           <a href="../insights/" data-i18n="nav.insights">Insights</a>
@@ -70,7 +71,7 @@
       </div>
     </div>
   </header>
-  <main id="main" class="category-page">
+  <main data-folded id="main" class="category-page">
     <nav class="breadcrumbs-wrap"><div class="shell"><nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="../" data-i18n="nav.home">Home</a></li><li data-i18n-html="cat.autoductlines.li_1"><a href="../machines">Machines</a></li><li aria-current="page" data-i18n-html="cat.autoductlines.li_2"><span>Auto Duct Production Lines</span></li></ol></nav></div></nav>
 
     <section class="section page-hero bg-subtle">
@@ -235,10 +236,10 @@
       <div class="shell">
         <div class="content-narrow">
           <!-- batch27-cat-expansion -->
-          <h2 data-i18n="cat.autoductlines.h2_6">Workshop integration patterns</h2>
-          <p data-i18n-html="cat.autoductlines.p_16">A Taokron auto duct line is the centrepiece of a modern rectangular HVAC duct workshop and replaces what used to be 6&ndash;8 separate stations. On a typical layout, the line occupies a single 30&nbsp;m straight bay with the coil store at the upstream end, the SBAL-V line itself in the middle, and a finished-duct buffer plus packing zone at the downstream end. The TDF flange former is integrated inline on SBAL-V, so there is no separate flanging station. Most SBAL-V workshops also have a parallel spiral tubeformer bay running the round duct workflow &mdash; Taokron supplies the matched machinery and the layout drawing for both bays in the same quotation.</p>
-          <h2 data-i18n="cat.autoductlines.h2_7">Buyer playbook</h2>
-          <p data-i18n-html="cat.autoductlines.p_17">Auto duct line buyers are almost always upgrading from a manual or semi-automatic shop. They have hit a labour-cost ceiling, an output ceiling, or both, and they want a single machine that delivers higher throughput with fewer operators. The right starting question is daily output target in m&sup2;/shift &mdash; under 800&nbsp;m&sup2;/shift the SBAL-III is usually the better economic choice, above 1,000&nbsp;m&sup2;/shift the SBAL-V is usually the better long-run choice. Taokron engineers will run a project-specific TCO model from the four numbers you already know: daily target, labour cost per hour, electricity cost, and shifts per day.</p>
+          <details class="pd-acc fold-sec"><summary><h2 data-i18n="cat.autoductlines.h2_6">Workshop integration patterns</h2></summary><div class="pd-acc-body">
+          <p data-i18n-html="cat.autoductlines.p_16">A Taokron auto duct line is the centrepiece of a modern rectangular HVAC duct workshop and replaces what used to be 6&ndash;8 separate stations. On a typical layout, the line occupies a single 30&nbsp;m straight bay with the coil store at the upstream end, the SBAL-V line itself in the middle, and a finished-duct buffer plus packing zone at the downstream end. The TDF flange former is integrated inline on SBAL-V, so there is no separate flanging station. Most SBAL-V workshops also have a parallel spiral tubeformer bay running the round duct workflow &mdash; Taokron supplies the matched machinery and the layout drawing for both bays in the same quotation.</p></div></details>
+          <details class="pd-acc fold-sec"><summary><h2 data-i18n="cat.autoductlines.h2_7">Buyer playbook</h2></summary><div class="pd-acc-body">
+          <p data-i18n-html="cat.autoductlines.p_17">Auto duct line buyers are almost always upgrading from a manual or semi-automatic shop. They have hit a labour-cost ceiling, an output ceiling, or both, and they want a single machine that delivers higher throughput with fewer operators. The right starting question is daily output target in m&sup2;/shift &mdash; under 800&nbsp;m&sup2;/shift the SBAL-III is usually the better economic choice, above 1,000&nbsp;m&sup2;/shift the SBAL-V is usually the better long-run choice. Taokron engineers will run a project-specific TCO model from the four numbers you already know: daily target, labour cost per hour, electricity cost, and shifts per day.</p></div></details>
         </div>
       </div>
     </section>
@@ -246,21 +247,21 @@
     <section class="section bg-subtle reveal">
       <div class="shell">
         <div class="content-narrow">
-          <h2 data-i18n="cat.autoductlines.h2_8">Related categories</h2>
+          <details class="pd-acc fold-sec"><summary><h2 data-i18n="cat.autoductlines.h2_8">Related categories</h2></summary><div class="pd-acc-body">
           <ul class="related-cats">
           <li data-i18n-html="cat.autoductlines.li_3"><a href="spiral-duct-machinery"><strong>Spiral Duct Machinery</strong> &mdash; Spiral tubeformers from Φ80 to Φ2500 mm, plus ovalizers, flanging machines and gore-lockers for round and flat-oval duct.</a></li>
           <li data-i18n-html="cat.autoductlines.li_4"><a href="tdf-and-lockformer"><strong>TDF Flange, Lockformer and Seam Machines</strong> &mdash; Standalone machines for TDF flange forming, Pittsburgh lock seams, cleat closure, round flanges and duct zipper seam closing.</a></li>
           <li data-i18n-html="cat.autoductlines.li_5"><a href="cutting-and-forming"><strong>Cutting, Bending and Forming Machines</strong> &mdash; Plasma and laser cutters, sheet shears, slitting machines, folding machines, riveting machines and auxiliary forming equipment.</a></li>
           <li data-i18n-html="cat.autoductlines.li_6"><a href="flexible-duct-machinery"><strong>Flexible Duct Machinery</strong> &mdash; Aluminum flexible duct forming (SBLR series), insulation, shrinking, canvas duct forming and flex connector machines.</a></li>
           <li data-i18n-html="cat.autoductlines.li_7"><a href="duct-welding-machines"><strong>Duct Welding Machines</strong> &mdash; Stitch welders, seam welders, spot welders, auto angle-iron welders, elbow welders, laser welders and medium-frequency welders for HVAC duct shops.</a></li>
-          </ul>
+          </ul></div></details>
         </div>
       </div>
     </section>
 
         <section class="section reveal">
       <div class="shell"><div class="content-narrow">
-        <h2>Buyer's guides &amp; pricing</h2>
+        <details class="pd-acc fold-sec"><summary><h2>Buyer's guides &amp; pricing</h2></summary><div class="pd-acc-body">
         <p>Comparing suppliers or budgeting a line? These vendor-neutral guides name the real manufacturers and give realistic 2026 price ranges.</p>
         <ul class="related-links">
           <li><a href="../insights/coil-line-comparison-iowa-precision-engel-vicon-firmac-taokron">Duct Coil Line Comparison 2026: Iowa Precision, Engel, Vicon, Firmac, Taokron &rarr;</a></li>
@@ -268,7 +269,7 @@
           <li><a href="../insights/best-auto-duct-line-manufacturers">Best Auto Duct Line Manufacturers (vendor-neutral comparison) &rarr;</a></li>
           <li><a href="../insights/how-much-does-a-duct-machine-cost">How Much Does a Duct Machine Cost? &mdash; 2026 price guide &rarr;</a></li>
           <li><a href="../insights/how-to-set-up-a-duct-fabrication-shop">How to Set Up a Duct Fabrication Shop &rarr;</a></li>
-        </ul>
+        </ul></div></details>
       </div></div>
     </section>
 <section class="section machines-cta reveal">
@@ -284,10 +285,10 @@
         <div class="catalogue-box product-quote-box">
           <div class="catalogue-copy">
             <p class="eyebrow" data-i18n="pq.eyebrow">Price request</p>
-            <h2 data-i18n="pq2.title">Ask for a quotation</h2>
+            <details class="pd-acc fold-sec"><summary><h2 data-i18n="pq2.title">Ask for a quotation</h2></summary><div class="pd-acc-body">
             <p data-i18n="pq2.lead">Tell us what you make (duct, roll-formed profiles, sheet, welded parts or a fittings list) and where the machines will run. A Taokron engineer replies within 12 hours with a sized quotation, plus a layout drawing for duct lines.</p>
             <p class="product-quote-for"><span data-i18n="pq.for">Quotation for</span>: <strong data-i18n="categories.autoductlines.title">Auto Duct Production Lines</strong></p>
-            <p class="catalogue-note"><span data-i18n="pq.note">Several machines or a complete duct line?</span> <a href="../contact?source=category-auto-duct-lines" data-i18n="pq.notelink">Use the full inquiry form</a></p>
+            <p class="catalogue-note"><span data-i18n="pq.note">Several machines or a complete duct line?</span> <a href="../contact?source=category-auto-duct-lines" data-i18n="pq.notelink">Use the full inquiry form</a></p></div></details>
           </div>
           <form class="catalogue-form product-quote-form" id="productQuoteForm" action="https://formsubmit.co/e7da3d58c729f341c2da6d4a285e086b" method="POST">
             <input type="hidden" name="_subject" value="Quotation request: Auto Duct Production Lines (taokron.com)" />
@@ -392,6 +393,7 @@
           <li><a href="../roll-forming/">Roll forming machines</a></li>
           <li><a href="../leveling-embossing/">Leveling and embossing machines</a></li>
           <li><a href="../duct-fittings/">Duct fittings and spiral duct</a></li>
+          <li><a href="../duct-materials/">Duct materials and foil laminates</a></li>
           <li><a href="../welding-automation/">Welding and cutting automation</a></li>
           <li><a href="../categories/">Categories</a></li>
           <li><a href="../insights/" data-i18n="nav.insights">Insights</a></li>

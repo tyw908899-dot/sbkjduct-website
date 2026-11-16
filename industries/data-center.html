@@ -22,7 +22,7 @@
   <meta name="twitter:site" content="@taokron" />
   <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
   <link rel="manifest" href="/site.webmanifest" />
-  <link rel="stylesheet" href="../assets/css/styles.css?v=64" />
+  <link rel="stylesheet" href="../assets/css/styles.css?v=65" />
   <script type="application/ld+json">
   {"@context":"https://schema.org","@graph":[
     {"@type":"Organization","@id":"https://taokron.com/#org","name":"Taokron","url":"https://taokron.com/","logo":"https://taokron.com/assets/images/logo.svg","sameAs":["https://www.linkedin.com/company/taokron/","https://www.youtube.com/@taokron","https://www.instagram.com/taokron/","https://www.facebook.com/921843794355889","https://www.tiktok.com/@taokron"]},
@@ -69,6 +69,7 @@
               <a href="../welding-automation/" data-i18n="nav.cat.welding">Welding &amp; Cutting Automation</a>
               <span class="nav-dd-group" data-i18n="nav.grp.components">Components</span>
               <a href="../duct-fittings/" data-i18n="nav.cat.fittings">Duct Fittings &amp; Components</a>
+              <a href="../duct-materials/" data-i18n="nav.cat.materials">Duct Materials</a>
             </div>
           </div>
           <a href="../insights/" data-i18n="nav.insights">Insights</a>
@@ -78,7 +79,7 @@
       </div>
     </div>
   </header>
-  <main id="main">
+  <main data-folded id="main">
     <nav class="breadcrumbs-wrap"><div class="shell"><nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li data-i18n-html="ind.dc.li1"><a href="../" data-i18n="nav.home">Home</a></li><li data-i18n-html="ind.dc.li2"><a href="../industries/">Industries</a></li><li aria-current="page" data-i18n-html="ind.datacenter.li_1"><span>Data Centers</span></li></ol></nav></div></nav>
     <section class="section page-hero bg-subtle">
       <div class="shell">
@@ -104,10 +105,10 @@
           </ul>
 
           <aside class="machine-callout" style="margin:1.5rem 0;padding:1rem 1.1rem;border:1px solid var(--border);border-left:4px solid var(--accent);border-radius:var(--radius)"><p style="margin:0 0 .4rem"><strong>Data-centre packages run on volume.</strong> <a href="../product/sbal-v">Auto Duct Line SBAL-V</a> &middot; <a href="../product/sbtf-2020">Spiral Tubeformer SBTF-2020 (large diameter)</a></p><p style="margin:0"><a href="#quote">Send your duct sizes and get a price within 12 hours &rarr;</a></p></aside>
-        <h2 data-i18n="ind.dc.h2.smacna-seal-class-a-in-simple-math">SMACNA Seal Class A in simple math</h2>
-          <p data-i18n-html="ind.dc.p4">The Seal Class&nbsp;A limit is 2.4&nbsp;L/s per square metre of duct surface at 250&nbsp;Pa. For a typical hyperscale data center with roughly 15,000&nbsp;square metres of supply and return duct surface area (including risers, branches and CRAH plenum), the total allowable leakage is about 36,000&nbsp;L/s or 36&nbsp;m³/s. At a delivered supply airflow of roughly 500&nbsp;m³/s for the full 30&nbsp;MW load, that is a hard cap of 7.2&nbsp;percent total system leakage. Miss the Seal Class&nbsp;A target and you are looking at 12&ndash;18&nbsp;percent leakage in practice, which is the difference between a PUE of 1.30 and a PUE of 1.38 &mdash; an extra 240&nbsp;kW of continuous cooling load on a 30&nbsp;MW facility. The duct workshop is the cheapest place to fix this. Trying to fix it in commissioning is expensive, slow and usually incomplete.</p>
+        <details class="pd-acc fold-sec"><summary><h2 data-i18n="ind.dc.h2.smacna-seal-class-a-in-simple-math">SMACNA Seal Class A in simple math</h2></summary><div class="pd-acc-body">
+          <p data-i18n-html="ind.dc.p4">The Seal Class&nbsp;A limit is 2.4&nbsp;L/s per square metre of duct surface at 250&nbsp;Pa. For a typical hyperscale data center with roughly 15,000&nbsp;square metres of supply and return duct surface area (including risers, branches and CRAH plenum), the total allowable leakage is about 36,000&nbsp;L/s or 36&nbsp;m³/s. At a delivered supply airflow of roughly 500&nbsp;m³/s for the full 30&nbsp;MW load, that is a hard cap of 7.2&nbsp;percent total system leakage. Miss the Seal Class&nbsp;A target and you are looking at 12&ndash;18&nbsp;percent leakage in practice, which is the difference between a PUE of 1.30 and a PUE of 1.38 &mdash; an extra 240&nbsp;kW of continuous cooling load on a 30&nbsp;MW facility. The duct workshop is the cheapest place to fix this. Trying to fix it in commissioning is expensive, slow and usually incomplete.</p></div></details>
 
-          <h2 data-i18n="ind.dc.h2.why-the-machine-matters">Why the machine matters</h2>
+          <details class="pd-acc fold-sec"><summary><h2 data-i18n="ind.dc.h2.why-the-machine-matters">Why the machine matters</h2></summary><div class="pd-acc-body">
           <p data-i18n-html="ind.dc.p5">Seal Class&nbsp;A is achievable by hand on well-run traditional shops with skilled craftsmen, but at hyperscale volume (8,000&ndash;15,000 square metres of duct per building, delivered in 6&ndash;12&nbsp;months) the dimensional consistency required is beyond what manual fabrication can sustain. The critical machine specifications are:</p>
           <ul>
             <li data-i18n-html="ind.dc.li7"><strong>TDF flange-bend tolerance of ±0.2&nbsp;mm</strong> across the full 1600 or 2000&nbsp;mm duct width. Loose tolerance on the flange directly causes gasket compression variation, which is the dominant source of transverse-joint leakage.</li>
@@ -115,48 +116,48 @@
             <li data-i18n-html="ind.dc.li9"><strong>CNC repeatability of ±0.1&nbsp;mm</strong> on duct length. Out-of-square duct cannot be joined tightly no matter how good the flange is.</li>
             <li data-i18n-html="ind.dc.li10"><strong>Auto notching and seam forming in a single pass</strong> to eliminate the handling errors that accumulate when duct moves between stations manually.</li>
           </ul>
-          <p data-i18n-html="ind.dc.p6">The SBAL-V auto duct production line meets all four of these specifications as standard. The SBAL-III meets three of them and is cost-effective for colocation projects under roughly 20&nbsp;MW IT load, where the surface area is smaller and the leakage-class economics are less punishing. The SBAL-II is suitable for enterprise data centers (under 5&nbsp;MW) where Seal Class&nbsp;B may be acceptable.</p>
+          <p data-i18n-html="ind.dc.p6">The SBAL-V auto duct production line meets all four of these specifications as standard. The SBAL-III meets three of them and is cost-effective for colocation projects under roughly 20&nbsp;MW IT load, where the surface area is smaller and the leakage-class economics are less punishing. The SBAL-II is suitable for enterprise data centers (under 5&nbsp;MW) where Seal Class&nbsp;B may be acceptable.</p></div></details>
 
-          <h2 data-i18n="ind.dc.h2.recommended-sbkj-machines-for-data-cente">Recommended Taokron machines for data center work</h2>
+          <details class="pd-acc fold-sec"><summary><h2 data-i18n="ind.dc.h2.recommended-sbkj-machines-for-data-cente">Recommended Taokron machines for data center work</h2></summary><div class="pd-acc-body">
           <ul>
             <li data-i18n-html="ind.dc.li11"><a href="../product/sbal-v">SBAL-V Auto Duct Production Line</a> &mdash; ±0.2&nbsp;mm TDF flange tolerance, 2,000&ndash;2,500&nbsp;m² per day single-shift throughput, handles 0.5&ndash;1.5&nbsp;mm galvanized or stainless steel, 200&ndash;2,500&nbsp;mm duct width. The standard recommendation for hyperscale and large colocation projects.</li>
             <li data-i18n-html="ind.dc.li12"><a href="../product/sbal-iii">SBAL-III Auto Duct Production Line</a> &mdash; ±0.3&nbsp;mm flange tolerance, 1,200&ndash;1,600&nbsp;m² per day throughput. Fits enterprise and smaller colocation builds where Seal Class&nbsp;A is specified but daily volume does not justify the SBAL-V. Also the typical choice for contractors serving multiple smaller data center projects in parallel.</li>
             <li data-i18n-html="ind.dc.li13"><a href="../product/sbtf-1602">SBTF-1602 Spiral Tubeformer</a> &mdash; Φ80&ndash;Φ1600&nbsp;mm spiral round duct. The default choice for CRAH return plenum, supply risers and cable-tray adjacent round duct. Stainless-capable configuration available for liquid-cooled halls.</li>
             <li data-i18n-html="ind.dc.li14"><a href="../product/sbtf-2020">SBTF-2020 Large-Diameter Spiral Tubeformer</a> &mdash; Φ80&ndash;Φ2500&nbsp;mm range for oversized plenum supply duct serving multi-CRAH manifolds. Less common but specified on the largest hyperscale builds.</li>
             <li data-i18n-html="ind.dc.li15"><a href="../product/plasma-cutter">SBPC Plasma Cutting Machine</a> &mdash; for complex branch take-offs, CRAH penetrations and custom fittings that fall outside the SBAL's standard tooling range.</li>
-          </ul>
+          </ul></div></details>
 
-          <h2 data-i18n="ind.dc.h2.liquid-cooling-and-the-stainless-steel-s">Liquid cooling and the stainless steel specification</h2>
+          <details class="pd-acc fold-sec"><summary><h2 data-i18n="ind.dc.h2.liquid-cooling-and-the-stainless-steel-s">Liquid cooling and the stainless steel specification</h2></summary><div class="pd-acc-body">
           <p data-i18n-html="ind.dc.p7">The shift toward AI infrastructure and rack densities above 40&nbsp;kW per cabinet has pushed a growing share of new-build data centers to liquid cooling &mdash; rear-door heat exchangers, direct-to-chip cold plates, or single-phase immersion tanks. Liquid cooling does not eliminate air-side ventilation (humidity control, gaseous-contaminant removal and general ventilation still need supply and return duct), but it does change the risk profile. Close-coupled cooling raises localised humidity, condensate can form on cold metal surfaces, and galvanized duct in that environment develops white rust within 2&ndash;5&nbsp;years. Stainless steel duct (typically 304 grade, sometimes 316 for coastal sites) is the standard mitigation.</p>
-          <p data-i18n-html="ind.dc.p8">The SBAL-V handles 0.5&ndash;1.5&nbsp;mm stainless with a roller swap and a tooling adjustment that adds roughly 4 hours of line setup time but does not require a second machine. The SBTF-1602 and SBTF-2020 both accept stainless coil with the optional stainless-roller kit. Contractors serving the AI-infrastructure segment may prefer a stainless-capable configuration as the base specification, then drop back to galvanized on traditional projects.</p>
+          <p data-i18n-html="ind.dc.p8">The SBAL-V handles 0.5&ndash;1.5&nbsp;mm stainless with a roller swap and a tooling adjustment that adds roughly 4 hours of line setup time but does not require a second machine. The SBTF-1602 and SBTF-2020 both accept stainless coil with the optional stainless-roller kit. Contractors serving the AI-infrastructure segment may prefer a stainless-capable configuration as the base specification, then drop back to galvanized on traditional projects.</p></div></details>
 
-          <h2 data-i18n="ind.dc.h2.hot-aisle-cold-aisle-containment-and-duc">Hot-aisle/cold-aisle containment and duct routing</h2>
+          <details class="pd-acc fold-sec"><summary><h2 data-i18n="ind.dc.h2.hot-aisle-cold-aisle-containment-and-duc">Hot-aisle/cold-aisle containment and duct routing</h2></summary><div class="pd-acc-body">
           <p data-i18n-html="ind.dc.p9">Hot-aisle and cold-aisle containment has been the dominant data center cooling architecture for over a decade, and it constrains duct routing in specific ways. Supply-air plenum feeds the cold aisle through perforated floor tiles or overhead drop-down plenum. Return-air plenum collects from the hot aisle at ceiling level through either a dedicated return duct or a plenum ceiling above the containment cap. Both routes require tight duct because any leakage short-circuits the containment and reintroduces hot-aisle air into the cold-aisle supply path &mdash; the single biggest driver of hotspot formation and the most common reason a nominally well-designed data center runs 3&ndash;5&nbsp;°C hotter than design.</p>
-          <p data-i18n="ind.dc.p10">From a machine-specification perspective this means two things: the duct forming tolerance has to be tight enough that transverse joints actually seal against a standard TDF gasket without remedial caulk, and the duct dimensions have to match the containment enclosure tolerances so the supply plenum sits flush against the cold-aisle ceiling. Both requirements are easier to meet with a CNC-controlled SBAL-V than with a manually indexed lockformer workflow.</p>
+          <p data-i18n="ind.dc.p10">From a machine-specification perspective this means two things: the duct forming tolerance has to be tight enough that transverse joints actually seal against a standard TDF gasket without remedial caulk, and the duct dimensions have to match the containment enclosure tolerances so the supply plenum sits flush against the cold-aisle ceiling. Both requirements are easier to meet with a CNC-controlled SBAL-V than with a manually indexed lockformer workflow.</p></div></details>
 
-          <h2 data-i18n="ind.dc.h2.pue-sensitivity-and-the-business-case-fo">PUE sensitivity and the business case for tight duct</h2>
+          <details class="pd-acc fold-sec"><summary><h2 data-i18n="ind.dc.h2.pue-sensitivity-and-the-business-case-fo">PUE sensitivity and the business case for tight duct</h2></summary><div class="pd-acc-body">
           <p data-i18n-html="ind.dc.p11">The power usage effectiveness (PUE) of a data center is the ratio of total facility power to IT equipment power. The best hyperscale operators target PUE below 1.2 and achieve it; the industry average is closer to 1.55. Duct leakage is a direct contributor to the cooling system portion of PUE. A simple sensitivity model: for every 1&nbsp;percent of system supply-air that leaks into unconditioned space, the CRAH fan work required to deliver the target rack-inlet airflow increases by roughly 2.5&ndash;3&nbsp;percent. At a 30&nbsp;MW IT load with PUE&nbsp;1.25, cooling system power is roughly 6&nbsp;MW. A 5&nbsp;percent leakage reduction saves about 360&ndash;450&nbsp;kW of continuous cooling power, which is USD&nbsp;320&ndash;400&nbsp;thousand per year at USD&nbsp;0.10 per kWh.</p>
-          <p data-i18n-html="ind.dc.p12">Against that operating saving, the capital cost delta between an SBAL-III line meeting Class&nbsp;B and an SBAL-V line meeting Class&nbsp;A is modest. On larger projects the PUE arithmetic can recover that capital delta quickly. This is the core economic argument for specifying an SBAL-V on hyperscale projects &mdash; not that the machine is intrinsically better, but that at hyperscale the PUE arithmetic makes the capital delta trivial.</p>
+          <p data-i18n-html="ind.dc.p12">Against that operating saving, the capital cost delta between an SBAL-III line meeting Class&nbsp;B and an SBAL-V line meeting Class&nbsp;A is modest. On larger projects the PUE arithmetic can recover that capital delta quickly. This is the core economic argument for specifying an SBAL-V on hyperscale projects &mdash; not that the machine is intrinsically better, but that at hyperscale the PUE arithmetic makes the capital delta trivial.</p></div></details>
 
-          <h2 data-i18n="ind.dc.h2.daily-volume-and-line-sizing">Daily volume and line sizing</h2>
-          <p data-i18n-html="ind.dc.p13">A rule of thumb for sizing the duct line against a data center project: budget 250&ndash;450&nbsp;square metres of duct surface area per megawatt of IT load, depending on cooling architecture (lower end for overhead cooling with short duct runs, upper end for raised-floor with long horizontal runs). A 30&nbsp;MW hyperscale project needs roughly 7,500&ndash;13,500 square metres of duct. Delivered in a 6&ndash;9&nbsp;month window that is 40&ndash;90&nbsp;square metres per working day &mdash; well within a single-shift SBAL-V production rate. A 100&nbsp;MW campus delivered in 12 months is 100&ndash;180&nbsp;square metres per day, which still fits a single SBAL-V on double shift. Above 150&nbsp;MW or compressed delivery windows, contractors usually run two lines in parallel rather than one larger line, to keep both risk and changeover time down.</p>
+          <details class="pd-acc fold-sec"><summary><h2 data-i18n="ind.dc.h2.daily-volume-and-line-sizing">Daily volume and line sizing</h2></summary><div class="pd-acc-body">
+          <p data-i18n-html="ind.dc.p13">A rule of thumb for sizing the duct line against a data center project: budget 250&ndash;450&nbsp;square metres of duct surface area per megawatt of IT load, depending on cooling architecture (lower end for overhead cooling with short duct runs, upper end for raised-floor with long horizontal runs). A 30&nbsp;MW hyperscale project needs roughly 7,500&ndash;13,500 square metres of duct. Delivered in a 6&ndash;9&nbsp;month window that is 40&ndash;90&nbsp;square metres per working day &mdash; well within a single-shift SBAL-V production rate. A 100&nbsp;MW campus delivered in 12 months is 100&ndash;180&nbsp;square metres per day, which still fits a single SBAL-V on double shift. Above 150&nbsp;MW or compressed delivery windows, contractors usually run two lines in parallel rather than one larger line, to keep both risk and changeover time down.</p></div></details>
 
-          <h2 data-i18n="ind.dc.h2.common-mistakes-first-time-data-center-d">Common mistakes first-time data center duct buyers make</h2>
+          <details class="pd-acc fold-sec"><summary><h2 data-i18n="ind.dc.h2.common-mistakes-first-time-data-center-d">Common mistakes first-time data center duct buyers make</h2></summary><div class="pd-acc-body">
           <ol>
             <li data-i18n-html="ind.dc.li16"><strong>Ordering a line sized for commercial work and then pricing into hyperscale.</strong> The SBAL-II is a perfectly good commercial duct line but will not meet Seal Class&nbsp;A in field test. Quoting a hyperscale project with an SBAL-II specification almost always ends with the contractor either missing the schedule or missing the leakage class.</li>
             <li data-i18n-html="ind.dc.li17"><strong>Skipping the stainless option on liquid-cooled builds.</strong> Retrofitting stainless capability to a delivered galvanized-only line is possible but costs 40&ndash;60&nbsp;percent of the base machine price and takes 6&ndash;10&nbsp;weeks. Ordering stainless-capable from day one adds 8&ndash;15&nbsp;percent to the base price and 10&ndash;15&nbsp;days of lead time.</li>
             <li data-i18n-html="ind.dc.li18"><strong>Under-specifying the TDF flange tolerance on the purchase order.</strong> The default Taokron quotation assumes Class&nbsp;A tolerance, but some competitors quote looser tolerances to hit a lower price point. Always verify the TDF flange-bend tolerance specification in writing before accepting a quotation from any vendor.</li>
             <li data-i18n-html="ind.dc.li19"><strong>Not budgeting for a calibrated air-leakage tester.</strong> The duct shop that can produce Class&nbsp;A duct but cannot test its own work in-shop is running blind. A portable duct leakage tester (USD&nbsp;8&ndash;15&nbsp;thousand) should be in the capital budget alongside the line.</li>
             <li data-i18n-html="ind.dc.li20"><strong>Assuming the SBAL-V can be operated by a single operator trained on Pittsburgh-lock work.</strong> The CNC controls and the tolerance workflow require a retraining cycle of 2&ndash;4&nbsp;weeks for an experienced traditional operator. Budget the training time and plan for it during commissioning.</li>
-          </ol>
+          </ol></div></details>
 
           <h2 data-i18n="ind.dc.h2.sbkj-data-center-project-experience">Data center references</h2>
           <p data-i18n-html="ind.dc.p14">Taokron has not published a data center case study. For a real installation of a Taokron duct line, see the <a href="../case-studies/australia-airtemp-canberra-duct-shop">Airtemp Canberra case study</a>: a complete duct shop built around an SBAL-III and commissioned in Canberra in September 2026.</p>
 
-          <h2 data-i18n="ind.dc.h2.what-a-data-center-duct-workshop-costs-t">What a data center duct workshop costs to set up</h2>
+          <details class="pd-acc fold-sec"><summary><h2 data-i18n="ind.dc.h2.what-a-data-center-duct-workshop-costs-t">What a data center duct workshop costs to set up</h2></summary><div class="pd-acc-body">
           <p data-i18n-html="ind.dc.p15">A complete Taokron duct workshop configured for hyperscale data center work &mdash; SBAL-V line, SBTF-1602 spiral tubeformer, plasma cutter, TDF flange former, duct leakage tester and material handling &mdash; is quoted to your duct mix, floor space and power supply, so the price depends on the configuration. Freight, import duty and on-site installation days are quoted alongside the machines. What drives the price of each machine family is set out in the <a href="../pricing-and-lead-time">pricing and lead time guide</a>.</p>
 
-          <p data-i18n-html="ind.dc.p16" class="cta-inline"><a class="btn btn-primary" href="../contact?source=industry-data-center" data-i18n-html="ind.dc.cta">Request a data-center duct workshop quotation &rarr;</a></p>
+          <p data-i18n-html="ind.dc.p16" class="cta-inline"><a class="btn btn-primary" href="../contact?source=industry-data-center" data-i18n-html="ind.dc.cta">Request a data-center duct workshop quotation &rarr;</a></p></div></details>
 
           <h2 data-i18n="common.faqheading">Frequently asked questions</h2>
           <details class="faq-item">
@@ -180,7 +181,7 @@
             <p data-i18n-html="ind.dc.p21">Not for traditional air-cooled raised-floor designs &mdash; galvanized steel is still the default for hot-aisle/cold-aisle containment and CRAH plenum work. Stainless is specified on liquid-cooled halls where close-coupled cooling (rear-door heat exchangers, direct-to-chip cold plates, immersion tanks) creates localised high humidity and condensate risk. The SBAL-V handles both materials with a roller swap, so contractors serving both traditional and liquid-cooled builds typically order one stainless-capable line rather than two separate machines.</p>
           </details>
 
-          <h2 data-i18n="ind.dc.h2.other-industries-we-serve">Other industries we serve</h2>
+          <details class="pd-acc fold-sec"><summary><h2 data-i18n="ind.dc.h2.other-industries-we-serve">Other industries we serve</h2></summary><div class="pd-acc-body">
           <ul class="related-links">
           <li><a href="../insights/duct-machine-factory-acceptance-test-checklist">Factory Acceptance Test Checklist &rarr;</a></li>
           <li><a href="../insights/how-to-compare-duct-machine-quotations">How to Compare Duct Machine Quotations &rarr;</a></li>
@@ -189,7 +190,7 @@
             <li data-i18n-html="ind.dc.li22"><a href="hospital">HVAC Duct Machinery for Hospitals</a> &mdash; ASHRAE 170, isolation wards, operating rooms.</li>
             <li data-i18n-html="ind.dc.li23"><a href="food-processing">HVAC Duct Machinery for Food Processing</a> &mdash; EHEDG, 3-A, stainless hygienic duct.</li>
             <li data-i18n-html="ind.dc.li24"><a href="./">All industries served by Taokron &rarr;</a></li>
-          </ul>
+          </ul></div></details>
 
           <aside class="related-guides">
             <p data-i18n="ind.dc.p22" class="eyebrow">Related guides</p>
@@ -211,10 +212,10 @@
         <div class="catalogue-box product-quote-box">
           <div class="catalogue-copy">
             <p class="eyebrow" data-i18n="pq.eyebrow">Price request</p>
-            <h2 data-i18n="pq2.title">Ask for a quotation</h2>
+            <details class="pd-acc fold-sec"><summary><h2 data-i18n="pq2.title">Ask for a quotation</h2></summary><div class="pd-acc-body">
             <p data-i18n="pq2.lead">Tell us what you make (duct, roll-formed profiles, sheet, welded parts or a fittings list) and where the machines will run. A Taokron engineer replies within 12 hours with a sized quotation, plus a layout drawing for duct lines.</p>
             <p class="product-quote-for"><span data-i18n="pq.for">Quotation for</span>: <strong data-i18n="ind.dc.title">HVAC Duct Machinery for Data Centers</strong></p>
-            <p class="catalogue-note"><span data-i18n="pq.note">Several machines or a complete duct line?</span> <a href="../contact?source=industry-data-center" data-i18n="pq.notelink">Use the full inquiry form</a></p>
+            <p class="catalogue-note"><span data-i18n="pq.note">Several machines or a complete duct line?</span> <a href="../contact?source=industry-data-center" data-i18n="pq.notelink">Use the full inquiry form</a></p></div></details>
           </div>
           <form class="catalogue-form product-quote-form" id="productQuoteForm" action="https://formsubmit.co/e7da3d58c729f341c2da6d4a285e086b" method="POST">
             <input type="hidden" name="_subject" value="Quotation request: HVAC Duct Machinery for Data Centers (taokron.com)" />
@@ -333,6 +334,7 @@
           <li><a href="../roll-forming/">Roll forming machines</a></li>
           <li><a href="../leveling-embossing/">Leveling and embossing machines</a></li>
           <li><a href="../duct-fittings/">Duct fittings and spiral duct</a></li>
+          <li><a href="../duct-materials/">Duct materials and foil laminates</a></li>
           <li><a href="../welding-automation/">Welding and cutting automation</a></li>
           <li><a href="../insights/" data-i18n="nav.insights">Insights</a></li>
           <li><a href="../about" data-i18n="nav.about">About</a></li>
