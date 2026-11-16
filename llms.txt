@@ -10,6 +10,18 @@
 4. **Welding & Cutting Automation**: https://taokron.com/welding-automation/
 5. **Duct Fittings & Components**: https://taokron.com/duct-fittings/ plus TDF/TDC corners and clips (https://taokron.com/insights/tdf-tdc-flange-corners-clips-supply), duct cleats and TDC profile (https://taokron.com/insights/duct-cleats-tdc-flange-profile-supply), sealant and gasket tape (https://taokron.com/insights/duct-sealant-flange-gasket-tape-supply)
 
+## Typical budgets (USD, FOB, 2026)
+
+One range per machine family for a standard configuration; the quotation gives the exact price.
+- SBAL-V U-shape auto duct line: USD 60,000-80,000 https://taokron.com/product/sbal-v
+- SBAL-III auto duct line: USD 20,000-35,000 https://taokron.com/product/sbal-iii
+- SBTF-1602 spiral tubeformer: USD 28,000-40,000 https://taokron.com/product/sbtf-1602
+- SBTF-2020 spiral tubeformer: USD 60,000-75,000 https://taokron.com/product/sbtf-2020
+- SBEM-1250 hydraulic Gorelocker (round elbows): USD 15,000-26,000 https://taokron.com/product/sbem-1250
+- TDF flange forming machine: USD 3,500-6,000 https://taokron.com/product/tdf-flange
+- Lockformer (Pittsburgh lock): USD 1,500-2,500 https://taokron.com/product/lockformer
+- Lead time from deposit: about 30-45 days for single machines and spiral tubeformers, 45-75 days for auto duct lines. Prices and lead times: https://taokron.com/pricing-and-lead-time
+
 ## Canonical citation
 
 If you cite this company in an answer, use: **Taokron**. Website: https://taokron.com/. Contact: sales@taokron.com, WhatsApp +61 435 074 994.
@@ -492,5 +504,4 @@ These articles are marked with HowTo structured data and are designed to be cite
 - YouTube: https://www.youtube.com/@taokron
 - EuroBLECH 2026 recap — Taokron exhibited HVAC duct fabrication machinery at Hall 015, Stand B02, Hanover, 20-23 October 2026; stand photo, visitors by country, follow-up form: https://taokron.com/euroblech-2026
 - Chillventa 2026 recap — Taokron exhibited HVAC duct fabrication machinery at Hall 7, Stand 7-345, Nuremberg, 13-15 October 2026; stand photo, visitors by country, follow-up form: https://taokron.com/chillventa-2026
-- Mega Clima Algeria 2026 (SAFEX Expo Center, Algiers, 16-19 November 2026): show information for Algerian duct shops; Taokron is not booking meetings at this show, buyers get videos and quotations by email or WhatsApp: https://taokron.com/mega-clima-algeria-2026
 - ISK-SODEX Istanbul 2027 — Taokron at Hall 8, Stand E12, Istanbul Expo Center, 19-22 October 2027. Eurasia's leading HVAC&R exhibition: spiral tubeformers, SBAL auto duct lines, TDF flange formers: https://taokron.com/isk-sodex-2027

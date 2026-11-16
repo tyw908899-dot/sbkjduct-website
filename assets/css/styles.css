@@ -5584,3 +5584,57 @@ main.pd2 .product-image-wrap img { width: 100%; height: auto; object-fit: contai
 
 .pd-quick a, .pd-quick a:visited { color: #fff !important; }
 .rd-cat-cta a.is-dark, .rd-cat-cta a.is-dark:visited { color: #fff !important; }
+
+/* 2026-11-16 wave 5: pricing tables */
+.pricing-table { width: 100%; border-collapse: separate; border-spacing: 0; margin: 18px 0 22px; font-size: .95rem; border: 1px solid #e3e6e9; border-radius: 12px; overflow: hidden; background: #fff; }
+.pricing-table caption { caption-side: top; text-align: left; font-size: .85rem; color: #5b6670; padding: 0 0 8px; }
+.pricing-table th { background: #16202b; color: #fff; font-weight: 600; text-align: left; padding: 12px 14px; white-space: nowrap; }
+.pricing-table td { padding: 12px 14px; border-top: 1px solid #eef0f2; vertical-align: top; }
+.pricing-table tbody tr:nth-child(even) td { background: #f7f8f9; }
+.pricing-table td:first-child { font-weight: 600; color: #16202b; }
+.pricing-table td:first-child a { color: #16202b; text-decoration: underline; text-underline-offset: 3px; }
+.pricing-table td:last-child { white-space: nowrap; font-variant-numeric: tabular-nums; }
+@media (max-width: 640px) {
+  .pricing-table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; font-size: .9rem; }
+  .pricing-table th, .pricing-table td { padding: 10px 12px; }
+}
+/* grey band above the quick-contact strip: grey sits on the photo only */
+main.pd2 .product-image-wrap:has(.pd-quick), .product-image-wrap:has(.pd-quick) { background: transparent; padding: 0; border: 0; box-shadow: none; }
+.product-image-wrap:has(.pd-quick) > picture, .product-image-wrap:has(.pd-quick) > img { display: block; background: #f4f5f6; border-radius: 12px; overflow: hidden; }
+.pricing-table td:first-child { white-space: nowrap; }
+@media (max-width: 640px) {
+  .pricing-table { display: table; font-size: .84rem; }
+  .pricing-table th, .pricing-table td { padding: 9px 7px; }
+  .pricing-table th { white-space: normal; }
+}
+
+/* 2026-11-16 wave 5: insights hub thumbnails */
+.insights-list article:has(.ins-thumb) { grid-template-columns: 128px 1fr; column-gap: 1.25rem; row-gap: .5rem; }
+.insights-list .ins-thumb { grid-row: 1 / span 2; display: block; width: 128px; aspect-ratio: 4 / 3; border-radius: 10px; overflow: hidden; background: #fff; border: 1px solid #eef0f2 !important; }
+.insights-list .ins-thumb img { width: 100%; height: 100%; object-fit: contain; display: block; transition: transform .25s ease; }
+.insights-list article:hover .ins-thumb img { transform: scale(1.04); }
+.insights-list article:has(.ins-thumb) .insight-meta { grid-column: 2; grid-row: auto; }
+@media (max-width: 600px) {
+  .insights-list article:has(.ins-thumb) { grid-template-columns: 88px 1fr; gap: 0.9rem; padding: 1.4rem 0; }
+  .insights-list .ins-thumb { width: 88px; grid-row: 1 / span 2; }
+  .insights-list article:has(.ins-thumb) .insight-meta { grid-column: 2; grid-row: auto; }
+}
+
+/* 2026-11-16 wave 5: factory / quality photos */
+.fac-fig { margin: 18px 0 30px; }
+.fac-fig img { display: block; width: 100%; height: auto; object-fit: contain; border-radius: 12px; background: #f4f5f6; }
+.fac-fig figcaption { margin-top: 8px; font-size: .88rem; color: #5b6670; }
+
+/* 2026-11-16 wave 6: published budget ranges */
+.price-range { margin: 1rem 0 0; font-size: 1rem; color: #16202b; }
+.price-range span { color: #5b6670; font-size: .88rem; }
+.pricing-table .pt-price { font-weight: 600; color: #16202b; white-space: nowrap; }
+.pricing-table .pt-price[data-i18n] { font-weight: 400; color: #5b6670; }
+.price-glance { margin: 8px 0 34px; padding: 22px 24px; border: 1px solid #e3e6e9; border-radius: 14px; background: #f7f8f9; }
+.price-glance h2 { margin: 0 0 6px; font-size: 1.3rem; }
+.price-glance p { margin: 0 0 12px; color: #4a5560; font-size: .95rem; }
+.price-glance ul { list-style: none; margin: 0; padding: 0; }
+.price-glance li { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-top: 1px solid #e3e6e9; }
+.price-glance li a { color: #16202b; font-weight: 500; }
+.price-glance li span { font-weight: 600; color: #16202b; white-space: nowrap; font-variant-numeric: tabular-nums; }
+@media (max-width: 640px) { .price-glance { padding: 16px; } .price-glance li { font-size: .92rem; } }
