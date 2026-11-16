@@ -38,7 +38,7 @@ Response time: 12 hours (engineer-led)
 - SBSF-1525 Round Tube Flanging Machine
 - SBFB-1600 Spiral Duct Flanging Machine (Φ200-1600 mm, 0.4-1.5 mm)
 - SBHF-I Seam Closing Machine (duct zipper, 15 m/min)
-- SBHT-3100 Ovalizer
+- SBHF-3100 Ovalizer
 - SBPC Plasma Cutter (0.4-4 mm)
 - SBLR-600 / 600A Flexible Duct Forming Machine (Φ80-600 mm)
 - TDF Flange Forming Machine (0.5-1.2 / 0.8-1.5 mm)

@@ -38,7 +38,7 @@
     { id:"elbow-welder", name:"Elbow Welder", cat:"welding", tags:["elbow","welder","welding","seam","inner","outer"], desc:"Inner/outer seam welder for round duct elbows." },
     { id:"spiral-duct-flanging", name:"Spiral Duct Flanging Machine", cat:"forming", tags:["spiral","flanging","flange","round","duct"], desc:"Flanging machine for spiral round ducts." },
     { id:"sbsf-1525", name:"Hydraulic Flanging SBSF-1525", cat:"forming", tags:["hydraulic","flanging","round","tube"], desc:"Hydraulic flanging/beading machine for round tubes." },
-    { id:"ovalizer-sbht-3100", name:"Ovalizer SBHT-3100", cat:"forming", tags:["oval","ovalizer","elliptical","duct","forming"], desc:"Oval duct forming machine for converting round to oval." },
+    { id:"ovalizer-sbht-3100", name:"Ovalizer SBHF-3100", cat:"forming", tags:["oval","ovalizer","elliptical","duct","forming"], desc:"Oval duct forming machine for converting round to oval." },
     { id:"oval-roller", name:"Oval Roller SBOR-1.2x1500", cat:"forming", tags:["oval","roller","rolling","plate","bending"], desc:"Oval roller for plate bending operations." },
     { id:"fitting-shaper", name:"Fitting Shaper SBJQJ-500", cat:"forming", tags:["fitting","shaper","tee","reducer","transition","saddle"], desc:"Automatic fitting shaper for tees, reducers and transitions." },
     { id:"grooving-beading", name:"Grooving & Beading Machine", cat:"forming", tags:["grooving","beading","rib","stiffener","groove"], desc:"Grooving and beading machine for duct reinforcement." },
