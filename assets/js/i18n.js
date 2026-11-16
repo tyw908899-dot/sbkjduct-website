@@ -7,7 +7,7 @@
   var SELF = ""; try { SELF = (document.currentScript && document.currentScript.src) || ""; } catch (e) {}
   if (!SELF) { var ss = document.getElementsByTagName("script"); for (var z = 0; z < ss.length; z++) { if (/i18n\.js/.test(ss[z].src)) { SELF = ss[z].src; break; } } }
   var DATA_BASE = SELF.replace(/[^\/]*$/, "") + "i18n-data/";
-  var DATA_VER = "95";
+  var DATA_VER = "96";
   var LANGS = {
     en: { label: "English", flag: "\uD83C\uDDEC\uD83C\uDDE7" }, zh: { label: "\u4E2D\u6587", flag: "\uD83C\uDDF8\uD83C\uDDEC" },
     es: { label: "Espa\u00F1ol", flag: "\uD83C\uDDEA\uD83C\uDDF8" }, ru: { label: "\u0420\u0443\u0441\u0441\u043A\u0438\u0439", flag: "\uD83C\uDDF7\uD83C\uDDFA" },
@@ -17,6 +17,31 @@
   };
   var STATIC_LANGS = { es: 1, pt: 1, fr: 1, ru: 1, ar: 1, hi: 1, tr: 1, id: 1, zh: 1 };
   var GEN_PAGES = {
+    "/products/auto-duct-lines.html": 1,
+    "/products/flange-and-forming.html": 1,
+    "/products/spiral-tubeformers.html": 1,
+    "/products/round-duct-equipment.html": 1,
+    "/products/cutting-machines.html": 1,
+    "/products/bending-rolling-and-folding.html": 1,
+    "/products/welding-machines.html": 1,
+    "/products/flexible-duct-machines.html": 1,
+    "/products/auxiliary-equipment.html": 1,
+    "/products/roof-and-wall-sheet.html": 1,
+    "/products/rainwater-goods.html": 1,
+    "/products/structural-and-framing.html": 1,
+    "/products/industrial-profiles.html": 1,
+    "/products/coil-processing.html": 1,
+    "/products/levelers.html": 1,
+    "/products/embossing-machines.html": 1,
+    "/products/coil-lines.html": 1,
+    "/products/rolls.html": 1,
+    "/products/cylinder-forming-and-flanging.html": 1,
+    "/products/seam-flange-and-elbow-welding.html": 1,
+    "/products/fan-and-screw-conveyor-welding.html": 1,
+    "/products/structural-welding-and-angle-steel.html": 1,
+    "/products/laser-cutting.html": 1,
+    "/products/round-duct-and-fittings.html": 1,
+    "/products/rectangular-duct-components.html": 1,
     "/index.html": 1, "/machines.html": 1, "/contact.html": 1, "/about.html": 1,
     "/categories/index.html": 1, "/categories/spiral-duct-machinery.html": 1,
     "/categories/auto-duct-lines.html": 1, "/categories/tdf-and-lockformer.html": 1,

@@ -220,3 +220,54 @@
   .rd-tile { aspect-ratio: 4 / 3; height: auto !important; }
   .rd-tile-duct { aspect-ratio: 16 / 10; }
 }
+
+/* ===== v4 rollout (2026-11-16): machine photos whole, text BELOW the photo (Ryan: 机器图片要完整，不要有遮挡) ===== */
+.rd-tiles { grid-template-rows: none !important; grid-auto-rows: auto; align-items: stretch; }
+.rd-tile { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--g2); color: var(--ink) !important; aspect-ratio: auto !important; height: auto !important; transition: border-color .2s, box-shadow .2s; }
+.rd-tile:hover { border-color: var(--ink); box-shadow: 0 10px 24px -16px rgba(0,0,0,.35); }
+.rd-tile::after { display: none !important; }
+.rd-tile-img { display: block; flex: 1 1 auto; min-height: 0; aspect-ratio: 4 / 3; background: var(--g1); overflow: hidden; }
+.rd-tile img { position: static !important; width: 100%; height: 100%; object-fit: contain !important; padding: 5%; mix-blend-mode: multiply; }
+.rd-tile:hover img { transform: scale(1.03); }
+.rd-tile-txt { position: static !important; text-shadow: none !important; padding: .85rem 1rem 1rem !important; }
+.rd-tile-txt strong { color: var(--ink); }
+.rd-tile-txt span { color: var(--g5); opacity: 1 !important; }
+.rd-tile-txt em { color: var(--ink); }
+.rd-tile-duct .rd-tile-img { aspect-ratio: auto; }
+.rd-case { aspect-ratio: auto !important; display: flex; flex-direction: column; background: rgba(255,255,255,.06); }
+.rd-case::after { display: none !important; }
+.rd-case-img { display: block; aspect-ratio: 4 / 3; background: #0f161e; overflow: hidden; }
+.rd-case-img img { width: 100%; height: 100%; object-fit: contain !important; }
+.rd-case-txt { position: static !important; padding: .8rem .2rem .2rem; font-size: .85rem; color: rgba(255,255,255,.75); }
+.rd-case-txt strong { display: block; color: #fff; font-size: 1.02rem; margin-bottom: .15rem; }
+.rd-case span.rd-case-txt, .rd-case .rd-case-txt span { position: static; }
+/* quote form reuses the live form markup */
+.rd-quote-form .catalogue-form { margin: 0; }
+.rd-quote-form .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.rd-quote-form .form-field { margin-bottom: 12px; }
+.rd-quote-form label { display: block; font-size: .8rem; font-weight: 600; color: #4b5563; margin-bottom: .3rem; }
+.rd-quote-form input, .rd-quote-form textarea { width: 100%; padding: .8rem .95rem; border: 1px solid var(--g2); border-radius: 6px; font: inherit; font-size: .95rem; background: var(--g1); color: var(--ink); }
+.rd-quote-form input:focus, .rd-quote-form textarea:focus { outline: 0; border-color: var(--ink); background: #fff; }
+.rd-quote-form button[type="submit"] { width: 100%; border-radius: 999px; background: var(--ink); color: #fff; border: 0; padding: 1rem; font-weight: 600; letter-spacing: .02em; }
+.rd-quote-form .quote-sent-banner { margin-top: 1rem; }
+.rd-quote h2 span { display: inline; }
+/* old sections kept for SEO, folded at the bottom */
+.rd .fold-me.is-folded .shell { max-width: var(--max-w, 1200px); }
+.rd main > .breadcrumbs-wrap + .rd-finder .rd-finder-top { padding-top: 1.2rem; }
+@media (max-width: 960px) {
+  .rd-tiles { grid-template-columns: 1fr 1fr !important; }
+  .rd-tile-duct { grid-column: 1 / -1; }
+  .rd-tile-duct .rd-tile-img { aspect-ratio: 16 / 10; }
+}
+@media (max-width: 640px) {
+  .rd-quote-form .form-row { grid-template-columns: 1fr; gap: 0; }
+  .rd-tile-txt { padding: .6rem .7rem .75rem !important; }
+  .rd-tile-txt span:not(:last-child) { display: none; }
+}
+.rd-tile-txt em span { display: inline !important; }
+.rd-case .rd-case-img { position: relative !important; left: auto !important; right: auto !important; bottom: auto !important; z-index: 0; font-size: 0; }
+.rd-case .rd-case-txt { position: static !important; left: auto; right: auto; bottom: auto; }
+.rd-case .rd-case-txt span { position: static !important; }
+.rd-quote-form input, .rd-quote-form textarea { background: var(--g1) !important; border: 1px solid var(--g2) !important; }
+.rd-quote-form input:focus, .rd-quote-form textarea:focus { background: #fff !important; border-color: var(--ink) !important; }
+.rd-sec, .rd-proof, .rd-finder, .rd-catpage { overflow-x: clip; }

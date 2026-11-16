@@ -5415,7 +5415,7 @@ a.mega-gh:hover { text-decoration: underline; text-underline-offset: 3px; }
 .mega-col li a:hover { color: #000; text-decoration: underline; text-underline-offset: 3px; }
 .mega-feature { display: flex; flex-direction: column; gap: .45rem; color: #4b5563; font-size: .84rem; line-height: 1.45; }
 .mega-img { display: block; aspect-ratio: 4 / 3; overflow: hidden; background: #f3f4f6; border-radius: 4px; margin-bottom: .3rem; }
-.mega-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s ease; }
+.mega-img img { width: 100%; height: 100%; object-fit: contain; padding: 6%; mix-blend-mode: multiply; transition: transform .4s ease; }
 .mega-feature:hover .mega-img img { transform: scale(1.04); }
 .mega-feature strong { color: #16202B; font-size: .98rem; }
 .mega-feature em { font-style: normal; font-weight: 600; color: #16202B; text-decoration: underline; text-underline-offset: 3px; }
