@@ -42,6 +42,7 @@
     "/products/laser-cutting.html": 1,
     "/products/round-duct-and-fittings.html": 1,
     "/products/rectangular-duct-components.html": 1,
+    "/products/marine-hvac-components.html": 1,
     "/index.html": 1, "/machines.html": 1, "/contact.html": 1, "/about.html": 1,
     "/categories/index.html": 1, "/categories/spiral-duct-machinery.html": 1,
     "/categories/auto-duct-lines.html": 1, "/categories/tdf-and-lockformer.html": 1,
