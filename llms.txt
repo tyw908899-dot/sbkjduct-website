@@ -382,6 +382,7 @@ These articles are marked with HowTo structured data and are designed to be cite
 
 ## Product catalog (full machine range)
 - Auto Corner Making Machine: https://taokron.com/product/auto-corner-making  -  Taokron Auto Corner Making Machine – automated duct corner production with 45-ton blanking force and speeds up to 120 pieces per minute.
+- Corner Mold: https://taokron.com/product/corner-mold  -  Taokron Corner Mold: progressive dies for TDF, TDC, damper and composite duct corners, TDF cleats, TDC clamps, wall panel clips and duct washers.
 - Auto Metal Sheet Hoop Machine: https://taokron.com/product/auto-hoop-machine  -  Taokron Auto Metal Sheet Hoop Machine for duct manufacturing. ISO 9001 & CE marked. Request a quote.
 - Automatic Drive Cleat (C‑cleat) Duct Line: https://taokron.com/product/automatic-drive-cleat  -  Taokron Automatic Drive Cleat Duct Line: C‑cleat rectangular duct production. ISO 9001 & CE marked. Request a quote.
 - Canvas Flexible Duct Forming Machine: https://taokron.com/product/canvas-flexible-duct  -  Taokron Canvas Flexible Duct Forming Machine SBLR-800F – fireproof canvas flexible duct production from Φ80 to Φ800 mm. ISO 9001 & CE marked. Request a quote.
@@ -428,6 +429,7 @@ These articles are marked with HowTo structured data and are designed to be cite
 - Shrink Tube Machine: https://taokron.com/product/shrink-tube-machine  -  Taokron Shrink Tube Machine – heat-shrink tube packaging for ducts from Φ100 to Φ600 mm with adjustable sleeving length. ISO 9001 & CE marked. Request a quote.
 - Slitting Machine: https://taokron.com/product/slitting-machine  -  Taokron Slitting Machine for duct manufacturing. Manufactured by Taokron — 30+ years of HVAC ductwork machinery, ISO 9001:2015 & CE marked. Request a quotation.
 - Spiral Duct Flanging Machine: https://taokron.com/product/spiral-duct-flanging  -  Taokron Spiral Duct Flanging Machine: flange forming for spiral duct ends. ISO 9001 & CE marked. Request a quote.
+- Round Duct Seam Closing Machine: https://taokron.com/product/round-duct-seam-closer  -  Taokron Round Duct Seam Closing Machine SBHF-1.5×1500 and SBHF-1.2×2000: closes the longitudinal seam on round duct, 0.4 to 1.5 mm, 1500 or 2000 mm long, Ø100 min.
 - Spot Welder: https://taokron.com/product/spot-welder  -  Taokron Spot Welder: resistance spot welding for sheet metal. ISO 9001 & CE marked. Request a quote.
 - Stainless Duct Forming Machine: https://taokron.com/product/stainless-duct-forming  -  Taokron Stainless Duct Forming Machine – precision forming for stainless steel ducts from Φ100 to Φ500 mm with dedicated decoiler system.
 - Stitch Welder: https://taokron.com/product/stitch-welder  -  Taokron Stitch Welder: intermittent stitch welding for sheet metal. ISO 9001 & CE marked. Request a quote.
@@ -442,13 +444,17 @@ These articles are marked with HowTo structured data and are designed to be cite
 - Spiral Duct Tubeformer (SBTF) & Round Duct Machinery — HVAC: https://taokron.com/categories/spiral-duct-machinery  -  Taokron spiral duct machinery: SBTF-1500, SBTF-1602, SBTF-2000 tubeformers, flanging, elbow makers, ovalizers and gore-lockers for round duct workshops.
 - TDF Flange Machine, Lockformer & Duct Zipper — HVAC Seams: https://taokron.com/categories/tdf-and-lockformer  -  Taokron TDF flange formers and lockformers: stand-alone and inline, Pittsburgh lock, S-cleat, drive cleat, manual to fully servo-driven.
 - [Roll Forming](https://taokron.com/roll-forming/): roof sheet, glazed tile, floor deck, C/Z purlin, stud and track, gutter, downpipe, guardrail, racking, solar channel and fire damper roll forming lines, supplied by Taokron. Lead time about 60 working days, 12 months warranty from commissioning.
+- [Hydraulic Decoiler](https://taokron.com/roll-forming/hydraulic-decoiler): Hydraulic expanding mandrel, optional coil car, sized to your coil.
 - [Leveling & Embossing](https://taokron.com/leveling-embossing/): 6-high precision sheet leveler (0.3-6 mm), thin-sheet leveler (0.1-6 mm), part leveler for laser, flame-cut and stamped parts (0.5-30 mm), heavy plate hydraulic leveler (5-200 mm), checker plate and sheet embossing machines, quick-change embossers, appliance panel and heat shield embossing lines, cut-to-length line and embossing rolls, supplied by Taokron. Production 60 to 120 days for a standard machine, 12-month standard warranty.
+- [Chrome-Plated Linear Shafts](https://taokron.com/leveling-embossing/chrome-plated-linear-shaft): Hardened, ground and hard-chrome plated shafts up to 6000 mm.
 - [Duct Fittings & Components](https://taokron.com/duct-fittings/): galvanised spiral duct, pressed and segmented bends (90 to 15 degrees), concentric and eccentric reducers, tees, boot tees, Y-pieces and saddles, couplings and end caps, backdraft, balancing and iris dampers, circular silencers and plenum boxes, access doors, clamps and flanges, pre-insulated double-wall and flat oval fittings, quoted per line from your take-off (Z80 or Z275, no price list).
 - [Rectangular Duct and Fittings](https://taokron.com/duct-fittings/rectangular-duct-fittings): Straight duct, bends, offsets, tees, transitions and access doors.
 - [Grilles, Diffusers and Air Valves](https://taokron.com/duct-fittings/grilles-diffusers-air-valves): Square diffusers, supply and eggcrate grilles, round air valves.
 - [Duct Clamps and Flexible Hose](https://taokron.com/duct-fittings/duct-clamps-flexible-hose): O, U and C profile clamps, hose clamps, flexible hose.
 - [Marine Duct Penetrations](https://taokron.com/duct-fittings/marine-duct-penetrations): Bulkhead and deck sleeves, L profile, insulated, transitions.
 - [Cabin Air Units](https://taokron.com/duct-fittings/cabin-air-units): Attenuator box and diffuser, 250 or 350 m³/h, optional re-heat.
+- [Flexible Duct and Hose](https://taokron.com/duct-fittings/flexible-duct-hose): Aluminium foil, insulated, acoustic and stainless steel flexible duct.
+- [Fresh-Air Duct System](https://taokron.com/duct-fittings/fresh-air-duct-system): Insulated duct, fittings, plenum boxes and dampers for supply air.
 - [Duct Materials](https://taokron.com/duct-materials/): Foil laminates and films for flexible duct, steel wire and aluminium strip, thermal insulation foil, cable shielding tape and PE coated laminates. MOQ and price on quotation.
 - [Foil Laminates and Films for Flexible Duct](https://taokron.com/duct-materials/flexible-duct-foil-laminates): AL+PET, AL+PET+AL, PET, VMPET, PVC and PET+PET, slit to width.
 - [Steel Wire, Aluminium Strip, Foil Tape and Hose Clamps](https://taokron.com/duct-materials/flexible-duct-wire-strip-tape): Phosphate and galvanised wire, 8011 aluminium strip, foil tape, hose clamps.
