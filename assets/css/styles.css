@@ -239,7 +239,7 @@ img {
   padding-block: 8rem;
   background:
     radial-gradient(ellipse 60% 40% at 50% 50%, rgba(50, 55, 60, 0.12), transparent 60%),
-    radial-gradient(ellipse 40% 30% at 30% 70%, rgba(139, 92, 246, 0.06), transparent 50%);
+    radial-gradient(ellipse 40% 30% at 30% 70%, rgba(22, 32, 43, 0.06), transparent 50%);
 }
 
 .cta-final::before {
@@ -433,7 +433,7 @@ img {
   color: var(--text);
   background:
     radial-gradient(ellipse 80% 60% at 50% -10%, rgba(50, 55, 60, 0.2), transparent 50%),
-    radial-gradient(ellipse 50% 30% at 90% 80%, rgba(139, 92, 246, 0.08), transparent 50%),
+    radial-gradient(ellipse 50% 30% at 90% 80%, rgba(22, 32, 43, 0.08), transparent 50%),
     transparent;
   overflow: hidden;
   text-align: center;
@@ -455,7 +455,7 @@ img {
   width: 900px;
   height: 900px;
   border-radius: 50%;
-  background: radial-gradient(circle, var(--accent-glow) 0%, rgba(139, 92, 246, 0.12) 40%, transparent 65%);
+  background: radial-gradient(circle, var(--accent-glow) 0%, rgba(22, 32, 43, 0.12) 40%, transparent 65%);
   opacity: 0.15;
   animation: hero-pulse 8s ease-in-out infinite alternate;
   pointer-events: none;
@@ -794,7 +794,7 @@ img {
   position: absolute;
   inset: -1px;
   border-radius: var(--radius-lg);
-  background: linear-gradient(135deg, var(--accent), rgba(139, 92, 246, 0.5), var(--accent));
+  background: linear-gradient(135deg, var(--accent), rgba(22, 32, 43, 0.5), var(--accent));
   opacity: 0;
   z-index: -1;
   transition: opacity 0.3s ease;
@@ -1035,7 +1035,7 @@ img {
   position: absolute;
   inset: -1px;
   border-radius: var(--radius-lg);
-  background: linear-gradient(135deg, var(--accent), rgba(139, 92, 246, 0.5), var(--accent));
+  background: linear-gradient(135deg, var(--accent), rgba(22, 32, 43, 0.5), var(--accent));
   opacity: 0;
   z-index: -1;
   transition: opacity 0.3s var(--transition);
@@ -5542,3 +5542,24 @@ main.pd2 .product-image-wrap img { width: 100%; height: auto; object-fit: contai
 @media (max-width: 760px) {
   .pd-acc > summary { padding: .9rem 0; }
 }
+
+/* 2026-11-16 wave 1 (sitewide_fix_1116a) */
+.catalogue-form input[type="tel"], .catalogue-form select, .catalogue-form textarea {
+  width: 100%; padding: 0.75rem 0.9rem; border: 1px solid var(--border-strong, #cfd4dd); border-radius: 8px;
+  background: #fff; font: inherit; color: inherit; }
+.catalogue-form input:focus, .catalogue-form select:focus, .catalogue-form textarea:focus,
+.product-quote-form input:focus, .product-quote-form textarea:focus, .product-quote-form select:focus { outline: 2px solid #16202b; outline-offset: 1px; }
+:root { --accent-warm: #16202b; --border-focus: #16202b; }
+.fit-mob { border-left-color: #16202b !important; }
+.breadcrumbs a { color: #5b6670; }
+@media (max-width: 767px) {
+  body.has-mcta .sb-chat-fab, body.has-mcta .sb-chat-fab-pulse { display: none !important; }
+  body.has-mcta .fab-whatsapp, body.has-mcta a.wa-float, body.has-mcta .wa-fab { display: none !important; }
+  .nav-toggle { min-width: 44px; min-height: 44px; }
+}
+.cat-pill { position: fixed; left: 16px; bottom: 16px; z-index: 9990; display: flex; align-items: center; gap: 8px;
+  background: #fff; color: #16202b; border: 1px solid #d6dbe1; border-radius: 999px; box-shadow: 0 8px 24px rgba(0,0,0,.14);
+  padding: 8px 10px 8px 16px; font: 600 14px/1.2 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+.cat-pill button.cat-open { border: 0; background: none; font: inherit; color: inherit; cursor: pointer; padding: 4px 0; }
+.cat-pill button.cat-x { border: 0; background: #f1f3f5; width: 26px; height: 26px; border-radius: 50%; cursor: pointer; color: #555; font-size: 16px; line-height: 1; }
+.lang-globe { width: 16px; height: 16px; vertical-align: -3px; margin-right: 4px; }

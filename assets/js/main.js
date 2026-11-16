@@ -639,69 +639,87 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 });
 
-/* Catalogue slide-in (added 2026-10-02). Most visitors read ~1.4 pages and leave
-   without a form; offer the PDF catalogue once, after half a page of scroll or 40 s,
-   bottom-left so it never covers the chat / WhatsApp floats on the right. Dismissal
-   is remembered for 30 days. Skipped on pages that already are a form. */
+/* Catalogue offer (2026-10-02, reworked 2026-11-16 after the UX audit: the 330x137 box covered headings,
+   cards and the phone CTA bar). Now a small pill, desktop only, after 65% of the page, duct-machine pages only
+   (the PDF is the duct machine catalogue), never on pages that are a form. Click opens the email field.
+   Dismissal is remembered for 30 days. */
 document.addEventListener("DOMContentLoaded", () => {
   const path = location.pathname;
-  if (/\/(contact|scan|stand|404)(\.html)?$/.test(path) || /[?&](sent|catalogue|saved)=1/.test(location.search)) return;
+  if (innerWidth < 900) return;
+  if (/\/(contact|scan|stand|404|spec-sheets)(\.html)?$/.test(path) || /[?&](sent|catalogue|saved)=1/.test(location.search)) return;
+  if (/\/(roll-forming|leveling-embossing|welding-automation|duct-fittings)\//.test(path)) return;
+  if (/\/products\/(roof|rain|struct|industrial|coil|level|emboss|rolls|cylinder|seam-flange|fan-and|structural-weld|laser-cut|round-duct-and|rectangular-duct|marine)/.test(path)) return;
+  if (document.querySelector('form input[name="_subject"][value*="atalogue"]')) return; // page already offers the catalogue inline
   try { const t = +localStorage.getItem("catPopDone"); if (t && Date.now() - t < 30 * 864e5) return; } catch (e) {}
   const lang = (document.documentElement.lang || "en").slice(0, 2).toLowerCase();
   const T = {
-    en: ["Get the 2026 catalogue", "66 duct machines, one page each. We email the PDF to you now.", "Your email", "Send"],
-    es: ["Catálogo 2026", "66 máquinas para conductos, una página cada una. Le enviamos el PDF ahora.", "Su email", "Enviar"],
-    pt: ["Catálogo 2026", "66 máquinas para dutos, uma página cada. Enviamos o PDF agora.", "Seu e-mail", "Enviar"],
-    fr: ["Catalogue 2026", "66 machines pour conduits, une page chacune. Nous vous envoyons le PDF.", "Votre e-mail", "Envoyer"],
-    ru: ["Каталог 2026", "66 машин для воздуховодов, по странице на каждую. Отправим PDF сразу.", "Ваш e-mail", "Отправить"],
-    tr: ["2026 kataloğu", "66 kanal makinesi, her biri bir sayfa. PDF'i hemen e-postanıza gönderelim.", "E-posta adresiniz", "Gönder"],
-    ar: ["كتالوج 2026", "66 آلة لمجاري الهواء، صفحة لكل آلة. نرسل لك ملف PDF الآن.", "بريدك الإلكتروني", "إرسال"],
-    hi: ["2026 कैटलॉग", "66 डक्ट मशीनें, हर मशीन एक पेज पर। PDF अभी ईमेल करते हैं।", "आपका ईमेल", "भेजें"],
-    id: ["Katalog 2026", "66 mesin ducting, satu halaman per mesin. PDF kami kirim sekarang.", "Email Anda", "Kirim"],
-    zh: ["获取 2026 产品目录", "66 款风管设备，每款一页。PDF 立即发到您的邮箱。", "您的邮箱", "发送"]
-  }[lang] || null;
-  const L = T || ["Get the 2026 catalogue", "66 duct machines, one page each. We email the PDF to you now.", "Your email", "Send"];
-  let shown = false;
+    en: ["2026 duct machine catalogue (PDF)", "Your email", "Send"],
+    es: ["Catálogo 2026 de máquinas (PDF)", "Su email", "Enviar"],
+    pt: ["Catálogo 2026 de máquinas (PDF)", "Seu e-mail", "Enviar"],
+    fr: ["Catalogue machines 2026 (PDF)", "Votre e-mail", "Envoyer"],
+    ru: ["Каталог машин 2026 (PDF)", "Ваш e-mail", "Отправить"],
+    tr: ["2026 makine kataloğu (PDF)", "E-posta adresiniz", "Gönder"],
+    ar: ["كتالوج الآلات 2026 (PDF)", "بريدك الإلكتروني", "إرسال"],
+    hi: ["2026 मशीन कैटलॉग (PDF)", "आपका ईमेल", "भेजें"],
+    id: ["Katalog mesin 2026 (PDF)", "Email Anda", "Kirim"],
+    zh: ["2026 风管设备目录（PDF）", "您的邮箱", "发送"]
+  };
+  const L = T[lang] || T.en;
   const done = () => { try { localStorage.setItem("catPopDone", String(Date.now())); } catch (e) {} };
+  let shown = false;
   const show = () => {
     if (shown) return; shown = true;
     const box = document.createElement("div");
-    box.setAttribute("role", "dialog");
-    box.setAttribute("aria-label", L[0]);
-    box.style.cssText = "position:fixed;left:12px;bottom:" + (innerWidth < 768 ? 92 : 16) + "px;z-index:9990;max-width:330px;width:calc(100% - 104px);" +
-      "background:#fff;color:#16202B;border:1px solid #d6dbe1;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.18);" +
-      "padding:14px 14px 12px;font:14px/1.4 system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;direction:" + (lang === "ar" ? "rtl" : "ltr");
-    const next = "https://taokron.com/spec-sheets?catalogue=1";
-    box.innerHTML =
-      '<button type="button" aria-label="Close" style="position:absolute;top:4px;' + (lang === "ar" ? "left" : "right") + ':6px;border:0;background:none;font-size:20px;line-height:1;cursor:pointer;color:#555;padding:4px 6px">&times;</button>' +
-      '<strong style="display:block;font-size:15px;margin:0 22px 4px 0"></strong><span class="cp-b" style="display:block;margin-bottom:8px;opacity:.85"></span>' +
-      '<form action="https://formsubmit.co/sales@sbkjduct.com" method="POST" style="display:flex;gap:6px">' +
-      '<input type="hidden" name="_subject" value="Catalogue request (slide-in, taokron.com)">' +
-      '<input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false">' +
-      '<input type="hidden" name="_next" value="' + next + '">' +
-      '<input type="hidden" name="Lead source" value="catalogue slide-in ' + path.replace(/[^\w\/\-.]/g, "") + '">' +
-      '<input type="hidden" name="_autoresponse" value="Hi, here is the Taokron Product Catalogue 2026 (PDF, 66 machines, one page each): https://taokron.com/downloads/taokron-product-catalogue-2026.pdf  Real installs with photos and video: https://taokron.com/case-studies/  Reply with your material, gauge and duct sizes and an engineer will come back within 12 hours. Ryan Tao, Taokron, +61 435 074 994 (WhatsApp)">' +
-      '<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">' +
-      '<input type="email" name="email" required autocomplete="email" style="flex:1;min-width:0;padding:9px 10px;border:1px solid #c9d0d8;border-radius:8px;font-size:15px">' +
-      '<button type="submit" style="border:0;border-radius:8px;background:#16202B;color:#fff;font-weight:700;padding:9px 12px;cursor:pointer"></button></form>';
-    box.querySelector("strong").textContent = L[0];
-    box.querySelector(".cp-b").textContent = L[1];
-    box.querySelector('input[type="email"]').placeholder = L[2];
-    box.querySelector('button[type="submit"]').textContent = L[3];
-    box.querySelector('button[aria-label="Close"]').addEventListener("click", () => { box.remove(); done(); });
-    box.querySelector("form").addEventListener("submit", () => {
-      done();
-      try { if (typeof window.clarity === "function") { window.clarity("set", "form_subject", "catalogue slide-in"); window.clarity("event", "form_submit"); } } catch (e) {}
+    box.className = "cat-pill"; box.setAttribute("role", "dialog"); box.setAttribute("aria-label", L[0]);
+    if (lang === "ar") box.dir = "rtl";
+    box.innerHTML = '<button type="button" class="cat-open"></button><button type="button" class="cat-x" aria-label="Close">&times;</button>';
+    box.querySelector(".cat-open").textContent = "↓ " + L[0];
+    box.querySelector(".cat-x").addEventListener("click", () => { box.remove(); done(); });
+    box.querySelector(".cat-open").addEventListener("click", () => {
+      const next = "https://taokron.com/spec-sheets?catalogue=1";
+      box.innerHTML =
+        '<form action="https://formsubmit.co/sales@sbkjduct.com" method="POST" style="display:flex;gap:6px;align-items:center">' +
+        '<input type="hidden" name="_subject" value="Catalogue request (pill, taokron.com)">' +
+        '<input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false">' +
+        '<input type="hidden" name="_next" value="' + next + '">' +
+        '<input type="hidden" name="Lead source" value="catalogue pill ' + path.replace(/[^\w\/\-.]/g, "") + '">' +
+        '<input type="hidden" name="_autoresponse" value="Hi, here is the Taokron Product Catalogue 2026 (PDF, 66 machines, one page each): https://taokron.com/downloads/taokron-product-catalogue-2026.pdf  Real installs with photos: https://taokron.com/case-studies/  Reply with your material, gauge and duct sizes and you get a configuration and price within 12 hours. Ryan Tao, Taokron, +61 435 074 994 (WhatsApp)">' +
+        '<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">' +
+        '<input type="email" name="email" required autocomplete="email" style="width:220px;padding:8px 10px;border:1px solid #c9d0d8;border-radius:999px;font-size:14px">' +
+        '<button type="submit" style="border:0;border-radius:999px;background:#16202B;color:#fff;font-weight:700;padding:8px 14px;cursor:pointer"></button>' +
+        '<button type="button" class="cat-x" aria-label="Close">&times;</button></form>';
+      box.querySelector('input[type="email"]').placeholder = L[1];
+      box.querySelector('button[type="submit"]').textContent = L[2];
+      box.querySelector(".cat-x").addEventListener("click", () => { box.remove(); done(); });
+      box.querySelector("form").addEventListener("submit", () => {
+        done();
+        try { if (typeof window.clarity === "function") { window.clarity("set", "form_subject", "catalogue pill"); window.clarity("event", "form_submit"); } } catch (e) {}
+      });
+      box.querySelector('input[type="email"]').focus();
     });
     document.body.appendChild(box);
     try { if (typeof window.clarity === "function") window.clarity("event", "catalogue_popup_shown"); } catch (e) {}
   };
   const onScroll = () => {
     const h = document.documentElement.scrollHeight - innerHeight;
-    if (h > 0 && scrollY / h > 0.5) { removeEventListener("scroll", onScroll); show(); }
+    if (h > 0 && scrollY / h > 0.65) { removeEventListener("scroll", onScroll); show(); }
   };
   addEventListener("scroll", onScroll, { passive: true });
-  setTimeout(show, 40000);
+});
+
+/* WhatsApp links without a message (2026-11-16): pre-fill page name + URL in the page language, so Ryan
+   sees where the chat came from and the buyer does not face an empty box. */
+document.addEventListener("DOMContentLoaded", () => {
+  const lang = (document.documentElement.lang || "en").slice(0, 2).toLowerCase();
+  const HI = { en: "Hi, I'm looking at", es: "Hola, estoy viendo", pt: "Olá, estou vendo", fr: "Bonjour, je regarde", ru: "Здравствуйте, я смотрю",
+    ar: "مرحبًا، أتصفح", hi: "नमस्ते, मैं देख रहा हूँ", tr: "Merhaba, şu sayfaya bakıyorum:", id: "Halo, saya sedang melihat", zh: "您好，我在看" };
+  const page = (document.querySelector("h1") || {}).textContent || document.title.split("|")[0];
+  const msg = (HI[lang] || HI.en) + " " + page.replace(/\s+/g, " ").trim().slice(0, 90) + " (" + location.origin + location.pathname + ")";
+  const fill = (a) => { if (a && a.href.indexOf("text=") === -1) a.href = "https://wa.me/61435074994?text=" + encodeURIComponent(msg); };
+  document.querySelectorAll('a[href^="https://wa.me/61435074994"]').forEach(fill);
+  // links built later (mega menu help strip, chat) are filled when touched
+  ["pointerdown", "click", "focusin"].forEach((ev) => document.addEventListener(ev, (e) => fill(e.target.closest && e.target.closest('a[href^="https://wa.me/61435074994"]')), true));
+  if (document.querySelector(".mobile-cta-bar")) document.body.classList.add("has-mcta");
 });
 
 /* The homepage event bar sits in normal flow at the top of the page, but the header is

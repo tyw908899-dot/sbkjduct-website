@@ -175,7 +175,7 @@
     document.documentElement.lang = currentLang;
     document.documentElement.dir = currentLang === "ar" ? "rtl" : "ltr";
     var sel = document.getElementById("sbLangCurrent");
-    if (sel) sel.innerHTML = LANGS[currentLang].flag + ' <span class="lang-label">' + LANGS[currentLang].label + "</span>";
+    if (sel) sel.innerHTML = '<svg class="lang-globe" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>' + '<span class="lang-label">' + LANGS[currentLang].label + "</span>";
     var chatInput = document.getElementById("sbChatInput");
     if (chatInput && currentLang !== "en") { var ph = t("chat.placeholder"); if (ph != null) { stash(chatInput, "placeholder"); chatInput.placeholder = ph; } }
     else if (chatInput && chatInput.dataset._i18nOrig != null) { chatInput.placeholder = chatInput.dataset._i18nOrig; }
@@ -235,8 +235,8 @@
     var wrap = document.createElement("div");
     wrap.className = "lang-switcher";
     var optionsHtml = "";
-    for (var code in LANGS) optionsHtml += '<button class="lang-option" data-lang="' + code + '">' + LANGS[code].flag + " " + LANGS[code].label + "</button>";
-    wrap.innerHTML = '<button class="lang-toggle" id="sbLangToggle" aria-expanded="false" aria-label="Change language"><span id="sbLangCurrent">' + LANGS[currentLang].flag + ' <span class="lang-label">' + LANGS[currentLang].label + '</span></span><svg viewBox="0 0 12 12" width="10" height="10"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></button><div class="lang-dropdown" id="sbLangDropdown">' + optionsHtml + '</div>';
+    for (var code in LANGS) optionsHtml += '<button class="lang-option" data-lang="' + code + '">' + LANGS[code].label + "</button>";
+    wrap.innerHTML = '<button class="lang-toggle" id="sbLangToggle" aria-expanded="false" aria-label="Change language"><span id="sbLangCurrent"><svg class="lang-globe" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span class="lang-label">' + LANGS[currentLang].label + '</span></span><svg viewBox="0 0 12 12" width="10" height="10"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></button><div class="lang-dropdown" id="sbLangDropdown">' + optionsHtml + '</div>';
     nav.parentElement.insertBefore(wrap, nav.nextSibling);
     var toggle = document.getElementById("sbLangToggle");
     var dropdown = document.getElementById("sbLangDropdown");
