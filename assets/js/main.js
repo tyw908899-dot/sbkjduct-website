@@ -176,17 +176,32 @@ document.addEventListener("DOMContentLoaded", () => {
   const toggle = document.querySelector(".nav-toggle");
   const nav = document.querySelector(".site-nav");
   if (toggle && nav) {
+    // WhatsApp row inside the phone drawer (the drawer had no direct contact option)
+    if (!nav.querySelector(".nav-wa")) {
+      const wa = document.createElement("a");
+      wa.className = "nav-wa"; wa.href = "https://wa.me/61435074994"; wa.target = "_blank"; wa.rel = "noopener";
+      wa.textContent = "WhatsApp +61 435 074 994";
+      nav.appendChild(wa);
+    }
+    const shut = () => {
+      nav.classList.remove("nav-open");
+      toggle.classList.remove("is-active");
+      toggle.setAttribute("aria-expanded", "false");
+      document.body.classList.remove("menu-open");
+    };
     toggle.addEventListener("click", () => {
       const open = nav.classList.toggle("nav-open");
       toggle.setAttribute("aria-expanded", open ? "true" : "false");
       toggle.classList.toggle("is-active");
+      document.body.classList.toggle("menu-open", open);
+    });
+    document.addEventListener("click", (e) => {
+      if (!nav.classList.contains("nav-open")) return;
+      if (nav.contains(e.target) || toggle.contains(e.target)) return;
+      shut();
     });
     nav.querySelectorAll("a").forEach((a) => {
-      a.addEventListener("click", () => {
-        nav.classList.remove("nav-open");
-        toggle.classList.remove("is-active");
-        toggle.setAttribute("aria-expanded", "false");
-      });
+      a.addEventListener("click", shut);
     });
   }
 
@@ -709,6 +724,16 @@ document.addEventListener("DOMContentLoaded", () => {
       box.querySelector('input[type="email"]').focus();
     });
     document.body.appendChild(box);
+    // keep out of the way of forms and the footer (it sat over form intros and footer links)
+    try {
+      const seen = new Set();
+      const io = new IntersectionObserver((es) => {
+        es.forEach((e) => { if (e.isIntersecting) seen.add(e.target); else seen.delete(e.target); });
+        const hide = seen.size > 0 && !box.contains(document.activeElement);
+        box.style.opacity = hide ? "0" : ""; box.style.pointerEvents = hide ? "none" : "";
+      });
+      document.querySelectorAll("form:not(.cat-pill form), footer, .site-footer, .rd-quote, .product-quote").forEach((el) => io.observe(el));
+    } catch (e) {}
     try { if (typeof window.clarity === "function") window.clarity("event", "catalogue_popup_shown"); } catch (e) {}
   };
   const onScroll = () => {

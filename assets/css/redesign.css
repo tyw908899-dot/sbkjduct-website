@@ -63,7 +63,7 @@
 
 /* Finder */
 .rd-finder { padding-bottom: 2rem; }
-.rd-finder-top { padding: calc(100px + 1.6rem) 0 1.2rem; }
+.rd-finder-top { padding-top: calc(100px + 1.6rem); padding-bottom: 1.2rem; }
 .rd-finder-top h1 { font-family: var(--font-head); font-weight: 500; font-size: clamp(2rem, 3.6vw, 3rem); letter-spacing: -.02em; margin: 0 0 .4rem; color: var(--ink); -webkit-text-fill-color: var(--ink); }
 .rd-finder-top p { margin: 0; color: var(--g5); }
 .rd-toolbar { position: sticky; top: 80px; z-index: 30; background: rgba(255,255,255,.97); border-bottom: 1px solid var(--g2); margin-bottom: 1.6rem; }
@@ -271,3 +271,15 @@
 .rd-quote-form input, .rd-quote-form textarea { background: var(--g1) !important; border: 1px solid var(--g2) !important; }
 .rd-quote-form input:focus, .rd-quote-form textarea:focus { background: #fff !important; border-color: var(--ink) !important; }
 .rd-sec, .rd-proof, .rd-finder, .rd-catpage { overflow-x: clip; }
+
+/* 2026-11-16 polish: category cards - count under the title; chips fade at the edge; search placeholder fits */
+.rd-cat-body { flex-direction: column; align-items: flex-start; gap: .15rem; }
+.rd-chips { -webkit-mask-image: linear-gradient(90deg, #000 88%, transparent); mask-image: linear-gradient(90deg, #000 88%, transparent); padding-right: 2rem; }
+.rd-search input { text-overflow: ellipsis; }
+/* home case cards: same photo ratio, caption padded below */
+.rd-case { aspect-ratio: auto !important; display: flex !important; flex-direction: column; background: #1f2a36; border-radius: 10px; overflow: hidden; }
+.rd-case::after { display: none !important; }
+.rd-case .rd-case-img { position: static !important; display: block; aspect-ratio: 4 / 3; overflow: hidden; background: #0f151c; }
+.rd-case .rd-case-img img { width: 100%; height: 100% !important; object-fit: cover !important; display: block; }
+.rd-case .rd-case-txt { position: static !important; display: block; padding: 14px 16px 16px; font-size: .88rem; color: rgba(255,255,255,.78); }
+.rd-case .rd-case-txt strong { display: block; font-size: 1.02rem; color: #fff; margin-bottom: .2rem; }
