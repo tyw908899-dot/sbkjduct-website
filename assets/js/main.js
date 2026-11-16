@@ -678,7 +678,7 @@ document.addEventListener("DOMContentLoaded", () => {
     box.querySelector(".cat-open").addEventListener("click", () => {
       const next = "https://taokron.com/spec-sheets?catalogue=1";
       box.innerHTML =
-        '<form action="https://formsubmit.co/sales@sbkjduct.com" method="POST" style="display:flex;gap:6px;align-items:center">' +
+        '<form action="https://formsubmit.co/e7da3d58c729f341c2da6d4a285e086b" method="POST" style="display:flex;gap:6px;align-items:center">' +
         '<input type="hidden" name="_subject" value="Catalogue request (pill, taokron.com)">' +
         '<input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false">' +
         '<input type="hidden" name="_next" value="' + next + '">' +
