@@ -283,3 +283,11 @@
 .rd-case .rd-case-img img { width: 100%; height: 100% !important; object-fit: cover !important; display: block; }
 .rd-case .rd-case-txt { position: static !important; display: block; padding: 14px 16px 16px; font-size: .88rem; color: rgba(255,255,255,.78); }
 .rd-case .rd-case-txt strong { display: block; font-size: 1.02rem; color: #fff; margin-bottom: .2rem; }
+
+/* Other-lines strip on line hubs (11/17) */
+.rd-other-lead { margin: -0.8rem 0 1.4rem; color: var(--g5); max-width: 60ch; }
+.rd-tiles.rd-tiles-row { grid-template-rows: none; grid-auto-rows: auto; }
+.rd-tiles-row .rd-tile-img { flex: 0 0 auto; aspect-ratio: 4 / 3; }
+.rd-tiles-row .rd-tile-txt { flex: 1 1 auto; }
+@media (max-width: 960px) { .rd-tiles.rd-tiles-row { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 640px) { .rd-other-lines .rd-head .rd-link { display: none; } }
