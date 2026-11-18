@@ -537,3 +537,7 @@
 /media/social/*    /  301
 /media/*           /  301
 /preview/*  /machines  301
+# 2026-11-18 customer stories anonymised (country only)
+/case-studies/usa-raleigh-returning-customer-2008-2026  /case-studies/usa-returning-customer-2008-2026  301
+/case-studies/uk-hertford-factory-visit-stitchwelder  /case-studies/uk-factory-visit-stitchwelder  301
+/case-studies/usa-miami-auto-duct-line-install  /case-studies/usa-auto-duct-line-install-2026  301
