@@ -193,6 +193,7 @@
     t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
     y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window, document, "clarity", "script", "x4n6j0p80n");
   </script>
+  <link rel="stylesheet" href="assets/css/shop-planner.css?v=2" />
 </head>
 <body class="site-body has-hero-dark rd">
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -246,7 +247,38 @@
             One supplier.
           </h1>
           <p class="hero-lead" data-i18n="rd.hero.sub">5,000+ machines running in 100+ countries since 1994.</p>
-          <div class="hero-actions"><a href="machines" class="btn btn-primary" data-i18n="rd.find">Find your machine</a><a href="https://wa.me/61435074994" class="btn btn-ghost" target="_blank" rel="noopener" data-i18n="rd.wa">WhatsApp an engineer</a></div>
+          <div class="hero-actions"><a href="#plan" class="btn btn-primary">Plan your duct shop</a><a href="machines" class="btn btn-ghost" data-i18n="rd.find">Find your machine</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sp-band" id="plan" aria-labelledby="sp-h">
+      <div class="shell">
+        <div class="sp-head">
+          <span class="sp-eyebrow">Duct shop planner</span>
+          <h2 id="sp-h">Plan your duct shop in 30 seconds.</h2>
+          <p>Tell us what you make. See every machine you need, what each one does, and the published budget range.</p>
+        </div>
+        <div class="sp-grid" id="shopPlanner" data-base="">
+          <div class="sp-form">
+            <div class="sp-q"><span>1. What do you make? <b>(pick any)</b></span>
+              <div class="sp-chips"><button type="button" data-k="make" data-v="rect">Rectangular duct</button><button type="button" data-k="make" data-v="spiral">Spiral round duct</button><button type="button" data-k="make" data-v="elbow">Round elbows</button></div></div>
+            <div class="sp-q" data-only="rect"><span>2. Flange joint</span>
+              <div class="sp-chips"><button type="button" data-k="flange" data-v="tdf">TDF</button><button type="button" data-k="flange" data-v="tdc">TDC</button><button type="button" data-k="flange" data-v="unsure">Not sure</button></div></div>
+            <div class="sp-q" data-only="rect"><span>3. Sheet width</span>
+              <div class="sp-chips"><button type="button" data-k="width" data-v="1250">1,250 mm</button><button type="button" data-k="width" data-v="1550">1,550 mm</button><button type="button" data-k="width" data-v="unsure">Not sure</button></div></div>
+            <div class="sp-q" data-only="rect"><span>4. Rectangular duct per day</span>
+              <div class="sp-chips"><button type="button" data-k="out" data-v="s">Under 1,000 m²</button><button type="button" data-k="out" data-v="m">1,000-2,000 m²</button><button type="button" data-k="out" data-v="l">Over 2,000 m²</button></div></div>
+            <div class="sp-q"><span>5. What matters more?</span>
+              <div class="sp-chips"><button type="button" data-k="style" data-v="budget">Lowest cost<small>more manual work</small></button><button type="button" data-k="style" data-v="auto">High automation<small>fewer operators</small></button></div></div>
+          </div>
+          <div class="sp-card" aria-live="polite">
+            <div class="sp-card-top"><div><strong>Your machine list</strong><span class="sp-spec"></span></div><span class="sp-count"></span></div>
+            <div class="sp-result-list"></div>
+            <div class="sp-sum"><strong></strong><span></span></div>
+            <div class="sp-actions"><a class="sp-wa" href="https://wa.me/61435074994" target="_blank" rel="noopener">Send this plan on WhatsApp</a><a class="sp-quote" href="#quote">Get it priced by email</a></div>
+            <p class="sp-fine">An engineer checks your plan and replies within 12 hours with layout, price and lead time.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -528,6 +560,7 @@
     });
   </script>
   <script src="assets/js/redesign.js?v=4" defer></script>
+  <script src="assets/js/shop-planner.js?v=2" defer></script>
   <script src="assets/js/main.js?v=23"></script>
   <script src="assets/js/i18n.js?v=116"></script>
   <script src="assets/js/chatbot.js"></script>
