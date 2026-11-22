@@ -80,6 +80,7 @@
         <h1 class="page-title" data-i18n="categories.autoductlines.title">Auto Duct Production Lines</h1>
         <p class="article-lead" data-i18n="categories.autoductlines.lead">U-shape rectangular duct fabrication lines from entry-level SBAL-II to flagship SBAL-V output: coil in, finished duct out.</p>
         <p style="margin-top:1.25rem;" data-i18n-html="cat.autoductlines.p_2"><a href="#quote" class="btn btn-primary" data-i18n="common.requestquote12">Get a quotation in 12 hours</a></p>
+        <p class="sp-cat-link" style="margin-top:.9rem;">New duct shop? <a href="../plan-your-duct-shop">Plan every machine and the budget in 30 seconds</a>.</p>
       </div>
     </section>
 
@@ -360,14 +361,14 @@
           if (origin) parts.push('ref:' + origin);
           if (first && first.lp) parts.push('landed:' + first.lp);
           parts.push('form:quote@' + location.pathname);
-          ls.value = parts.join(' \u00b7 ');
+          ls.value = parts.join(' · ');
           var form = document.getElementById('productQuoteForm');
           var btn = form && form.querySelector('button[type="submit"]');
           if (form && btn) {
             form.addEventListener('submit', function () {
               setTimeout(function () {
                 var lbl = document.getElementById('productQuoteSending');
-                btn.disabled = true; btn.textContent = (lbl && lbl.textContent) || 'Sending\u2026';
+                btn.disabled = true; btn.textContent = (lbl && lbl.textContent) || 'Sending…';
               }, 0);
             });
           }

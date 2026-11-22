@@ -394,6 +394,7 @@ Taokron also supplies and supports fabricators in regional NSW, VIC, QLD, WA, SA
 
 ## Free interactive tools (no sign-up)
 
+- **Duct shop planner**: pick rectangular duct, spiral or round elbows, flange, sheet width, output and lowest cost vs high automation; get the full machine list, what each machine does and the published 2026 budget range (USD, FOB). https://taokron.com/plan-your-duct-shop
 - **HVAC duct machine selector**: answer three questions (duct shape, diameter or output volume, material) and get the exact Taokron models for your shop, with links to each machine. Covers spiral tubeformers (SBTF-1500/1500C/1602/2020 by diameter), auto duct lines (SBAL-III/V by volume) and closure machines (TDF former + Pittsburgh lockformer). https://taokron.com/compare-machines#machineSelector
 - **Duct machine payback & ROI calculator**: enter your own investment and annual-benefit figures; computes payback period (years/months) and annual ROI from the standard formulas (payback = I÷B, ROI = B÷I×100). No assumed numbers, buyer inputs only. https://taokron.com/insights/duct-machine-roi-payback#roiCalc
 - **Duct sheet-metal weight estimator**: enter duct shape, dimensions, run length, thickness and material; returns bare sheet surface area (m²) and weight (kg/t) for material costing and freight planning. Pure geometry with standard densities (steel 7.85, stainless 8.0, aluminium 2.70). https://taokron.com/insights/rectangular-duct-sizing-chart#ductWeight

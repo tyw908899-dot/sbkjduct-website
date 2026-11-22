@@ -269,14 +269,14 @@
           if (origin) parts.push('ref:' + origin);
           if (first && first.lp) parts.push('landed:' + first.lp);
           parts.push('form:quote@' + location.pathname);
-          ls.value = parts.join(' \u00b7 ');
+          ls.value = parts.join(' · ');
           var form = document.getElementById('productQuoteForm');
           var btn = form && form.querySelector('button[type="submit"]');
           if (form && btn) {
             form.addEventListener('submit', function () {
               setTimeout(function () {
                 var lbl = document.getElementById('productQuoteSending');
-                btn.disabled = true; btn.textContent = (lbl && lbl.textContent) || 'Sending\u2026';
+                btn.disabled = true; btn.textContent = (lbl && lbl.textContent) || 'Sending…';
               }, 0);
             });
           }

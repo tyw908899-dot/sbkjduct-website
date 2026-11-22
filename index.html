@@ -193,7 +193,7 @@
     t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
     y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window, document, "clarity", "script", "x4n6j0p80n");
   </script>
-  <link rel="stylesheet" href="assets/css/shop-planner.css?v=2" />
+  <link rel="stylesheet" href="assets/css/shop-planner.css?v=3" />
 </head>
 <body class="site-body has-hero-dark rd">
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -277,7 +277,7 @@
             <div class="sp-result-list"></div>
             <div class="sp-sum"><strong></strong><span></span></div>
             <div class="sp-actions"><a class="sp-wa" href="https://wa.me/61435074994" target="_blank" rel="noopener">Send this plan on WhatsApp</a><a class="sp-quote" href="#quote">Get it priced by email</a></div>
-            <p class="sp-fine">An engineer checks your plan and replies within 12 hours with layout, price and lead time.</p>
+            <p class="sp-fine">An engineer checks your plan and replies within 12 hours with layout, price and lead time. <a href="plan-your-duct-shop">How the planner works</a></p>
           </div>
         </div>
       </div>
@@ -444,14 +444,14 @@
           if (origin) parts.push('ref:' + origin);
           if (first && first.lp) parts.push('landed:' + first.lp);
           parts.push('form:quote@' + location.pathname);
-          ls.value = parts.join(' \\u00b7 ');
+          ls.value = parts.join(' \u00b7 ');
           var form = document.getElementById('productQuoteForm');
           var btn = form && form.querySelector('button[type="submit"]');
           if (form && btn) {
             form.addEventListener('submit', function () {
               setTimeout(function () {
                 var lbl = document.getElementById('productQuoteSending');
-                btn.disabled = true; btn.textContent = (lbl && lbl.textContent) || 'Sending\\u2026';
+                btn.disabled = true; btn.textContent = (lbl && lbl.textContent) || 'Sending\u2026';
               }, 0);
             });
           }
@@ -560,7 +560,7 @@
     });
   </script>
   <script src="assets/js/redesign.js?v=4" defer></script>
-  <script src="assets/js/shop-planner.js?v=2" defer></script>
+  <script src="assets/js/shop-planner.js?v=3" defer></script>
   <script src="assets/js/main.js?v=23"></script>
   <script src="assets/js/i18n.js?v=117"></script>
   <script src="assets/js/chatbot.js"></script>

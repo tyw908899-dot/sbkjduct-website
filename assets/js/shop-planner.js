@@ -48,8 +48,8 @@
               (S.flange === "unsure" ? "Not sure about TDF or TDC? Most shops outside the US use TDF. Tell us your joint and we match it." : "") });
     }
     if (S.make.spiral) {
-      groups.push({ t: "Spiral round duct", ids: [auto ? "sbtf-1602" : "sbtf-1500"],
-        note: auto ? "" : "Need Ø1600 or a flying cut? Step up to the SBTF-1602." });
+      groups.push({ t: "Spiral round duct", ids: ["sbtf-1602"],
+        note: auto ? "" : "Tighter budget? The SBTF-1500 (Ø80-1,500 mm, saw blade cut-off) is the lower-cost spiral machine." });
     }
     if (S.make.elbow) {
       var e = [];
