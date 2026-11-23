@@ -8,8 +8,18 @@
 (function () {
   var root = document.getElementById("shopPlanner");
   if (!root) return;
-  var base = root.getAttribute("data-base") || "";
   var WA = "61435074994";
+  // 2026-11-24: translated pages (/<lang>/plan-your-duct-shop) carry their strings in
+  // #spT spans (data-s key, text set by gen_lang_pages). Display uses them; the WhatsApp
+  // / email plan stays in English so the sales team reads every plan the same way.
+  var LANG = (document.documentElement.getAttribute("lang") || "en").slice(0, 2);
+  var PBASE = LANG === "en" ? "/" : "/" + LANG + "/";
+  function T(k, en) {
+    var el = root.querySelector('#spT [data-s="' + k + '"]');
+    var v = el && el.textContent.trim();
+    return v || en;
+  }
+  function F(k, en, o) { return T(k, en).replace(/\{(\w)\}/g, function (_, x) { return o[x]; }); }
 
   var M = {
     "sbal-v": { n: "Auto Duct Line V (SBAL-V)", r: "U-shape automatic duct line: coil in, duct panels out, ready for TDF, angle flange or drive cleat joints. 1 operator, 2,000-2,500 m² a day.", p: [60000, 80000] },
@@ -43,19 +53,19 @@
       g.push("lockformer", "duct-zipper-tdf", "pneumatic-corner-mounting");
       if (auto) g.push("auto-corner-making");
       g.push(cutter, "pneumatic-folding");
-      groups.push({ t: "Rectangular duct", ids: g,
-        note: (auto ? "" : "Corners: buy finished TDF corners from us instead of making them. Add the Auto Corner Making Machine later when volume grows. ") +
-              (S.flange === "unsure" ? "Not sure about TDF or TDC? Most shops outside the US use TDF. Tell us your joint and we match it." : "") });
+      groups.push({ t: "Rectangular duct", tk: "g.rect", ids: g,
+        note: [auto ? "" : T("note.corners", "Corners: buy finished TDF corners from us instead of making them. Add the Auto Corner Making Machine later when volume grows."),
+               S.flange === "unsure" ? T("note.unsure", "Not sure about TDF or TDC? Most shops outside the US use TDF. Tell us your joint and we match it.") : ""].join(" ").trim() });
     }
     if (S.make.spiral) {
-      groups.push({ t: "Spiral round duct", ids: ["sbtf-1602"],
-        note: auto ? "" : "Tighter budget? The SBTF-1500 (Ø80-1,500 mm, saw blade cut-off) is the lower-cost spiral machine." });
+      groups.push({ t: "Spiral round duct", tk: "g.spiral", ids: ["sbtf-1602"],
+        note: auto ? "" : T("note.spiral", "Tighter budget? The SBTF-1500 (Ø80-1,500 mm, saw blade cut-off) is the lower-cost spiral machine.") });
     }
     if (S.make.elbow) {
       var e = [];
       if (!S.make.rect) e.push(cutter);
       e.push("roll-bending", "stitch-welder", "sbem-1250");
-      groups.push({ t: "Round elbows", ids: e, note: "Or skip these machines and buy finished elbows from us. Many shops start that way." });
+      groups.push({ t: "Round elbows", tk: "g.elbow", ids: e, note: T("note.elbow", "Or skip these machines and buy finished elbows from us. Many shops start that way.") });
     }
     return groups;
   }
@@ -75,19 +85,19 @@
     var lo = 0, hi = 0, priced = 0, total = 0, lines = [];
     out.innerHTML = "";
     if (!groups.length) {
-      out.innerHTML = '<p class="sp-empty">Pick at least one thing you make.</p>';
+      out.innerHTML = '<p class="sp-empty">' + T("empty", "Pick at least one thing you make.") + '</p>';
     }
     groups.forEach(function (g) {
       var sec = document.createElement("div");
       sec.className = "sp-group";
-      var h = '<h3>' + g.t + '</h3><ol class="sp-machines">';
+      var h = '<h3>' + T(g.tk, g.t) + '</h3><ol class="sp-machines">';
       lines.push(g.t + ":");
       g.ids.forEach(function (id) {
         var m = M[id]; total++;
-        var tag = m.p ? money(m.p[0]) + " - " + money(m.p[1]).replace("USD ", "") : "Price in your quote";
+        var tag = m.p ? money(m.p[0]) + " - " + money(m.p[1]).replace("USD ", "") : T("price.q", "Price in your quote");
         if (m.p) { lo += m.p[0]; hi += m.p[1]; priced++; }
-        h += '<li><a href="' + base + 'product/' + id + '"><span class="sp-img"><img src="' + base + 'assets/images/' + id + '.webp" alt="" loading="lazy" decoding="async"></span>' +
-             '<span class="sp-txt"><strong>' + m.n + '</strong><span>' + m.r + '</span><em class="' + (m.p ? "" : "sp-q") + '">' + tag + '</em></span></a></li>';
+        h += '<li><a href="' + PBASE + 'product/' + id + '"><span class="sp-img"><img src="/assets/images/' + id + '.webp" alt="" loading="lazy" decoding="async"></span>' +
+             '<span class="sp-txt"><strong>' + T("n." + id, m.n) + '</strong><span>' + T("r." + id, m.r) + '</span><em class="' + (m.p ? "" : "sp-q") + '">' + tag + '</em></span></a></li>';
         lines.push("- " + m.n);
       });
       h += "</ol>";
@@ -98,24 +108,28 @@
 
     var sum = root.querySelector(".sp-sum");
     var outTxt = { s: "under 1,000", m: "1,000-2,000", l: "over 2,000" }[S.out];
-    var spec = [];
+    var spec = [], loc = [];
     if (S.make.rect) {
       spec.push((S.flange === "unsure" ? "TDF or TDC (not sure)" : S.flange.toUpperCase()) + " flange");
       spec.push(S.width === "unsure" ? "sheet width not sure" : S.width + " mm sheet");
       spec.push(outTxt + " m²/day");
+      loc.push(S.flange === "unsure" ? T("spec.flange.unsure", "TDF or TDC (not sure)") : F("spec.flange", "{x} flange", { x: S.flange.toUpperCase() }));
+      loc.push(S.width === "unsure" ? T("spec.width.unsure", "sheet width not sure") : F("spec.width", "{x} mm sheet", { x: S.width }));
+      loc.push(F("spec.out", "{x} m²/day", { x: T("out." + S.out, outTxt) }));
     }
     spec.push(S.style === "auto" ? "high automation" : "lowest cost");
-    root.querySelector(".sp-spec").textContent = spec.join(" · ");
-    root.querySelector(".sp-count").textContent = total + (total === 1 ? " machine" : " machines");
+    loc.push(S.style === "auto" ? T("style.auto", "high automation") : T("style.budget", "lowest cost"));
+    root.querySelector(".sp-spec").textContent = loc.join(" · ");
+    root.querySelector(".sp-count").textContent = total === 1 ? T("count.1", "1 machine") : F("count.n", "{n} machines", { n: total });
     if (priced) {
       sum.hidden = false;
       sum.querySelector("strong").textContent = money(lo) + " - " + money(hi).replace("USD ", "");
       sum.querySelector("span").textContent = priced === total
-        ? "Published 2026 budget range, FOB."
-        : priced + " of " + total + " machines have a published range (FOB). The other " + (total - priced) + " are priced in your quote.";
+        ? T("sum.all", "Published 2026 budget range, FOB.")
+        : F("sum.part", "{p} of {t} machines have a published range (FOB). The other {o} are priced in your quote.", { p: priced, t: total, o: total - priced });
     } else { sum.hidden = true; }
 
-    var msg = "Hi Taokron, I used the duct shop planner on taokron.com.\n" + spec.join(", ") + "\n" + lines.join("\n") + "\nPlease send price and lead time.";
+    var msg = "Hi Taokron, I used the duct shop planner on taokron.com" + (LANG === "en" ? "" : " (" + LANG + ")") + ".\n" + spec.join(", ") + "\n" + lines.join("\n") + "\nPlease send price and lead time.";
     root.querySelector(".sp-wa").href = "https://wa.me/" + WA + "?text=" + encodeURIComponent(msg);
     root._msg = msg;
   }
