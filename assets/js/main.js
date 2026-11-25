@@ -887,3 +887,45 @@ document.addEventListener("DOMContentLoaded", () => {
     location.replace("https://taokron.com" + location.pathname + location.search + location.hash);
   }
 })();
+
+/* Telegram contact on Russian pages only (growth G-014, 2026-11-25). CIS buyers use
+   Telegram more than WhatsApp. Desktop: a Telegram FAB to the left of the WhatsApp
+   FAB. Phones: a third button in the mobile CTA bar (the FABs are hidden there).
+   Contact page: an extra channel card after WhatsApp. Built here so page
+   regenerations (gen_lang_pages, build_product_compact) never wipe it. */
+(function () {
+  const lang = (document.documentElement.lang || "").slice(0, 2).toLowerCase();
+  if (lang !== "ru") return;
+  const TG = "https://t.me/+61435074994";
+  const ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>';
+  const run = () => {
+    if (!document.querySelector("a.fab-telegram")) {
+      const a = document.createElement("a");
+      a.className = "fab-telegram";
+      a.href = TG; a.target = "_blank"; a.rel = "noopener";
+      a.setAttribute("aria-label", "Написать в Telegram");
+      a.innerHTML = ICON;
+      document.body.appendChild(a);
+    }
+    const bar = document.querySelector(".mobile-cta-bar");
+    if (bar && !bar.querySelector("a.btn-tg")) {
+      const b = document.createElement("a");
+      b.className = "btn btn-ghost btn-tg";
+      b.href = TG; b.target = "_blank"; b.rel = "noopener";
+      b.textContent = "Telegram";
+      bar.appendChild(b);
+      bar.classList.add("has-tg");
+    }
+    const wa = document.querySelector(".ct-channels a.ct-wa");
+    if (wa && !document.querySelector(".ct-channels a.ct-tg")) {
+      const c = document.createElement("a");
+      c.className = "ct-ch ct-tg";
+      c.href = TG; c.target = "_blank"; c.rel = "noopener";
+      c.innerHTML = ICON + "<strong>Telegram +61 435 074 994</strong><span>Если вам удобнее Telegram, пишите туда. Отвечаем так же быстро.</span>";
+      wa.insertAdjacentElement("afterend", c);
+    }
+  };
+  // after the mobile CTA bar (built on DOMContentLoaded) exists
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", () => setTimeout(run, 0));
+  else setTimeout(run, 0);
+})();

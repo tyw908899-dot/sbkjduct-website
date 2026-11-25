@@ -5748,3 +5748,22 @@ details.fold-sec + details.fold-sec { border-top: 1px solid var(--border); }
 
 /* 11/19 reposition #25: brand is Taokron, hide legacy "Group" logo subtitle (also from screen readers) */
 .logo-subtitle { display: none !important; }
+
+/* Telegram contact on /ru/ pages (built by main.js, G-014 2026-11-25) */
+.fab-telegram {
+  position: fixed; bottom: 2rem; right: calc(2rem + 56px + 12px); z-index: 50;
+  width: 56px; height: 56px; border-radius: 50%; background: #229ED9; color: #fff;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 8px 30px rgba(34, 158, 217, 0.4);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+.fab-telegram:hover { transform: scale(1.1) translateY(-2px); box-shadow: 0 12px 40px rgba(34, 158, 217, 0.55); }
+.fab-telegram svg { width: 28px; height: 28px; margin-left: -2px; }
+.ct-ch.ct-tg svg { color: #229ED9; }
+@media (max-width: 768px) {
+  .fab-telegram { bottom: 16px; right: calc(16px + 52px + 10px); width: 52px; height: 52px; }
+  body.has-cta-bar .fab-telegram, body.has-mcta .fab-telegram { display: none !important; }
+  .mobile-cta-bar.has-tg { grid-template-columns: 1.4fr 1fr 1fr; }
+  .mobile-cta-bar.has-tg .btn { letter-spacing: 0.02em; padding-left: 0.3rem; padding-right: 0.3rem; }
+}
+@media print { .fab-telegram { display: none !important; } }
