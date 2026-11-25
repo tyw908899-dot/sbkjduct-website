@@ -40,7 +40,7 @@
     { id:"sbsf-1525", name:"Hydraulic Flanging SBSF-1525", cat:"forming", tags:["hydraulic","flanging","round","tube"], desc:"Hydraulic flanging/beading machine for round tubes." },
     { id:"ovalizer-sbht-3100", name:"Ovalizer SBHF-3100", cat:"forming", tags:["oval","ovalizer","elliptical","duct","forming"], desc:"Oval duct forming machine for converting round to oval." },
     { id:"oval-roller", name:"Oval Roller SBOR-1.2x1500", cat:"forming", tags:["oval","roller","rolling","plate","bending"], desc:"Oval roller for plate bending operations." },
-    { id:"fitting-shaper", name:"Fitting Shaper SBJQJ-500", cat:"forming", tags:["fitting","shaper","tee","reducer","transition","saddle"], desc:"Automatic fitting shaper for tees, reducers and transitions." },
+    { id:"fitting-shaper", name:"Rubber Gasket Machine SBJQJ-500", cat:"forming", tags:["fitting","shaper","gasket","rubber","seal","coupling"], desc:"Rubber gasket machine for round duct fittings and couplings with gasket ends." },
     { id:"grooving-beading", name:"Grooving & Beading Machine", cat:"forming", tags:["grooving","beading","rib","stiffener","groove"], desc:"Grooving and beading machine for duct reinforcement." },
     { id:"sblq-15", name:"Beading Machine SBLQ-15", cat:"forming", tags:["beading","grooving","rib","hydraulic"], desc:"Hydraulic beading and grooving machine." },
     { id:"motor-rotary-machine", name:"Motor Rotary Machine", cat:"forming", tags:["rotary","motor","beading","swaging","wiring","crimping"], desc:"Motor-driven rotary machine for beading, swaging and wiring." },
