@@ -250,6 +250,7 @@
 <label data-i18n="form.country" for="country">Страна установки</label>
 <input autocomplete="country-name" id="country" name="country" required="" type="text"/>
 </div>
+<!--NEED-SELECT--><div class="form-field"><label data-i18n="form.need" for="need">Что вам нужно?</label><select id="need" name="need"><option data-i18n="form.select" value="">Выберите...</option><option data-i18n="form.need.quote" value="formal quote">Официальное коммерческое предложение</option><option data-i18n="form.need.budget" value="rough budget first">Сначала примерный бюджет</option><option data-i18n="form.need.question" value="just a question">Просто вопрос</option><option data-i18n="form.need.parts" value="spare parts or consumables">Запчасти или расходные материалы</option></select><script>(function(){var f=document.getElementById('quoteForm'),n=document.getElementById('need');if(!f||!n)return;f.addEventListener('submit',function(){var s=f.querySelector('input[name="_subject"]');if(s&&n.value&&s.value.indexOf(' | ')<0)s.value=s.value+' | '+n.value;});})();</script></div><!--/NEED-SELECT-->
 <div class="form-field">
 <label data-i18n="form.interest" for="interest">Интересует</label>
 <select id="interest" name="interest">

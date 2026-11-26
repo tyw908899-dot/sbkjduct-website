@@ -255,7 +255,8 @@
             <label for="country" data-i18n="form.country">Country of installation</label>
             <input id="country" name="country" type="text" autocomplete="country-name" required />
           </div>
-          <div class="form-field">
+          <!--NEED-SELECT--><div class="form-field"><label data-i18n="form.need" for="need">What do you need?</label><select id="need" name="need"><option data-i18n="form.select" value="">Select...</option><option data-i18n="form.need.quote" value="formal quote">A formal quotation</option><option data-i18n="form.need.budget" value="rough budget first">A rough budget first</option><option data-i18n="form.need.question" value="just a question">Just a question</option><option data-i18n="form.need.parts" value="spare parts or consumables">Spare parts or consumables</option></select><script>(function(){var f=document.getElementById('quoteForm'),n=document.getElementById('need');if(!f||!n)return;f.addEventListener('submit',function(){var s=f.querySelector('input[name="_subject"]');if(s&&n.value&&s.value.indexOf(' | ')<0)s.value=s.value+' | '+n.value;});})();</script></div><!--/NEED-SELECT-->
+<div class="form-field">
             <label for="interest" data-i18n="form.interest">Interested in</label>
             <select id="interest" name="interest">
               <option value="" data-i18n="form.select">Select...</option>

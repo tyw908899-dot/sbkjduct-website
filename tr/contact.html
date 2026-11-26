@@ -250,6 +250,7 @@
 <label data-i18n="form.country" for="country">Kurulum ülkesi</label>
 <input autocomplete="country-name" id="country" name="country" required="" type="text"/>
 </div>
+<!--NEED-SELECT--><div class="form-field"><label data-i18n="form.need" for="need">Neye ihtiyacınız var?</label><select id="need" name="need"><option data-i18n="form.select" value="">Seçin...</option><option data-i18n="form.need.quote" value="formal quote">Resmi fiyat teklifi</option><option data-i18n="form.need.budget" value="rough budget first">Önce yaklaşık bir bütçe</option><option data-i18n="form.need.question" value="just a question">Sadece bir soru</option><option data-i18n="form.need.parts" value="spare parts or consumables">Yedek parça veya sarf malzemesi</option></select><script>(function(){var f=document.getElementById('quoteForm'),n=document.getElementById('need');if(!f||!n)return;f.addEventListener('submit',function(){var s=f.querySelector('input[name="_subject"]');if(s&&n.value&&s.value.indexOf(' | ')<0)s.value=s.value+' | '+n.value;});})();</script></div><!--/NEED-SELECT-->
 <div class="form-field">
 <label data-i18n="form.interest" for="interest">İlgilendiğiniz</label>
 <select id="interest" name="interest">

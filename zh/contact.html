@@ -250,6 +250,7 @@
 <label data-i18n="form.country" for="country">安装国家</label>
 <input autocomplete="country-name" id="country" name="country" required="" type="text"/>
 </div>
+<!--NEED-SELECT--><div class="form-field"><label data-i18n="form.need" for="need">您需要什么？</label><select id="need" name="need"><option data-i18n="form.select" value="">请选择...</option><option data-i18n="form.need.quote" value="formal quote">正式报价</option><option data-i18n="form.need.budget" value="rough budget first">先要一个大致预算</option><option data-i18n="form.need.question" value="just a question">只是咨询一个问题</option><option data-i18n="form.need.parts" value="spare parts or consumables">备件或耗材</option></select><script>(function(){var f=document.getElementById('quoteForm'),n=document.getElementById('need');if(!f||!n)return;f.addEventListener('submit',function(){var s=f.querySelector('input[name="_subject"]');if(s&&n.value&&s.value.indexOf(' | ')<0)s.value=s.value+' | '+n.value;});})();</script></div><!--/NEED-SELECT-->
 <div class="form-field">
 <label data-i18n="form.interest" for="interest">感兴趣的产品</label>
 <select id="interest" name="interest">

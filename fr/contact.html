@@ -250,6 +250,7 @@
 <label data-i18n="form.country" for="country">Pays d'installation</label>
 <input autocomplete="country-name" id="country" name="country" required="" type="text"/>
 </div>
+<!--NEED-SELECT--><div class="form-field"><label data-i18n="form.need" for="need">De quoi avez-vous besoin ?</label><select id="need" name="need"><option data-i18n="form.select" value="">Sélectionner...</option><option data-i18n="form.need.quote" value="formal quote">Un devis formel</option><option data-i18n="form.need.budget" value="rough budget first">D’abord un budget approximatif</option><option data-i18n="form.need.question" value="just a question">Juste une question</option><option data-i18n="form.need.parts" value="spare parts or consumables">Pièces détachées ou consommables</option></select><script>(function(){var f=document.getElementById('quoteForm'),n=document.getElementById('need');if(!f||!n)return;f.addEventListener('submit',function(){var s=f.querySelector('input[name="_subject"]');if(s&&n.value&&s.value.indexOf(' | ')<0)s.value=s.value+' | '+n.value;});})();</script></div><!--/NEED-SELECT-->
 <div class="form-field">
 <label data-i18n="form.interest" for="interest">Intéressé par</label>
 <select id="interest" name="interest">

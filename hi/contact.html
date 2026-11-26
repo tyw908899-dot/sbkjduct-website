@@ -250,6 +250,7 @@
 <label data-i18n="form.country" for="country">स्थापना का देश</label>
 <input autocomplete="country-name" id="country" name="country" required="" type="text"/>
 </div>
+<!--NEED-SELECT--><div class="form-field"><label data-i18n="form.need" for="need">आपको क्या चाहिए?</label><select id="need" name="need"><option data-i18n="form.select" value="">चुनें...</option><option data-i18n="form.need.quote" value="formal quote">औपचारिक कोटेशन</option><option data-i18n="form.need.budget" value="rough budget first">पहले अनुमानित बजट</option><option data-i18n="form.need.question" value="just a question">बस एक सवाल</option><option data-i18n="form.need.parts" value="spare parts or consumables">स्पेयर पार्ट्स या उपभोग्य सामग्री</option></select><script>(function(){var f=document.getElementById('quoteForm'),n=document.getElementById('need');if(!f||!n)return;f.addEventListener('submit',function(){var s=f.querySelector('input[name="_subject"]');if(s&&n.value&&s.value.indexOf(' | ')<0)s.value=s.value+' | '+n.value;});})();</script></div><!--/NEED-SELECT-->
 <div class="form-field">
 <label data-i18n="form.interest" for="interest">रुचि है</label>
 <select id="interest" name="interest">

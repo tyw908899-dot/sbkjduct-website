@@ -250,6 +250,7 @@
 <label data-i18n="form.country" for="country">بلد التركيب</label>
 <input autocomplete="country-name" id="country" name="country" required="" type="text"/>
 </div>
+<!--NEED-SELECT--><div class="form-field"><label data-i18n="form.need" for="need">ما الذي تحتاجه؟</label><select id="need" name="need"><option data-i18n="form.select" value="">اختر...</option><option data-i18n="form.need.quote" value="formal quote">عرض سعر رسمي</option><option data-i18n="form.need.budget" value="rough budget first">ميزانية تقريبية أولاً</option><option data-i18n="form.need.question" value="just a question">مجرد سؤال</option><option data-i18n="form.need.parts" value="spare parts or consumables">قطع غيار أو مواد استهلاكية</option></select><script>(function(){var f=document.getElementById('quoteForm'),n=document.getElementById('need');if(!f||!n)return;f.addEventListener('submit',function(){var s=f.querySelector('input[name="_subject"]');if(s&&n.value&&s.value.indexOf(' | ')<0)s.value=s.value+' | '+n.value;});})();</script></div><!--/NEED-SELECT-->
 <div class="form-field">
 <label data-i18n="form.interest" for="interest">مهتم بـ</label>
 <select id="interest" name="interest">
