@@ -535,6 +535,8 @@
 /case-studies/australia-spiral-tubeformer-sbtf-1602       /case-studies/australia-spiral-duct-maker-install-2026  301
 /case-studies/australia-complete-duct-shop-8-machines.html  /case-studies/australia-complete-duct-shop-install-2026  301
 /case-studies/australia-complete-duct-shop-8-machines       /case-studies/australia-complete-duct-shop-install-2026  301
+/case-studies/uk-factory-visit-stitchwelder.html  /case-studies/uk-factory-visit-2026  301
+/case-studies/uk-factory-visit-stitchwelder       /case-studies/uk-factory-visit-2026  301
 
 # Wildcard (dynamic) rules MUST stay at the bottom: Cloudflare Pages treats every rule
 # after the first wildcard as dynamic too, and caps dynamic rules at 100, silently
@@ -545,7 +547,7 @@
 /preview/*  /machines  301
 # 2026-11-18 customer stories anonymised (country only)
 /case-studies/usa-raleigh-returning-customer-2008-2026  /case-studies/usa-returning-customer-2008-2026  301
-/case-studies/uk-hertford-factory-visit-stitchwelder  /case-studies/uk-factory-visit-stitchwelder  301
+/case-studies/uk-hertford-factory-visit-stitchwelder  /case-studies/uk-factory-visit-2026  301
 /case-studies/usa-miami-auto-duct-line-install  /case-studies/usa-auto-duct-line-install-2026  301
 # 2026-11-18 Australian case studies anonymised
 /case-studies/australia-airtemp-canberra-duct-shop  /case-studies/australia-complete-duct-shop-install-2026  301
