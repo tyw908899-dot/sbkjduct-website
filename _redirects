@@ -490,8 +490,8 @@
 /insights/wine-cellar-spirits-storage-hvac-duct-guide  /industries/food-processing  301
 
 # Three case studies that could not be verified were withdrawn on 2026-09-27.
-/case-studies/australia-sbal-iii-sheet-metal-workshop.html  /case-studies/australia-complete-duct-shop-8-machines  301
-/case-studies/australia-sbal-iii-sheet-metal-workshop       /case-studies/australia-complete-duct-shop-8-machines  301
+/case-studies/australia-sbal-iii-sheet-metal-workshop.html  /case-studies/australia-complete-duct-shop-install-2026  301
+/case-studies/australia-sbal-iii-sheet-metal-workshop       /case-studies/australia-complete-duct-shop-install-2026  301
 /case-studies/vietnam-sbal-v-auto-duct-line.html            /case-studies/  301
 /case-studies/vietnam-sbal-v-auto-duct-line                 /case-studies/  301
 /case-studies/saudi-sbtf-1602-spiral-duct.html              /case-studies/  301
@@ -530,6 +530,12 @@
 /zh/products/ /zh/machines 301
 /zh/products /zh/machines 301
 
+# 2026-11-27 case study slugs no longer name the customer's machine model or count.
+/case-studies/australia-spiral-tubeformer-sbtf-1602.html  /case-studies/australia-spiral-duct-maker-install-2026  301
+/case-studies/australia-spiral-tubeformer-sbtf-1602       /case-studies/australia-spiral-duct-maker-install-2026  301
+/case-studies/australia-complete-duct-shop-8-machines.html  /case-studies/australia-complete-duct-shop-install-2026  301
+/case-studies/australia-complete-duct-shop-8-machines       /case-studies/australia-complete-duct-shop-install-2026  301
+
 # Wildcard (dynamic) rules MUST stay at the bottom: Cloudflare Pages treats every rule
 # after the first wildcard as dynamic too, and caps dynamic rules at 100, silently
 # skipping the rest (found 2026-09-26 when only the first ~100 of 470 rules worked).
@@ -542,5 +548,5 @@
 /case-studies/uk-hertford-factory-visit-stitchwelder  /case-studies/uk-factory-visit-stitchwelder  301
 /case-studies/usa-miami-auto-duct-line-install  /case-studies/usa-auto-duct-line-install-2026  301
 # 2026-11-18 Australian case studies anonymised
-/case-studies/australia-airtemp-canberra-duct-shop  /case-studies/australia-complete-duct-shop-8-machines  301
-/case-studies/australia-kavanagh-sydney-spiral-duct  /case-studies/australia-spiral-tubeformer-sbtf-1602  301
+/case-studies/australia-airtemp-canberra-duct-shop  /case-studies/australia-complete-duct-shop-install-2026  301
+/case-studies/australia-kavanagh-sydney-spiral-duct  /case-studies/australia-spiral-duct-maker-install-2026  301
