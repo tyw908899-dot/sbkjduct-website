@@ -929,3 +929,51 @@ document.addEventListener("DOMContentLoaded", () => {
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", () => setTimeout(run, 0));
   else setTimeout(run, 0);
 })();
+
+/* Google Ads conversion tracking (account 816-844-7811, tag AW-18603967500), 2026-11-30.
+   Loaded from here so every page (EN + language mirrors) gets it without touching HTML.
+   Two conversions:
+     LEAD    = a FormSubmit form came back to its thank-you view (?sent=1 / ?catalogue=1)
+     CONTACT = click on a WhatsApp / Telegram / email / phone link (secondary, observe only)
+   Consent: EEA, UK and Switzerland default to denied (Google then sends cookieless
+   pings and models conversions); everywhere else granted. The site has no cookie
+   banner. Only runs on taokron.com, so local previews never log fake conversions. */
+(function () {
+  if (!/(^|\.)taokron\.com$/.test(location.hostname)) return;
+  const AW = "AW-18603967500";
+  const LEAD = AW + "/85IvCICVnsIdEIyIiKdF";
+  const CONTACT = AW + "/i2wHCIOVnsIdEIyIiKdF";
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+  const gtag = window.gtag;
+  const DENY = { ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied", analytics_storage: "denied" };
+  gtag("consent", "default", Object.assign({}, DENY, { region: [
+    "AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IE","IT","LV","LT","LU",
+    "MT","NL","PL","PT","RO","SK","SI","ES","SE","IS","LI","NO","GB","CH"] }));
+  gtag("consent", "default", { ad_storage: "granted", ad_user_data: "granted", ad_personalization: "granted", analytics_storage: "granted" });
+  gtag("js", new Date());
+  gtag("config", AW);
+  const s = document.createElement("script");
+  s.async = true;
+  s.src = "https://www.googletagmanager.com/gtag/js?id=" + AW;
+  document.head.appendChild(s);
+
+  // Thank-you view: count once per URL per tab (a refresh must not add a lead).
+  if (/[?&](sent|catalogue)=1(&|$)/.test(location.search)) {
+    let seen = false;
+    try { seen = sessionStorage.getItem("tk_aw_" + location.pathname + location.search) === "1"; } catch (e) {}
+    if (!seen) {
+      gtag("event", "conversion", { send_to: LEAD });
+      try { sessionStorage.setItem("tk_aw_" + location.pathname + location.search, "1"); } catch (e) {}
+    }
+  }
+
+  // Contact links, including ones built later by script (FABs, mobile bar).
+  const CONTACT_RE = /^(mailto:|tel:|whatsapp:)|\/\/(wa\.me|api\.whatsapp\.com|t\.me)\//i;
+  document.addEventListener("click", (ev) => {
+    const a = ev.target && ev.target.closest ? ev.target.closest("a[href]") : null;
+    if (a && CONTACT_RE.test(a.getAttribute("href") || "")) {
+      gtag("event", "conversion", { send_to: CONTACT, transport_type: "beacon" });
+    }
+  }, true);
+})();
