@@ -115,6 +115,7 @@
               <a href="roll-forming/" data-i18n="nav.cat.rollforming">Roll Forming</a>
               <a href="leveling-embossing/" data-i18n="nav.cat.leveling">Leveling &amp; Embossing</a>
               <a href="welding-automation/" data-i18n="nav.cat.welding">Welding &amp; Cutting Automation</a>
+              <a href="pipe-prefabrication/" data-i18n="nav.cat.pipe">Pipe Prefabrication</a>
               <span class="nav-dd-group" data-i18n="nav.grp.components">Components</span>
               <a href="duct-fittings/" data-i18n="nav.cat.fittings">Duct Fittings &amp; Components</a>
               <a href="duct-materials/" data-i18n="nav.cat.materials">Duct Materials</a>
@@ -178,6 +179,7 @@
                 [/^leveling-/i, 'leveling'],
                 [/^welding-/i, 'welding'],
                 [/^fittings-/i, 'fittings'],
+                [/^pipe-/i, 'pipe'],
                 [/sbtf|spiral/i, 'spiral'],
                 [/sbal|rectangular-duct-line|auto-duct|rectangular/i, 'rectangular-line'],
                 [/sbem|sbwt|fitting-shaper|tdf|lockformer|elbow|flange|gore/i, 'elbow'],
@@ -267,12 +269,13 @@
               <option value="rollforming" data-i18n="nav.cat.rollforming">Roll Forming</option>
               <option value="leveling" data-i18n="nav.cat.leveling">Leveling &amp; Embossing</option>
               <option value="welding" data-i18n="nav.cat.welding">Welding &amp; Cutting Automation</option>
+              <option value="pipe" data-i18n="nav.cat.pipe">Pipe Prefabrication</option>
               <option value="fittings" data-i18n="nav.cat.fittings">Duct Fittings &amp; Components</option>
               <option value="other" data-i18n="form.other">Other</option>
             </select>
               <p class="form-hint" id="interestHint" aria-live="polite" hidden style="font-size:.88rem;line-height:1.45;margin:.45rem 0 0;opacity:.85"></p>
-              <div id="interestHints" hidden><span data-k="duct" data-i18n="form.hint.duct">Helpful to include: duct size range, sheet thickness, seam or flange type and daily output.</span><span data-k="factory" data-i18n="form.hint.factory">Helpful to include: what you plan to make, daily output and workshop size. Complete duct lines come with a layout drawing.</span><span data-k="rollforming" data-i18n="form.hint.rollforming">Helpful to include: a profile drawing (or a photo with dimensions), coil width, thickness and material.</span><span data-k="leveling" data-i18n="form.hint.leveling">Helpful to include: coil or sheet width, thickness range, material, and the pattern or cut length you need.</span><span data-k="welding" data-i18n="form.hint.welding">Helpful to include: part drawings or photos, material, thickness, and the seam type and length.</span><span data-k="fittings" data-i18n="form.hint.fittings">Helpful to include: a take-off or parts list with types, sizes, quantities and sheet thickness.</span></div>
-              <script>(function(){var s=document.getElementById('interest'),h=document.getElementById('interestHint'),b=document.getElementById('interestHints');if(!s||!h||!b)return;var g={spiral:'duct','rectangular-line':'duct',elbow:'duct','complete-factory':'factory',rollforming:'rollforming',leveling:'leveling',welding:'welding',fittings:'fittings'};function u(){var k=g[s.value],e=k&&b.querySelector('[data-k="'+k+'"]');h.textContent=e?e.textContent:'';h.hidden=!e;}s.addEventListener('change',u);document.addEventListener('DOMContentLoaded',function(){setTimeout(u,0);setTimeout(u,1500);});})();</script>
+              <div id="interestHints" hidden><span data-k="duct" data-i18n="form.hint.duct">Helpful to include: duct size range, sheet thickness, seam or flange type and daily output.</span><span data-k="factory" data-i18n="form.hint.factory">Helpful to include: what you plan to make, daily output and workshop size. Complete duct lines come with a layout drawing.</span><span data-k="rollforming" data-i18n="form.hint.rollforming">Helpful to include: a profile drawing (or a photo with dimensions), coil width, thickness and material.</span><span data-k="leveling" data-i18n="form.hint.leveling">Helpful to include: coil or sheet width, thickness range, material, and the pattern or cut length you need.</span><span data-k="welding" data-i18n="form.hint.welding">Helpful to include: part drawings or photos, material, thickness, and the seam type and length.</span><span data-k="pipe">Helpful to include: pipe sizes and wall thickness, cut lengths, thread or groove standard and pipes per shift.</span><span data-k="fittings" data-i18n="form.hint.fittings">Helpful to include: a take-off or parts list with types, sizes, quantities and sheet thickness.</span></div>
+              <script>(function(){var s=document.getElementById('interest'),h=document.getElementById('interestHint'),b=document.getElementById('interestHints');if(!s||!h||!b)return;var g={spiral:'duct','rectangular-line':'duct',elbow:'duct','complete-factory':'factory',rollforming:'rollforming',leveling:'leveling',welding:'welding',pipe:'pipe',fittings:'fittings'};function u(){var k=g[s.value],e=k&&b.querySelector('[data-k="'+k+'"]');h.textContent=e?e.textContent:'';h.hidden=!e;}s.addEventListener('change',u);document.addEventListener('DOMContentLoaded',function(){setTimeout(u,0);setTimeout(u,1500);});})();</script>
           </div>
           <div class="form-field">
             <label for="message" data-i18n="form.details">Project details</label>

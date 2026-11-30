@@ -9,7 +9,8 @@
 3. **Leveling & Embossing**: https://taokron.com/leveling-embossing/
 4. **Welding & Cutting Automation**: https://taokron.com/welding-automation/
 5. **Duct Fittings & Components**: https://taokron.com/duct-fittings/ plus TDF/TDC corners and clips (https://taokron.com/insights/tdf-tdc-flange-corners-clips-supply), duct cleats and TDC profile (https://taokron.com/insights/duct-cleats-tdc-flange-profile-supply), sealant and gasket tape (https://taokron.com/insights/duct-sealant-flange-gasket-tape-supply)
-6. **Duct Materials**: https://taokron.com/duct-materials/ foil laminates and films for flexible duct, steel wire and aluminium strip, thermal insulation foil, cable shielding tape, PE coated laminates
+6. **Pipe Prefabrication**: https://taokron.com/pipe-prefabrication/ pipe threading (21-76 mm) and roll grooving (76-324 mm) machines, double-end and 4/8-station lines, tube laser cut-and-groove and cut-and-thread lines, pipe end reducing, fitting tightening, angle punching for pipe supports; for fire-sprinkler and HVAC pipe prefab
+7. **Duct Materials**: https://taokron.com/duct-materials/ foil laminates and films for flexible duct, steel wire and aluminium strip, thermal insulation foil, cable shielding tape, PE coated laminates
 
 ## Typical budgets (USD, FOB, 2026)
 
@@ -125,6 +126,18 @@ Taokron supplies duct and sheet-metal shops with duct machines (spiral tubeforme
 - Screw Conveyor Flight Welding Machine: https://taokron.com/welding-automation/screw-conveyor-flight-welding
 - Segmented Elbow Welding Machine: https://taokron.com/welding-automation/segmented-elbow-welding
 - Straight Seam Welder for Round and Square Duct: https://taokron.com/welding-automation/straight-seam-welder
+
+### Pipe Prefabrication: https://taokron.com/pipe-prefabrication/
+- Automatic Pipe Threading Machine: Threads 21 to 76 mm pipe ends, about 4 to 15 s each, one-touch size change: https://taokron.com/pipe-prefabrication/automatic-pipe-threading-machine
+- Double-End Pipe Threading Line: Both ends in one pass, 21 to 76 mm, 1.3 to 6 m, 180 to 300 pipes/h: https://taokron.com/pipe-prefabrication/double-end-pipe-threading-line
+- Pipe Roll Grooving Machine: Roll-grooves pipe ends 76 to 323 mm for grooved couplings, PLC control: https://taokron.com/pipe-prefabrication/pipe-roll-grooving-machine
+- Double-Head Pipe Grooving Line: Both ends grooved in one cycle, 76 to 324 mm, 80 to 100 pipes/h: https://taokron.com/pipe-prefabrication/double-head-pipe-grooving-line
+- 4 and 8 Station Pipe Grooving Lines: 160 to 200 or 320 to 400 pipes/h, 76 to 324 mm, 0.6 to 6 m: https://taokron.com/pipe-prefabrication/multi-station-pipe-grooving-line
+- Pipe End Reducing Machine: Swages pipe ends DN32 to DN20 and DN25 to DN15, PLC: https://taokron.com/pipe-prefabrication/pipe-reducing-machine
+- Pipe Fitting Tightening Machine: Makes up couplings, tees and elbows on pipe up to 76 mm: https://taokron.com/pipe-prefabrication/fitting-tightening-machine
+- Angle Iron Punching and Chamfering Machine: Punches, chamfers and cuts No. 3 and No. 4 angle into support brackets: https://taokron.com/pipe-prefabrication/angle-iron-punching-machine
+- Automatic Pipe Cut-and-Thread Line: 6 m stock cut by laser or saw, both ends threaded, 21 to 76 mm: https://taokron.com/pipe-prefabrication/pipe-cut-and-thread-line
+- Automatic Pipe Cut-and-Groove Line: 6 kW tube laser 15 to 280 mm, then both ends grooved, 80 to 100 pipes/h: https://taokron.com/pipe-prefabrication/pipe-cut-and-groove-line
 
 ### Duct Fittings & Components: https://taokron.com/duct-fittings/
 - Duct Access Doors, Clamps, Flanges, Accessories: https://taokron.com/duct-fittings/access-doors-accessories
