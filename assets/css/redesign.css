@@ -293,3 +293,6 @@
 .rd-tiles-row .rd-tile-txt { flex: 1 1 auto; }
 @media (max-width: 960px) { .rd-tiles.rd-tiles-row { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 640px) { .rd-other-lines .rd-head .rd-link { display: none; } }
+
+/* 12/3 home: 7 line tiles, duct tile spans 3 rows on desktop */
+@media (min-width: 961px) { .rd-tiles-7 .rd-tile-duct { grid-row: span 3; } }
