@@ -7,7 +7,7 @@
   var SELF = ""; try { SELF = (document.currentScript && document.currentScript.src) || ""; } catch (e) {}
   if (!SELF) { var ss = document.getElementsByTagName("script"); for (var z = 0; z < ss.length; z++) { if (/i18n\.js/.test(ss[z].src)) { SELF = ss[z].src; break; } } }
   var DATA_BASE = SELF.replace(/[^\/]*$/, "") + "i18n-data/";
-  var DATA_VER = "106";
+  var DATA_VER = "107";
   var LANGS = {
     en: { label: "English", flag: "\uD83C\uDDEC\uD83C\uDDE7" }, zh: { label: "\u4E2D\u6587", flag: "\uD83C\uDDF8\uD83C\uDDEC" },
     es: { label: "Espa\u00F1ol", flag: "\uD83C\uDDEA\uD83C\uDDF8" }, ru: { label: "\u0420\u0443\u0441\u0441\u043A\u0438\u0439", flag: "\uD83C\uDDF7\uD83C\uDDFA" },
@@ -143,8 +143,13 @@
     return "/" + lang + p.slice(0, -5);
   }
 
-  var currentLang = localStorage.getItem("sbkj-lang") || "en";
-  if (!LANGS[currentLang]) currentLang = "en";
+  // 2026-12-02: a page always displays in the language it was authored in
+  // (<html lang>). The stored choice is only a preference for the switcher;
+  // applying it in place on a page authored in another language gave a
+  // half-translated nav (the mega menu follows <html lang>) - Ryan caught it.
+  var AUTHORED = (document.documentElement.getAttribute("lang") || "en").slice(0, 2).toLowerCase();
+  if (!LANGS[AUTHORED]) AUTHORED = "en";
+  var currentLang = AUTHORED;
   var langData = null;   // {t,spec,prod} for active non-en language
   var cache = {};        // lang -> data
 
@@ -162,7 +167,9 @@
     var en = currentLang === "en";
     document.querySelectorAll("[data-i18n]").forEach(function (el) {
       if (en) { if (el.dataset._i18nOrig != null) el.textContent = el.dataset._i18nOrig; return; }
-      var v = t(el.getAttribute("data-i18n")); if (v != null) { stash(el, "textContent"); el.textContent = v; }
+      var v = t(el.getAttribute("data-i18n"));
+      // text slots never take markup: some dict values carried a pasted <svg> icon
+      if (v != null) { v = String(v).replace(/<[^>]*>/g, "").replace(/\s+/g, " ").trim(); stash(el, "textContent"); el.textContent = v; }
     });
     document.querySelectorAll("[data-i18n-html]").forEach(function (el) {
       if (en) { if (el.dataset._i18nOrig != null) el.innerHTML = el.dataset._i18nOrig; return; }
@@ -225,8 +232,10 @@
     localStorage.setItem("sbkj-lang", lang);
     var u = staticLangUrl(lang);
     if (u) { window.location.href = u; return; }
-    currentLang = lang;
-    loadLang(lang, applyTranslations);
+    if (lang === AUTHORED) return;
+    // No version of this page in that language: go to that language's home
+    // rather than half-translating an English page.
+    window.location.href = lang === "en" ? "/" : "/" + lang + "/";
   }
 
   function createSwitcher() {
@@ -248,10 +257,9 @@
   }
 
   function init() {
-    // Pages with a static /<lang>/ version always load as authored English;
-    // language changes only on an explicit switcher click (owner decision
-    // 2026-06-12: the EN URL must never auto-switch).
-    if (GEN_PAGES[normPath()]) { currentLang = "en"; createSwitcher(); return; }
+    // Every page loads in its authored language; language changes only on an
+    // explicit switcher click (owner decision 2026-06-12: the EN URL must never
+    // auto-switch; extended 2026-12-02 to EN-only pages).
     createSwitcher();
     if (currentLang !== "en") loadLang(currentLang, applyTranslations);
   }
