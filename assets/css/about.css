@@ -33,3 +33,23 @@
   .about-timeline .milestones-body { padding-inline-start: 0; }
   [dir="rtl"] .about-timeline .milestones-list li::before { left: auto; right: 0; }
 }
+
+/* range tiles: one supplier for the whole shop (12/2) */
+.about-range .section-header h2 { font-family: var(--font-head, inherit); font-weight: 400; font-size: clamp(1.8rem, 3.4vw, 2.6rem); letter-spacing: -.015em; line-height: 1.1; margin: 0; }
+.about-range-lead { margin: .8rem 0 0; max-width: 46rem; font-size: 1.05rem; line-height: 1.6; color: var(--text-muted, #666); }
+.about-range-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 1.75rem; }
+.about-range-card { display: flex; flex-direction: column; border: 1px solid var(--border, #e5e5e5); border-radius: var(--radius-lg, 10px); background: var(--bg-card, #fff); color: inherit; text-decoration: none; overflow: hidden; transition: border-color .2s, box-shadow .2s; }
+.about-range-card:hover { border-color: var(--text, #1d1d1f); box-shadow: 0 6px 18px rgba(0,0,0,.06); }
+.about-range-card.is-core { grid-column: 1 / -1; flex-direction: row; align-items: center; }
+.about-range-card.is-core .about-range-img { flex: 0 0 55%; }
+.about-range-card.is-core .about-range-body { padding: 1.4rem 1.8rem; }
+.about-range-img { display: block; aspect-ratio: 4 / 3; background: #f3f4f6; }
+.about-range-card.is-core .about-range-img { aspect-ratio: 16 / 10; }
+.about-range-img img { width: 100%; height: 100%; object-fit: contain; display: block; padding: .5rem; box-sizing: border-box; }
+.about-range-body { display: flex; flex-direction: column; gap: .3rem; padding: .9rem 1rem 1.1rem; }
+.about-range-tag { font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--text-muted, #666); }
+.about-range-card strong { font-size: 1.02rem; font-weight: 600; line-height: 1.3; color: var(--text, #1d1d1f); }
+.about-range-card.is-core strong { font-size: 1.35rem; }
+.about-range-desc { font-size: .85rem; line-height: 1.5; color: var(--text-muted, #666); }
+@media (max-width: 900px) { .about-range-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .about-range-card.is-core { flex-direction: column; align-items: stretch; } .about-range-card.is-core .about-range-img { flex: none; } }
+@media (max-width: 560px) { .about-range-grid { grid-template-columns: minmax(0, 1fr); } }
