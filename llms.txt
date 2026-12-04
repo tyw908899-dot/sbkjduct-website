@@ -5,6 +5,11 @@
 ## Product lines
 
 1. **Duct Machines** (Taokron's own range): https://taokron.com/machines
+   - Hub for buyers searching "duct machine", "duct making machine", "duct fabrication machines" or "duct machine manufacturer": comparison table of the main duct machines with catalogue specs and published USD budgets.
+   - Rectangular duct machine (every machine for a rectangular duct shop, step by step: auto duct line, shear, plasma, beader, lockformer, TDF and TDC flange machines, folder, seam closer, corner inserter; specs, budgets, lead times, FAQ): https://taokron.com/products/rectangular-duct-machines
+     Same page in Russian (станок для прямоугольных воздуховодов): https://taokron.com/ru/products/rectangular-duct-machines ; Arabic (ماكينة مجاري الهواء المستطيلة): https://taokron.com/ar/products/rectangular-duct-machines ; also /es/ /pt/ /fr/ /tr/ /id/ /hi/ /zh/ at the same path.
+   - Auto duct line (SBAL rectangular duct production lines, specs and budgets): https://taokron.com/products/auto-duct-lines ; Russian: https://taokron.com/ru/products/auto-duct-lines ; Arabic: https://taokron.com/ar/products/auto-duct-lines
+   - Spiral duct machine / spiral tubeformer: https://taokron.com/products/spiral-tubeformers ; TDF flange machine and lockformer: https://taokron.com/products/flange-and-forming
 2. **Roll Forming**: https://taokron.com/roll-forming/
 3. **Leveling & Embossing**: https://taokron.com/leveling-embossing/
 4. **Welding & Cutting Automation**: https://taokron.com/welding-automation/
@@ -65,7 +70,7 @@ Taokron supplies duct and sheet-metal shops with duct machines (spiral tubeforme
 ## Duct machine categories (Taokron own range)
 
 1. **Spiral duct forming**: SBTF series tubeformers Φ80–Φ1600 mm (up to Φ2000 on request), flying slitter or saw blade cutting.
-2. **Auto duct production lines**: SBAL-V (U-shape auto line), SBAL-III and SBAL-II rectangular duct lines.
+2. **Auto duct production lines**: SBAL-V (U-shape auto line), SBAL-III and SBAL-II rectangular duct lines. The full rectangular duct machine set: https://taokron.com/products/rectangular-duct-machines
 3. **Round duct & fittings**: Gore-lockers, elbow welders, ovalizers, hoop machines, beading and flanging for elbows, reducers and tees.
 4. **TDF flange & lock forming**: TDF roll formers, Pittsburgh lockformers, cleat cutters, corner inserters.
 5. **Sheet metal preparation**: Plasma cutters, laser cutters, shearing, slitting, grooving, handheld laser welders.
