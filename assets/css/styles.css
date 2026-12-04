@@ -5767,3 +5767,28 @@ details.fold-sec + details.fold-sec { border-top: 1px solid var(--border); }
   .mobile-cta-bar.has-tg .btn { letter-spacing: 0.02em; padding-left: 0.3rem; padding-right: 0.3rem; }
 }
 @media print { .fab-telegram { display: none !important; } }
+
+/* ---------- 12/4 FOOTER v2 (Ryan: cleaner bottom; graphite footer, 4 columns, one quiet facts line) ---------- */
+.site-footer.f2 { background: #16202B; border-top: 0; padding-top: 64px; color: rgba(255,255,255,.66); }
+.site-footer.f2 .f2-grid { display: grid; grid-template-columns: minmax(0,1.5fr) repeat(2, minmax(0,1fr)) minmax(0,1.3fr); gap: 32px 48px; align-items: start; font-size: .9rem; }
+.site-footer.f2 .footer-logo { display: inline-flex; margin-bottom: 1rem; }
+.site-footer.f2 .footer-text { max-width: 24rem; line-height: 1.6; margin: 0 0 1.2rem; color: rgba(255,255,255,.66); }
+.site-footer.f2 h3 { font-size: .74rem; letter-spacing: .16em; color: #fff; margin: 0 0 1rem; }
+.site-footer.f2 ul li { padding: .3rem 0; line-height: 1.45; }
+.site-footer.f2 a { color: rgba(255,255,255,.66); }
+.site-footer.f2 a:hover { color: #fff; }
+.site-footer.f2 .footer-social { margin-top: 0; }
+.site-footer.f2 .f2-bottom { margin-top: 48px; padding-block: 22px 26px; border-top: 1px solid rgba(255,255,255,.12); font-size: .8rem; color: rgba(255,255,255,.45); text-align: left; display: grid; gap: .45rem; }
+.site-footer.f2 .f2-bottom p { margin: 0; color: rgba(255,255,255,.45); }
+.site-footer.f2 .f2-bottom a { color: rgba(255,255,255,.55); }
+.site-footer.f2 .footer-facts { letter-spacing: .02em; color: rgba(255,255,255,.55); }
+[dir="rtl"] .site-footer.f2 .f2-bottom { text-align: right; }
+@media (max-width: 960px) {
+  .site-footer.f2 .f2-grid { grid-template-columns: 1fr 1fr; gap: 32px 28px; }
+  .site-footer.f2 .f2-brand { grid-column: 1 / -1; }
+}
+@media (max-width: 420px) {
+  .site-footer.f2 { padding-top: 48px; }
+  .site-footer.f2 .f2-grid > div:last-child { grid-column: 1 / -1; }
+  .site-footer.f2 .f2-bottom { margin-top: 32px; }
+}

@@ -296,3 +296,13 @@
 
 /* 12/3 home: 7 line tiles, duct tile spans 3 rows on desktop */
 @media (min-width: 961px) { .rd-tiles-7 .rd-tile-duct { grid-row: span 3; } }
+
+/* 12/4 Ryan: one background colour. Proof band goes light (graphite only for hero + footer). */
+body .rd-proof { background: #fff; color: var(--ink, #16202B); border-top: 1px solid #e6e8ea; }
+body .rd-proof .rd-stats strong { color: #16202B; }
+body .rd-proof .rd-stats span { color: #6b7280; }
+body .rd-proof .rd-case { background: #f5f6f7 !important; color: #16202B !important; border: 1px solid #e6e8ea; }
+body .rd-proof .rd-case .rd-case-img { background: #e9ebed !important; }
+body .rd-proof .rd-case .rd-case-txt { color: #4b5563 !important; }
+body .rd-proof .rd-case .rd-case-txt strong, body .rd-proof .rd-case strong { color: #16202B !important; }
+body .rd-proof .rd-case:hover { border-color: #16202B; }
