@@ -306,3 +306,4 @@ body .rd-proof .rd-case .rd-case-img { background: #e9ebed !important; }
 body .rd-proof .rd-case .rd-case-txt { color: #4b5563 !important; }
 body .rd-proof .rd-case .rd-case-txt strong, body .rd-proof .rd-case strong { color: #16202B !important; }
 body .rd-proof .rd-case:hover { border-color: #16202B; }
+body .rd-proof .rd-case .rd-case-txt span, body .rd-proof .rd-case span:not(.rd-case-img) { color: #6b7280 !important; }
