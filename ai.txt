@@ -14,8 +14,8 @@ Name: Taokron
 Type: Manufacturer
 Industry: HVAC ductwork machinery
 Founded: 1994
-HQ: Box Hill North, VIC, Australia
-Office: Box Hill North, VIC, Australia
+Factory: our own family factory in China (since 1994), factory-direct prices
+Office: Box Hill North, VIC, Australia (local sales, installation support and after-sales service)
 Website: https://taokron.com/
 Contact: sales@taokron.com
 WhatsApp: +61 435 074 994
