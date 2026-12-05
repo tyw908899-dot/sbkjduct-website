@@ -11,7 +11,6 @@ Sitemap: https://taokron.com/sitemap.xml
 
 # Entity
 Name: Taokron
-Alt-names: Taokron Australia, Australia Ducting Pty Ltd
 Type: Manufacturer
 Industry: HVAC ductwork machinery
 Founded: 1994
