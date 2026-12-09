@@ -552,3 +552,6 @@
 # 2026-11-18 Australian case studies anonymised
 /case-studies/australia-airtemp-canberra-duct-shop  /case-studies/australia-complete-duct-shop-install-2026  301
 /case-studies/australia-kavanagh-sydney-spiral-duct  /case-studies/australia-spiral-duct-maker-install-2026  301
+# 2026-12-10 SBKJ directory-listing art leaked into the web root; removed, retire cached copies
+/sbkj_logo_400.png  https://taokron.com/  301
+/sbkj_listing_400.jpg  https://taokron.com/  301
