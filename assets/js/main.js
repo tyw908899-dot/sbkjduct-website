@@ -709,7 +709,7 @@ document.addEventListener("DOMContentLoaded", () => {
         '<input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false">' +
         '<input type="hidden" name="_next" value="' + next + '">' +
         '<input type="hidden" name="Lead source" value="catalogue pill ' + path.replace(/[^\w\/\-.]/g, "") + '">' +
-        '<input type="hidden" name="_autoresponse" value="Hi, here is the Taokron Product Catalogue 2026 (PDF, 66 machines, one page each): https://taokron.com/downloads/taokron-product-catalogue-2026.pdf  Real installs with photos: https://taokron.com/case-studies/  Reply with your material, gauge and duct sizes and you get a configuration and price within 12 hours. Ryan Tao, Taokron, +61 435 074 994 (WhatsApp)">' +
+        '<input type="hidden" name="_autoresponse" value="Hi, here is the Taokron Product Catalogue 2026 (PDF, 66 machines, one page each): https://taokron.com/downloads/taokron-product-catalogue-2026.pdf  Real installs with photos: https://taokron.com/case-studies/  Reply with your material, gauge and duct sizes and you get a configuration and price. Ryan Tao, Taokron, +61 435 074 994 (WhatsApp)">' +
         '<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">' +
         '<input type="email" name="email" required autocomplete="email" style="width:220px;padding:8px 10px;border:1px solid #c9d0d8;border-radius:999px;font-size:14px">' +
         '<button type="submit" style="border:0;border-radius:999px;background:#16202B;color:#fff;font-weight:700;padding:8px 14px;cursor:pointer"></button>' +

@@ -103,7 +103,7 @@ def page(p):
     <section class="section bg-subtle">
       <div class="shell"><div class="content-narrow">
         <div class="promise-callout">
-          <span class="promise-label">12-hour reply</span>
+          <span class="promise-label">Engineer-led reply</span>
           <p class="promise-text">{p["cta"]}</p>
           <a href="../contact?source=case-{p["src"]}" class="btn btn-primary">Request a quote</a>
         </div>
@@ -151,7 +151,7 @@ dict(
  ]),
  related=['<a href="../product/transverse-duct-connector-flange">TDC flange forming machine</a>', '<a href="../product/auto-corner-making">Auto corner making machine</a>',
           '<a href="usa-auto-duct-line-install-2026">USA</a>: an auto duct line installed in October 2026', '<a href="../regions/north-america">Taokron in North America</a>', REL_ALL],
- cta="Thinking about TDC or TDF flange and corners in house? Tell us your duct sizes and power supply, and we will send a machine list and a quotation within 12 hours.",
+ cta="Thinking about TDC or TDF flange and corners in house? Tell us your duct sizes and power supply, and we will send a machine list and a quotation.",
  src="usa-2008",
 ),
 dict(
@@ -180,7 +180,7 @@ dict(
   "<p>A video shows you a machine running. Standing next to it shows you how it is built, how loud it is and how the people who make it answer a hard question. If you can visit before you buy, we would like you to. Tell us when you are travelling and we will work around it.</p>",
  ]),
  related=['<a href="../factory">Our factory</a>', '<a href="../regions/united-kingdom">Taokron in the UK</a>', REL_ALL],
- cta="Planning a factory visit, or want the machines quoted first? Tell us what you make and when you are travelling, and we will reply within 12 hours.",
+ cta="Planning a factory visit, or want the machines quoted first? Tell us what you make and when you are travelling, and we will reply.",
  src="uk-visit",
 ),
 dict(
@@ -213,7 +213,7 @@ dict(
  ]),
  related=['<a href="../product/sbtf-1602">Spiral tubeformer SBTF-1602</a>', '<a href="australia-kavanagh-sydney-spiral-duct">Kavanagh Industries, Sydney</a>',
           '<a href="australia-airtemp-canberra-duct-shop">Airtemp Canberra</a>', '<a href="../support">Support and spare parts</a>', '<a href="../regions/australia">Taokron in Australia</a>', REL_ALL],
- cta="Adding round duct capacity, or replacing an old spiral machine? Tell us your diameters and material, and we will send a recommendation and a quotation within 12 hours.",
+ cta="Adding round duct capacity, or replacing an old spiral machine? Tell us your diameters and material, and we will send a recommendation and a quotation.",
  src="australia-15-years",
 ),
 dict(
@@ -244,7 +244,7 @@ dict(
  ]),
  related=['<a href="../categories/auto-duct-lines">Auto duct production lines</a>', '<a href="usa-returning-customer-2008-2026">A US customer since 2008</a>, back for his next machines',
           '<a href="../insights/choosing-auto-duct-line">How to choose an auto duct line</a>', '<a href="../regions/north-america">Taokron in North America</a>', REL_ALL],
- cta="Planning an auto duct line? Tell us the duct sizes, gauges and power supply in your shop, and we will send a line layout and a quotation within 12 hours.",
+ cta="Planning an auto duct line? Tell us the duct sizes, gauges and power supply in your shop, and we will send a line layout and a quotation.",
  src="usa-install",
 ),
 ]

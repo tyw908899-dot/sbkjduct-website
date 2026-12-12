@@ -22,7 +22,7 @@ WhatsApp: +61 435 074 994
 Certifications: ISO 9001:2015, CE
 Patents: 60+
 Installed base: 5000+ machines in 100+ countries
-Response time: 12 hours (engineer-led)
+Response: engineer-led
 
 # Primary products (catalog-verified specs only)
 - SBAL-V Auto Duct Production Line (18 m/min line speed, 40 kW total drive, 0.5-1.5 mm gauge, up to 1550 mm coil width, single-operator U-shape)
