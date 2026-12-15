@@ -57,7 +57,7 @@
  "ld:0:[\"@graph\", 4, \"step\", 16, \"name\"]": "Mise en service mécanique",
  "ld:0:[\"@graph\", 4, \"step\", 16, \"text\"]": "Effectuez la mise en service mécanique avec les ingénieurs du fournisseur : alignement, réglage de l'outillage, vérifications hydrauliques et pneumatiques. Convenez des jours de mise en service sur site dans le devis.",
  "ld:0:[\"@graph\", 4, \"step\", 17, \"name\"]": "Fabrication de la première pièce",
- "ld:0:[\"@graph\", 4, \"step\", 17, \"text\"]": "Fabriquez une gaine de première pièce en présence de l'acheteur et confirmez les tolérances de la SMACNA 4e édition sur la longueur, la largeur et l'équerrage. Signez le formulaire de réception FAT pour faire démarrer la garantie.",
+ "ld:0:[\"@graph\", 4, \"step\", 17, \"text\"]": "Fabriquez une gaine de première pièce en présence de l'acheteur et confirmez les tolérances de la SMACNA 4e édition sur la longueur, la largeur et l'équerrage. Signez le formulaire de réception FAT.",
  "ld:0:[\"@graph\", 4, \"step\", 18, \"name\"]": "Formation des opérateurs et de la maintenance",
  "ld:0:[\"@graph\", 4, \"step\", 18, \"text\"]": "Donnez la formation des opérateurs (8 à 16 heures) et celle de la maintenance (4 à 8 heures) en anglais, en français ou dans les deux langues, selon le besoin. Confirmez la disponibilité de formateurs bilingues pour les installations au Québec.",
  "ld:0:[\"@graph\", 4, \"step\", 19, \"name\"]": "Mettre en place le service après-vente",

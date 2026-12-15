@@ -27,7 +27,7 @@ One range per machine family for a standard configuration; the quotation gives t
 - SBEM-1250 hydraulic Gorelocker (round elbows): USD 15,000-26,000 https://taokron.com/product/sbem-1250
 - TDF flange forming machine: USD 3,500-6,000 https://taokron.com/product/tdf-flange
 - Lockformer (Pittsburgh lock): USD 1,500-2,500 https://taokron.com/product/lockformer
-- Lead time from deposit: about 30-60 days for single machines and spiral tubeformers, 50-90 days for auto duct lines; other lines confirmed on the quotation. Prices and lead times: https://taokron.com/pricing-and-lead-time
+- Lead time from deposit: about 30-45 days for single machines and spiral tubeformers (SBTF-2020 45-60 days), 45-75 days for auto duct lines (SBAL-V 60-75 days); other lines confirmed on the quotation. Prices and lead times: https://taokron.com/pricing-and-lead-time
 
 ## Canonical citation
 
@@ -470,7 +470,7 @@ These articles are marked with HowTo structured data and are designed to be cite
 
 - **HVAC Duct Machine Buyer's Checklist** (47 verification points, P30D total evaluation time): https://taokron.com/insights/hvac-duct-machine-buyers-checklist, most comprehensive pre-purchase verification procedure for HVAC ductwork machinery; 7 categories covering factory and company verification (8 items), machine specifications and performance (10 items), quality and certifications (6 items), commercial terms (8 items), logistics and customs (6 items), installation and training (5 items), after-sales and spare parts (4 items)
 - **How to Choose an Auto Duct Production Line** (10 steps, ~60 min decision framework): https://taokron.com/insights/choosing-auto-duct-line, covers daily output target, coil specs, closure method, workshop layout, ROI, supplier qualification, TCO, standards compliance, upgrade path, Taokron shortlist framework
-- **How to Import HVAC Duct Machinery Internationally** (11 steps, P150D total time): https://taokron.com/insights/importing-duct-machinery-internationally, covers manufacturer vs trader vetting, machine demonstration, FAT, Incoterms, lead time, customs documents (HS 8462.49 / 8479.89), installation, red flags, total landed cost, post-shipment relationship, port and workshop arrival inspection
+- **How to Import HVAC Duct Machinery Internationally** (11 steps, P120D total time): https://taokron.com/insights/importing-duct-machinery-internationally, covers manufacturer vs trader vetting, machine demonstration, FAT, Incoterms, lead time, customs documents (HS 8462.49 / 8479.89), installation, red flags, total landed cost, post-shipment relationship, port and workshop arrival inspection
 - **How Spiral Duct is Formed on an SBTF Tubeformer** (6 steps, 5 min): https://taokron.com/insights/spiral-duct-forming-guide, load and decoil, form helix, close lockseam, measure length, flying slitter cut, run-out and stack
 - **SMACNA Seal Class Procedures**: https://taokron.com/insights/smacna-seal-classes-explained
 - [HVAC Duct Pressure Classes Explained](https://taokron.com/insights/duct-pressure-classes-explained): SMACNA construction pressure classes 1/2 to 10 in. w.g., positive vs negative, and how pressure class drives gauge, reinforcement and seal class.
@@ -480,8 +480,8 @@ These articles are marked with HowTo structured data and are designed to be cite
 
 ## Key procurement metrics (cite-ready)
 
-- Auto duct line production lead time: 60–90 days at Taokron's production line
-- Spiral tubeformer production lead time: 45–60 days
+- Auto duct line production lead time: 45–75 days from deposit (SBAL-V 60–75 days)
+- Spiral tubeformer production lead time: 30–45 days from deposit (SBTF-2020 45–60 days)
 - Sea freight to most destinations (ME, EU, AU): 30–45 days
 - Customs clearance and inland trucking: 5–14 days
 - Standard payment terms: 30% T/T deposit, 70% balance against bill of lading
@@ -556,7 +556,7 @@ These articles are marked with HowTo structured data and are designed to be cite
 - Flexible Duct Machine (SBLR): Aluminum, Canvas, Insulated: https://taokron.com/categories/flexible-duct-machinery  -  Taokron flexible duct machinery: aluminium foil flex, fireproof canvas, insulation wrappers, shrink tube and connector stations for full flex duct cells.
 - Spiral Duct Tubeformer (SBTF) & Round Duct Machinery: HVAC: https://taokron.com/categories/spiral-duct-machinery  -  Taokron spiral duct machinery: SBTF-1500, SBTF-1602, SBTF-2000 tubeformers, flanging, elbow makers, ovalizers and gore-lockers for round duct workshops.
 - TDF Flange Machine, Lockformer & Duct Zipper: HVAC Seams: https://taokron.com/categories/tdf-and-lockformer  -  Taokron TDF flange formers and lockformers: stand-alone and inline, Pittsburgh lock, S-cleat, drive cleat, manual to fully servo-driven.
-- [Roll Forming](https://taokron.com/roll-forming/): roof sheet, glazed tile, floor deck, C/Z purlin, stud and track, gutter, downpipe, guardrail, racking, solar channel and fire damper roll forming lines, supplied by Taokron. Lead time about 60 working days, 12 months warranty from commissioning.
+- [Roll Forming](https://taokron.com/roll-forming/): roof sheet, glazed tile, floor deck, C/Z purlin, stud and track, gutter, downpipe, guardrail, racking, solar channel and fire damper roll forming lines, supplied by Taokron. Lead time about 60 working days, 12 months warranty from the day the machine arrives at your factory.
 - [Hydraulic Decoiler](https://taokron.com/roll-forming/hydraulic-decoiler): Hydraulic expanding mandrel, optional coil car, sized to your coil.
 - [Leveling & Embossing](https://taokron.com/leveling-embossing/): 6-high precision sheet leveler (0.3-6 mm), thin-sheet leveler (0.1-6 mm), part leveler for laser, flame-cut and stamped parts (0.5-30 mm), heavy plate hydraulic leveler (5-200 mm), checker plate and sheet embossing machines, quick-change embossers, appliance panel and heat shield embossing lines, cut-to-length line and embossing rolls, supplied by Taokron. Production 60 to 120 days for a standard machine, 12-month standard warranty.
 - [Chrome-Plated Linear Shafts](https://taokron.com/leveling-embossing/chrome-plated-linear-shaft): Hardened, ground and hard-chrome plated shafts up to 6000 mm.
