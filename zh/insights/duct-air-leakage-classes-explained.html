@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="#000000" name="theme-color"/>
+<title>暖通空调（HVAC）风管漏风等级与测试详解 | Taokron</title>
+<meta content="暖通空调（HVAC）风管漏风详解：SMACNA 漏风等级（CL）与 F = CL x P^0.65 公式、密封等级如何决定漏风等级、EN 与 DW/144 等级，以及漏风测试。" name="description"/>
+<link href="https://taokron.com/zh/insights/duct-air-leakage-classes-explained" rel="canonical"/>
+  <link rel="alternate" hreflang="en" href="https://taokron.com/insights/duct-air-leakage-classes-explained" />
+  <link rel="alternate" hreflang="ar" href="https://taokron.com/ar/insights/duct-air-leakage-classes-explained" />
+  <link rel="alternate" hreflang="es" href="https://taokron.com/es/insights/duct-air-leakage-classes-explained" />
+  <link rel="alternate" hreflang="fr" href="https://taokron.com/fr/insights/duct-air-leakage-classes-explained" />
+  <link rel="alternate" hreflang="pt" href="https://taokron.com/pt/insights/duct-air-leakage-classes-explained" />
+  <link rel="alternate" hreflang="ru" href="https://taokron.com/ru/insights/duct-air-leakage-classes-explained" />
+  <link rel="alternate" hreflang="tr" href="https://taokron.com/tr/insights/duct-air-leakage-classes-explained" />
+  <link rel="alternate" hreflang="zh" href="https://taokron.com/zh/insights/duct-air-leakage-classes-explained" />
+  <link rel="alternate" hreflang="x-default" href="https://taokron.com/insights/duct-air-leakage-classes-explained" />
+<meta content="Taokron" name="author"/>
+<meta content="AU-VIC" name="geo.region"/>
+<meta content="index,follow,max-image-preview:large" name="robots"/>
+<meta content="Taokron" property="og:site_name"/>
+<meta content="zh_CN" property="og:locale"/>
+<meta content="article" property="og:type"/>
+<meta content="暖通空调（HVAC）风管漏风等级与测试详解 | Taokron" property="og:title"/>
+<meta content="暖通空调（HVAC）风管漏风详解：SMACNA 漏风等级（CL）与 F = CL x P^0.65 公式、密封等级如何决定漏风等级、EN 与 DW/144 等级，以及漏风测试。" property="og:description"/>
+<meta content="https://taokron.com/zh/insights/duct-air-leakage-classes-explained" property="og:url"/>
+<meta content="https://taokron.com/assets/images/og/duct-air-leakage-classes-explained.jpg?v=20261203b" property="og:image"/>
+<meta content="2026-07-08T00:00:00+10:00" property="article:published_time"/>
+<meta content="2026-07-08T00:00:00+10:00" property="article:modified_time"/>
+<meta content="https://taokron.com/assets/images/og/duct-air-leakage-classes-explained.jpg?v=20261203b" name="twitter:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="@taokron" name="twitter:site"/>
+<meta content="暖通空调（HVAC）风管漏风详解：SMACNA 漏风等级（CL）与 F = CL x P^0.65 公式、密封等级如何决定漏风等级、EN 与 DW/144 等级，以及漏风测试。" name="twitter:description"/>
+<link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="/site.webmanifest" rel="manifest"/>
+<link href="/assets/css/styles.css?v=66" rel="stylesheet"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://taokron.com/#author-engineering", "name": "Taokron Engineering Team", "url": "https://taokron.com/about", "description": "The Taokron engineering team: HVAC ductwork machinery design, commissioning and technical support for customers in 100+ countries.", "parentOrganization": {"@id": "https://taokron.com/#org"}, "knowsAbout": ["HVAC duct machinery", "Spiral tubeformer", "TDF flange", "Auto duct production line", "SMACNA", "EN 1507", "EN 12237", "Duct air leakage class"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://taokron.com/"}, {"@type": "ListItem", "position": 2, "name": "技术文章", "item": "https://taokron.com/insights/"}, {"@type": "ListItem", "position": 3, "name": "暖通空调（HVAC）风管漏风等级与测试详解", "item": "https://taokron.com/zh/insights/duct-air-leakage-classes-explained"}]}, {"@type": "TechArticle", "headline": "暖通空调（HVAC）风管漏风等级与测试详解", "description": "面向工程师的暖通空调风管漏风详解：SMACNA 漏风等级与 F = CL x P^0.65 公式、密封等级如何决定预期漏风等级、EN 1507 与 DW/144 气密等级，以及风管如何做漏风测试。", "author": {"@id": "https://taokron.com/#author-engineering"}, "reviewedBy": {"@type": "Organization", "name": "Taokron QA & Engineering", "url": "https://taokron.com/about", "description": "Taokron quality assurance and engineering team reviews every published guide before publication and re-validates it on each update."}, "publisher": {"@id": "https://taokron.com/#org"}, "datePublished": "2026-07-08T00:00:00+10:00", "dateModified": "2026-07-08T00:00:00+10:00", "image": "https://taokron.com/assets/images/sbal-v.jpg", "mainEntityOfPage": "https://taokron.com/zh/insights/duct-air-leakage-classes-explained", "inLanguage": "zh", "proficiencyLevel": "Expert", "articleSection": "HVAC Standards", "about": [{"@type": "Thing", "name": "暖通空调（HVAC）风管漏风"}, {"@type": "Thing", "name": "SMACNA 漏风等级"}, {"@type": "Thing", "name": "风管气密性"}], "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".article-lead", "h2"]}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "什么是风管漏风等级？", "acceptedAnswer": {"@type": "Answer", "text": "风管漏风等级，记作 CL，是在 1 in. w.g. 的参考静压下，每 100 平方英尺风管表面积允许的漏风率，单位为立方英尺每分钟。CL 数值越小，风管越严密。SMACNA 列出的常用等级为 CL 3、6、12、24 和 48。其他压力下的漏风量按 F = CL x P 的 0.65 次方计算。"}}, {"@type": "Question", "name": "风管漏风量公式是什么？", "acceptedAnswer": {"@type": "Answer", "text": "SMACNA 用 F = CL x P^0.65 来关联漏风量与压力，其中 F 是每 100 平方英尺风管表面积的漏风量（cfm），CL 是漏风等级，P 是静压（英寸水柱）。0.65 这个指数是 SMACNA 用于分级的取值；具体某条漏风路径的实际指数，大约在 0.5 到 0.9 之间。"}}, {"@type": "Question", "name": "密封等级如何影响漏风等级？", "acceptedAnswer": {"@type": "Answer", "text": "密封越严，预期漏风等级越低。对矩形金属风管，SMACNA 把密封等级 C 对应到约 CL 24，密封等级 B 对应 CL 12，密封等级 A 对应 CL 6。在相同密封等级下，圆形和扁圆风管大致要严一级，约为 CL 12、6 和 3。未密封的矩形风管约为 CL 48。"}}, {"@type": "Question", "name": "风管漏风如何测试？", "acceptedAnswer": {"@type": "Answer", "text": "把一段风管隔离并封堵，用风机加压到测试压力，再通过校准过的孔板测量维持该压力所需的补充风量。这个补充风量就等于该段风管的漏风量。测得的漏风量与规定的漏风等级或占风量百分比的限值进行比较。"}}, {"@type": "Question", "name": "可接受的风管漏风率是多少？", "acceptedAnswer": {"@type": "Answer", "text": "ASHRAE 手册给出的系统最大漏风量，大致为运行压力下系统总设计风量的 1% 到 5%，系统越严密，越靠近下限。项目规格书通常把允许漏风量限定为设计风量的百分之几，并在风管的设计压力下测试。具体数值由设计负责人确定。"}}, {"@type": "Question", "name": "EN 与 DW/144 的风管气密等级是什么？", "acceptedAnswer": {"@type": "Answer", "text": "EN 1507（矩形）和 EN 12237（圆形）定义了气密等级 A、B、C 和 D，其中 A 级漏风最多，D 级最严密。最大漏风系数为 f_max = C x p^0.65，常数依次为 0.027、0.009、0.003 和 0.001，分别对应 A、B、C 和 D，因此每个等级都比前一级严密三倍。英国 DW/144 采用同样的四个限值。"}}]}, {"@type": "HowTo", "name": "如何确定风管规格书的漏风等级", "description": "从项目规格书中读出所需的风管漏风等级或漏风限值，并将其转化为车间生产要求的方法。", "totalTime": "PT15M", "tool": [{"@type": "HowToTool", "name": "机电规格书和风管明细表"}, {"@type": "HowToTool", "name": "风管压力等级和密封等级"}, {"@type": "HowToTool", "name": "SMACNA 或 EN 漏风表"}], "step": [{"@type": "HowToStep", "name": "读取压力等级和密封等级", "text": "找出该段风管的制作压力等级和规定的密封等级。压力等级越高，通常按密封等级 A 密封，这决定了最严的预期漏风等级。"}, {"@type": "HowToStep", "name": "把密封等级换算为预期漏风等级", "text": "采用 SMACNA 的对应关系：矩形金属风管在密封等级 C、B、A 下约为 CL 24、12、6；圆形和扁圆风管约为 CL 12、6、3。如果规格书写的是 EN 或 DW/144 等级，则直接读 A 到 D 的字母。"}, {"@type": "HowToStep", "name": "核对占风量百分比的限值", "text": "许多规格书还会把总漏风量限定为设计风量的百分之几。例如澳大利亚的 AS 4254.2 采用设计风量 5% 的限值，而不是按表面积分级。请注明规格书采用的是哪一种限值。"}, {"@type": "HowToStep", "name": "确定密封和连接方式", "text": "把目标等级转化为制作要求：哪些接口、咬口和穿墙开孔必须密封，TDF 法兰是否带出厂密封垫，以及圆形或螺旋风管是否更合适，因为在相同密封等级下它漏得更少。"}, {"@type": "HowToStep", "name": "规划漏风测试", "text": "在制作之前，先确认测试压力、系统的抽检比例和合格标准，让车间按现场能够通过的目标来制作和密封。"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://taokron.com/#org", "name": "Taokron", "url": "https://taokron.com/", "logo": {"@type": "ImageObject", "@id": "https://taokron.com/#logo", "url": "https://taokron.com/favicon.svg", "contentUrl": "https://taokron.com/favicon.svg", "width": 512, "height": 512, "caption": "Taokron"}, "sameAs": ["https://www.linkedin.com/company/taokron/", "https://www.youtube.com/@taokron", "https://www.instagram.com/taokron/", "https://www.facebook.com/people/Taokron/61587702793006/", "https://www.tiktok.com/@taokron", "https://www.google.com/maps?cid=15571438623342268114", "https://www.hotfrog.com.au/company/AXUoI--Xc1mgcELchGi0NQ/taokron/box-hill-north/manufacturing", "https://www.brownbook.net/business/55187873/taokron", "https://www.cylex-australia.com/company/taokron-25192687.html", "https://www.processregister.com/listing/supplier/sid272760.htm", "https://www.tradekey.com/company/Taokron-14899657.html", "https://www.oborudunion.ru/company/567547931/"]}</script>
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window, document, "clarity", "script", "x4n6j0p80n");
+  </script>
+</head>
+<body class="site-body"><script>try{localStorage.setItem("sbkj-lang","zh")}catch(e){}</script>
+<a class="skip-link" href="#main">跳到主要内容</a>
+<header class="site-header">
+<div class="shell">
+<div class="site-header-inner">
+<a class="logo" href="/zh/">
+<img alt="Taokron" class="logo-img" decoding="async" height="48" src="/assets/images/logo.svg" width="129"/>
+<span class="logo-text">
+<span class="logo-title">Taokron</span>
+<span class="logo-subtitle">Group</span>
+</span>
+</a>
+<button aria-controls="primaryNav" aria-expanded="false" aria-label="Toggle menu" class="nav-toggle">
+<span></span><span></span><span></span>
+</button>
+<nav aria-label="Primary" class="site-nav" id="primaryNav">
+<a data-i18n="nav.home" href="/zh/">首页</a>
+<div class="nav-dd">
+  <a data-i18n="nav.machines" href="/zh/machines">产品中心</a><button type="button" class="nav-dd-btn" aria-expanded="false" aria-controls="navLinesMenu" aria-label="Show product lines"><svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></button>
+  <div class="nav-dd-menu" id="navLinesMenu">
+    <span class="nav-dd-group" data-i18n="nav.grp.machines">设备</span>
+    <a href="/zh/machines" data-i18n="nav.cat.duct">风管设备</a>
+    <a href="/roll-forming/" data-i18n="nav.cat.rollforming">辊压成型</a>
+    <a href="/leveling-embossing/" data-i18n="nav.cat.leveling">校平与压花</a>
+    <a href="/welding-automation/" data-i18n="nav.cat.welding">焊接与切割自动化</a>
+    <span class="nav-dd-group" data-i18n="nav.grp.components">配件</span>
+    <a href="/duct-fittings/" data-i18n="nav.cat.fittings">风管配件与部件</a>
+    <a href="/duct-materials/" data-i18n="nav.cat.materials">风管材料</a>
+  </div>
+</div>
+<a data-i18n="nav.insights" href="/zh/insights/">技术文章</a>
+<a data-i18n="nav.about" href="/zh/about">关于我们</a>
+<a class="nav-cta" data-i18n="nav.quote" href="/zh/contact">获取报价</a>
+</nav>
+</div>
+</div>
+</header>
+<main id="main">
+<nav class="breadcrumbs-wrap"><div class="shell"><nav aria-label="面包屑导航" class="breadcrumbs"><ol><li><a data-i18n="nav.home" href="/">首页</a></li><li><a href="/zh/insights/">技术文章</a></li><li aria-current="page"><span>暖通空调（HVAC）风管漏风等级与测试详解</span></li></ol></nav></div></nav>
+<article class="section page-hero bg-subtle">
+<div class="shell">
+<p class="eyebrow">技术文章 · 标准</p>
+<h1 class="page-title">暖通空调（HVAC）风管漏风等级与测试详解</h1>
+<p class="article-lead">每个风管系统都会漏风。规格书回答的问题是允许漏多少，答案以漏风等级的形式给出。这份实用指南讲解 SMACNA 漏风等级及其背后的 F = CL x P<sup>0.65</sup> 公式、您所采用的密封等级如何决定可预期的漏风等级、其他地区使用的 EN 1507 与 DW/144 气密等级，以及风管如何在现场做漏风测试。</p>
+<p class="article-byline"><span class="article-byline-author"><span data-i18n="article.by">作者</span> <a data-i18n="article.engteam" href="/zh/about" rel="author">Taokron 工程团队</a></span>
+<span class="article-byline-sep">·</span>
+<span><span data-i18n="article.published">发布于</span> <time datetime="2026-07-08">2026 年 7 月 8 日</time></span>
+<span class="article-byline-sep">·</span>
+<span>阅读约 7 分钟</span>
+<span class="article-byline-sep">·</span>
+<span data-i18n="article.reviewedby">由 Taokron 质量与工程团队审核</span></p>
+
+</div>
+</article>
+<section class="section">
+<div class="shell"><div class="content-narrow">
+<h2>风管漏风的代价</h2>
+<p>漏风，是指空气从风管的接口、咬口和穿孔处逸出，没有送到原本设计的末端。漏风不可能为零。送风系统漏风，会让风机输送比设计更多的风量，表现为系统每运行一小时就多耗一小时风机能耗、长管路末端的房间始终达不到设定温度，以及风量平衡报告怎么也闭合不了。在负压回风系统或排烟气系统中，漏风会把未经处理的或受污染的空气吸入风管，而不是把风送出去，这是安全问题，而不只是能耗问题。</p>
+<p>漏风是在车间里决定的，不是在现场。风管一旦吊装，再去密封够不到的接口，既慢又不可靠。这就是规格书要在制作之前规定允许漏风量的原因，也是在下料之前就值得弄清楚它所用的数值，即漏风等级的原因。</p>
+<h2>SMACNA 漏风等级</h2>
+<p>SMACNA，即美国钣金与空调承包商协会（Sheet Metal and Air Conditioning Contractors' National Association），用漏风等级来表示允许漏风量，记作 CL。该等级是在 1 in. w.g. 的参考静压下，每 100 平方英尺风管表面积的漏风率，单位为立方英尺每分钟。CL 数值越小，风管越严密。</p>
+<p>由于风管很少恰好在 1 in. w.g. 下运行，需要用幂函数关系把等级换算到实际压力：</p>
+<p class="cta-inline" style="font-size:1.15rem;"><strong>F = CL × P<sup>0.65</sup></strong></p>
+<p>其中 F 是每 100 平方英尺风管表面积的漏风量（cfm），CL 是漏风等级，P 是静压（英寸水柱）。0.65 这个指数是 SMACNA 用来给风管分级的取值。具体某条漏风路径的实际指数，可以在大约 0.5 到 0.9 之间，但等级体系正是建立在 0.65 这个数上。您会看到的常用等级是一组离散的数值：</p>
+<table class="data-table">
+<thead>
+<tr>
+<th>漏风等级（CL）</th>
+<th>相对严密程度</th>
+<th>典型适用场合</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>CL 3</td><td>常见公布值中最严密</td><td>高压下密封的圆形和扁圆风管，密封等级 A</td></tr>
+<tr><td>CL 6</td><td>严密</td><td>高压下密封的矩形风管，密封等级 A</td></tr>
+<tr><td>CL 12</td><td>中等</td><td>低压下密封的圆形风管，或密封等级 B 的矩形风管</td></tr>
+<tr><td>CL 24</td><td>较松</td><td>低压下密封的矩形风管，密封等级 C</td></tr>
+<tr><td>CL 48</td><td>最松</td><td>未密封的矩形金属风管</td></tr>
+</tbody>
+</table>
+<p>最常见的错误，是只给某一类风管报一个漏风等级，却不说明它所对应的压力和密封等级。密封的矩形风管并不对应唯一的数值：根据密封的严密程度，它可能是 CL 24、12 或 6，这正是下一节的内容。</p>
+<aside class="machine-callout" style="margin:1.5rem 0;padding:1rem 1.1rem;border:1px solid var(--border);border-left:4px solid var(--accent);border-radius:var(--radius)"><p style="margin:0 0 .4rem"><strong>低漏风风管，从稳定一致的咬口和法兰开始。</strong> <a href="/zh/product/lockformer">匹兹堡咬口机 SBLC</a> · <a href="/zh/product/tdf-flange">TDF 法兰成型机 SBTDF</a></p><p style="margin:0 0 .4rem;font-size:.92rem">现场安装实例与照片：<a href="/case-studies/australia-complete-duct-shop-install-2026">一家澳大利亚空调承包商</a>（完整的矩形风管车间，2026 年 9 月）。</p><p style="margin:0"><a href="#quote">发送您的风管尺寸，获取报价 →</a></p></aside>
+<h2>密封等级决定漏风等级</h2>
+<p>漏风等级是结果。车间真正能控制的是<a href="/insights/smacna-seal-classes-explained">密封等级</a>，它规定风管的哪些部位要密封：密封等级 C 密封横向接口，密封等级 B 再加上纵向咬口，密封等级 A 则连风管壁上的所有穿孔也一并密封。密封越严，预期漏风等级越低。SMACNA 对二者的对应关系如下：</p>
+<table class="data-table">
+<thead>
+<tr>
+<th>结构形式</th>
+<th>密封等级 C</th>
+<th>密封等级 B</th>
+<th>密封等级 A</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>矩形金属风管</td><td>CL 24</td><td>CL 12</td><td>CL 6</td></tr>
+<tr><td>圆形和扁圆金属风管</td><td>CL 12</td><td>CL 6</td><td>CL 3</td></tr>
+</tbody>
+</table>
+<p>从这张表可以得出两点。第一，在相同密封等级下，圆形和扁圆风管比矩形风管大约严一个漏风等级，因为辊压成型的螺旋咬口，其接缝长度比四角拼接的矩形截面要短得多，可漏的路径更少。第二，密封等级本身与<a href="/insights/duct-pressure-classes-explained">压力等级</a>挂钩。2005 年版 SMACNA 暖通空调风管施工标准把密封等级 C 对应 1/2、1 和 2 in. w.g.，密封等级 B 对应 3 in. w.g.，密封等级 A 对应 4、6 和 10 in. w.g.，不过在某些表述中，2 in. w.g. 这一档归入密封等级 B，而 ASHRAE 90.1 现在不论压力等级，一律要求密封等级 A。无论哪种情况，高压规格书都会通过密封等级，把您带到最严的漏风等级，而不必明文写出。</p>
+<p>关于版本，要说明一点。上面的数值是 SMACNA 暖通空调风管施工标准中长期沿用的数据。SMACNA 漏风测试手册的后续修订版收紧了预期等级，因此，如果您的规格书引用了某个具体的手册版本，请以该版本的等级表为准，不要直接套用这里的数字。</p>
+<h2>风管漏风如何测试</h2>
+<p>漏风测试在原理上很简单。把已完成系统的一段隔离出来，两端封堵。用风机加压到测试压力，再通过校准过的孔板，测量风机为维持该压力而必须持续补充的风量。这个补充风量就是该段的漏风量。除以被测的表面积，就得到与等级相同单位（每 100 平方英尺的 cfm）的漏风量。</p>
+<p>规格书很少要求对整个系统做测试。它会指定一个有代表性的抽检比例、一个等于该段设计压力的测试压力，以及一个合格标准。这个标准往往同时用两种方式表述：该段必须优于的某个漏风等级，以及占系统风量百分比的总漏风量上限。ASHRAE 手册给出的整个系统可接受漏风量，大致为运行压力下设计风量的 1% 到 5%，项目规格书通常落在这一范围内。具体数值由设计负责人确定。</p>
+<h2>对车间生产有什么要求</h2>
+<p>要达到严密的漏风等级，关键在制作中的三个环节。横向接口是最大的单一漏风路径，因此在密封等级 A 的矩形风管项目中，起主要作用的是：风管端口上方正的 TDF 法兰，用出厂贴好的密封垫封闭，再用法兰卡夹紧。第二是纵向咬口：匹兹堡咬口必须完全压实，并且在较低的密封等级以上，还要沿咬口全长密封。第三就是方正度。风管端口不方正，再多的密封胶也无法让带密封垫的法兰均匀贴紧，所以能把长度和宽度控制在严格公差内的生产线，等于悄悄买下了漏风性能。</p>
+<p>风管的形状也在这里体现出价值。因为在相同密封等级下，圆形和螺旋风管的漏风量大约只有矩形风管的一半，所以把对漏风敏感度高的管段改用螺旋风管，要达到严密的等级，比硬把矩形风管压到同一个数值，用的密封人工更少。让设备与您要做的等级相匹配，无论是矩形法兰加咬口作业、螺旋咬口，还是两者兼有，都是在规格书阶段就值得有意做出的决定，而不是等到测试那天才发现。</p>
+<p class="cta-inline"><a class="btn btn-primary" href="/zh/contact?source=guide-duct-air-leakage-classes-explained">咨询 Taokron：哪条生产线适合您的漏风等级 →</a></p>
+<h2>EN、DW/144 与 AS 4254.2 的对应关系</h2>
+<p>在北美以外，同样的物理规律以不同的名称出现。</p>
+<ul>
+<li><strong>EN 1507</strong>（矩形）和 <strong>EN 12237</strong>（圆形）定义了气密等级 A、B、C 和 D，其中 A 级漏风最多，D 级最严密。最大漏风系数为 f<sub>max</sub> = C × p<sup>0.65</sup>，常数依次为 0.027、0.009、0.003 和 0.001，分别对应 A、B、C 和 D。每个等级都恰好比前一级严密三倍。</li>
+<li><strong>DW/144</strong> 是英国 BESA 的钣金风管规范，采用与 EN 相同的四个漏风限值，并与低压、中压和高压等级挂钩，仅对高压等级 C 和 D 强制要求漏风测试。</li>
+<li>澳大利亚的 <strong>AS 4254.2</strong> 完全不采用按表面积分级的方式。它把漏风量限定为设计风量的 5%，要求 3000 L/s 及以上的系统按不低于运行压力 1.25 倍的压力测试，要求至少抽检系统的 10%，并指向英国的测试方法作为操作程序。</li>
+<li><strong>海湾地区和中东</strong>的机电规格书，一般直接引用 SMACNA 漏风等级或 DW/144，而不是 EN 的等级字母。</li>
+</ul>
+<p>要更全面地并排对比这些漏风等级所属的施工标准，请见<a href="/insights/international-duct-standards-compared">国际风管标准对比</a>。</p>
+<h2>规格书中常见的措辞</h2>
+<p>机电规格书通常用两种方式之一来确定漏风要求。基于 SMACNA 的规格书会这样写：<em>“送风风管应按密封等级 A 密封，漏风等级不得超过 6。系统至少 25% 应在 2 in. w.g. 下做漏风测试。”</em>欧洲或澳大利亚的规格书则用百分比表述：<em>“风管应达到 EN 1507 的气密等级 C，”</em>或者<em>“按 AS 4254.2 测试时，漏风量不得超过设计风量的 5%。”</em>两者说的是同一件事，只是单位不同：要多严密、在什么压力下、用什么测试来证明。</p>
+<h2>常见问题</h2>
+<details><summary>什么是风管漏风等级？</summary><p>风管漏风等级 CL，是在 1 in. w.g. 的参考压力下，每 100 平方英尺风管表面积允许的漏风量，单位 cfm。CL 越小越严密。常用等级为 CL 3、6、12、24 和 48，其他压力下的漏风量按 F = CL x P 的 0.65 次方计算。</p></details>
+<details><summary>风管漏风量公式是什么？</summary><p>F = CL x P<sup>0.65</sup>，其中 F 是每 100 平方英尺风管表面积的漏风量（cfm），CL 是漏风等级，P 是静压（in. w.g.）。SMACNA 以 0.65 这个指数来分级；实际漏风路径的指数大约在 0.5 到 0.9 之间。</p></details>
+<details><summary>密封等级如何影响漏风等级？</summary><p>密封越严，漏风等级越低。对矩形金属风管，密封等级 C、B 和 A 约对应 CL 24、12 和 6。圆形和扁圆风管大致要严一级，约为 CL 12、6 和 3。未密封的矩形风管约为 CL 48。</p></details>
+<details><summary>风管漏风如何测试？</summary><p>把一段风管隔离并封堵，用风机加压到测试压力，再通过校准过的孔板测量维持该压力所需的补充风量。这个风量就是漏风量，再与规定的等级或百分比限值比较。</p></details>
+<details class="faq-item"><summary>可接受的风管漏风率是多少？</summary><p>ASHRAE 手册给出的系统最大漏风量，大致为运行压力下系统总设计风量的 1% 到 5%，系统越严密，越靠近下限。项目规格书通常把允许漏风量限定为设计风量的百分之几，并在风管的设计压力下测试。具体数值由设计负责人确定。</p></details>
+<details class="faq-item"><summary>EN 与 DW/144 的风管气密等级是什么？</summary><p>EN 1507（矩形）和 EN 12237（圆形）定义了气密等级 A、B、C 和 D，其中 A 级漏风最多，D 级最严密。最大漏风系数为 f_max = C x p^0.65，常数依次为 0.027、0.009、0.003 和 0.001，分别对应 A、B、C 和 D，因此每个等级都比前一级严密三倍。英国 DW/144 采用同样的四个限值。</p></details>
+<!--NL-BOX--><div class="nl-box" id="nl-box" style="margin:2rem 0;padding:1.25rem 1.25rem 1.35rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--bg-subtle,#f6f7f9)"><p class="eyebrow" style="margin:0 0 .35rem">风管加工厂笔记</p><p style="margin:0 0 .25rem;font-size:1.15rem"><strong>每月一封写给风管加工厂老板的邮件</strong></p><p style="margin:0;color:var(--text-muted)">内容涉及设备选择、车间布局、风管标准和新机器。随时回复“unsubscribe”即可停止接收。</p><form action="https://formsubmit.co/e7da3d58c729f341c2da6d4a285e086b" class="newsletter-form" method="POST" style="margin-top:.75rem"><input name="_subject" type="hidden" value="Newsletter signup - Duct Shop Notes (en)"/><input name="_template" type="hidden" value="table"/><input name="_captcha" type="hidden" value="false"/><input name="_next" type="hidden" value="https://taokron.com/zh/insights/duct-air-leakage-classes-explained?subscribed=1#nl-box"/><input name="_autoresponse" type="hidden" value='Hi, thanks for subscribing to Duct Shop Notes from Taokron: one email a month for duct shop owners. To stop, just reply "unsubscribe". Ryan Tao, Taokron, +61 435 074 994'/><input name="Lead source" type="hidden" value="newsletter · /insights/duct-air-leakage-classes-explained"/><input name="Language" type="hidden" value="en"/><input autocomplete="off" name="_honey" style="display:none" tabindex="-1" type="text"/><input name="_blacklist" type="hidden" value="89031234567, 83841997549, 1201201200"/><input aria-label="您的电子邮箱" autocomplete="email" name="email" placeholder="您的电子邮箱" required="" type="email"/><button class="btn btn-primary" type="submit">订阅</button></form><p class="nl-ok" hidden="" style="margin:.75rem 0 0;font-weight:600">谢谢，您已订阅。第一封邮件将于下个月送达。</p><script>(function(){if(location.search.indexOf("subscribed=1")<0)return;var b=document.getElementById("nl-box");if(!b)return;b.querySelector("form").style.display="none";b.querySelector(".nl-ok").hidden=false;})();</script></div><!--/NL-BOX--><aside class="related-guides">
+<p class="eyebrow">相关指南</p>
+<ul class="related-links">
+<li><a href="/insights/hvac-duct-fabrication-machinery-buyers-report-2026">2026 年风管设备买家报告</a></li>
+<li><a href="/insights/duct-pressure-classes-explained">暖通空调（HVAC）风管压力等级详解</a></li>
+<li><a href="/insights/smacna-seal-classes-explained">SMACNA 密封等级 A、B、C 详解</a></li>
+<li><a href="/insights/hvac-commissioning-air-balancing-guide">暖通空调（HVAC）调试与风量平衡指南</a></li>
+<li><a href="/zh/insights/tdf-vs-angle-flange">TDF 法兰与角钢法兰对比</a></li>
+<li><a href="/insights/international-duct-standards-compared">国际风管标准对比</a></li>
+</ul>
+</aside>
+</div>
+</div>
+</section>
+<section class="section bg-subtle" style="padding-block:clamp(60px,8vw,120px) 0;">
+<div class="shell">
+<div class="content-narrow">
+<div class="promise-callout">
+<span class="promise-label">工程师回复</span>
+<p class="promise-text">对本指南有规格方面的疑问？Ryan Tao 会回复。</p>
+<a class="btn btn-primary" href="#quote">咨询工程师</a>
+</div>
+<div class="catalogue-box product-quote-box page-quote page-quote-narrow" id="quote">
+<div class="catalogue-copy">
+<p class="eyebrow" data-i18n="pq3.eyebrow">工程师回复</p>
+<h2 data-i18n="pq3.title">就本指南向工程师提问</h2>
+<p data-i18n="pq3.lead">请描述您的工作和想要生产的产品，Ryan Tao 会回复。</p>
+<p class="product-quote-for"><span data-i18n="pq3.for">指南</span>：<strong>暖通空调（HVAC）风管漏风等级与测试详解</strong></p>
+</div>
+<form action="https://formsubmit.co/e7da3d58c729f341c2da6d4a285e086b" class="catalogue-form product-quote-form" id="productQuoteForm" method="POST">
+<input name="_subject" type="hidden" value="Question from guide: HVAC Duct Air Leakage Classes and Testing Explained (taokron.com)"/>
+<input name="_template" type="hidden" value="table"/>
+<input name="_captcha" type="hidden" value="false"/>
+<input id="productQuoteNext" name="_next" type="hidden" value="https://taokron.com/zh/insights/duct-air-leakage-classes-explained?sent=1"/>
+<input name="_autoresponse" type="hidden" value="Hi, thank you for your message to Taokron. A Taokron engineer will reply. Questions before then: sales@taokron.com or WhatsApp +61 435 074 994. Ryan Tao, Taokron"/>
+<input name="Page" type="hidden" value="HVAC Duct Air Leakage Classes and Testing Explained"/>
+<input id="productQuoteLeadSource" name="Lead source" type="hidden" value=""/>
+<input autocomplete="off" name="_honey" style="display:none" tabindex="-1" type="text"/><input name="_blacklist" type="hidden" value="89031234567, 83841997549, 1201201200"/>
+<div class="form-row">
+<div class="form-field">
+<label data-i18n="cat.name" for="pq-name">姓名</label>
+<input autocomplete="name" id="pq-name" name="name" required="" type="text"/>
+</div>
+<div class="form-field">
+<label data-i18n="cat.company" for="pq-company">公司</label>
+<input autocomplete="organization" id="pq-company" name="company" type="text"/>
+</div>
+</div>
+<div class="form-row">
+<div class="form-field">
+<label data-i18n="cat.email" for="pq-email">电子邮箱</label>
+<input autocomplete="email" id="pq-email" name="email" required="" type="email"/>
+</div>
+<div class="form-field">
+<label data-i18n="form.country" for="pq-country">安装所在国家</label>
+<input autocomplete="country-name" id="pq-country" name="country" required="" type="text"/>
+</div>
+</div>
+<div class="form-field">
+<label data-i18n="form.phone" for="pq-phone">电话 / WhatsApp</label>
+<input autocomplete="tel" id="pq-phone" name="phone" type="tel"/>
+</div>
+<div class="form-field">
+<label data-i18n="pq3.question" for="pq-message">您的问题</label>
+<textarea data-i18n-placeholder="form.placeholder" id="pq-message" name="message" placeholder="材料类型、厚度、所需产能、可用车间面积……" required="" rows="3"></textarea>
+</div>
+<button class="btn btn-primary" data-i18n="pq3.button" type="submit">发送我的问题</button>
+<span data-i18n="form.sending" hidden="" id="productQuoteSending">发送中…</span>
+</form>
+<div class="catalogue-inline" style="margin-top:1.25rem;padding:1rem 1.1rem;border:1px solid var(--border);border-radius:var(--radius)"><p style="margin:0 0 .6rem"><strong data-i18n="catinline.title">还没准备好报价？</strong> <span data-i18n="catinline.text">通过邮件获取 2026 年目录：66 台风管设备，每台一页。</span></p><form action="https://formsubmit.co/e7da3d58c729f341c2da6d4a285e086b" class="newsletter-form catalogue-inline-form" method="POST"><input name="_subject" type="hidden" value="Catalogue request (taokron.com)"/><input name="_template" type="hidden" value="table"/><input name="_captcha" type="hidden" value="false"/><input name="_next" type="hidden" value="https://taokron.com/spec-sheets?catalogue=1"/><input name="_autoresponse" type="hidden" value="Hi, here is the Taokron Product Catalogue 2026 (PDF, 66 duct machines, one page each): https://taokron.com/downloads/taokron-product-catalogue-2026.pdf  Single machine spec sheets: https://taokron.com/spec-sheets  If one of the machines is close to what you need, reply to this email with your material, gauge and duct sizes and an engineer will come back. Ryan Tao, Taokron, +61 435 074 994"/><input name="Lead source" type="hidden" value="catalogue-inline · /insights/duct-air-leakage-classes-explained"/><input autocomplete="off" name="_honey" style="display:none" tabindex="-1" type="text"/><input name="_blacklist" type="hidden" value="89031234567, 83841997549, 1201201200"/><input aria-label="电子邮箱" autocomplete="email" data-i18n-placeholder="cat.email" name="email" placeholder="电子邮箱" required="" style="flex:1 1 200px;min-width:0;padding:.6rem .75rem;font-size:1rem;font-family:var(--font-body);border:1px solid var(--border);border-radius:var(--radius);background:var(--bg);color:var(--text)" type="email"/><button class="btn btn-ghost" data-i18n="cat.button" type="submit">把目录发到我的邮箱</button></form></div>
+</div>
+<div class="quote-sent-banner catalogue-sent" hidden="" id="productQuoteSent">
+<span data-i18n="pq3.sent">✓ 已发送。Taokron 工程师会回复您。</span>
+</div>
+</div>
+</div>
+</section>
+<script>
+      // Page quote form: thank-you state, same-language return URL, and the
+      // same first-touch attribution the contact form writes.
+      (function () {
+        if (location.search.indexOf('sent=1') !== -1) {
+          var b = document.getElementById('productQuoteSent'); if (b) { b.hidden = false; try { b.scrollIntoView({ block: 'center' }); } catch (e) {} }
+        }
+        document.addEventListener('DOMContentLoaded', function () {
+          var nx = document.getElementById('productQuoteNext');
+          if (nx && /^https?:$/.test(location.protocol)) { nx.value = location.origin + location.pathname + '?sent=1'; }
+          var ls = document.getElementById('productQuoteLeadSource'); if (!ls) return;
+          var src = new URLSearchParams(location.search).get('source') || '';
+          var ref = '';
+          try { if (document.referrer && document.referrer.indexOf(location.host) === -1) ref = document.referrer; } catch (e) {}
+          var first = null;
+          try { first = JSON.parse(sessionStorage.getItem('tk_first') || 'null'); } catch (e) {}
+          var campaign = src || (first && first.q) || '';
+          var origin = ref || (first && first.ref) || '';
+          var parts = [];
+          parts.push(campaign ? 'campaign:' + campaign : (origin ? 'referral' : 'direct/typed'));
+          if (origin) parts.push('ref:' + origin);
+          if (first && first.lp) parts.push('landed:' + first.lp);
+          parts.push('form:quote@' + location.pathname);
+          ls.value = parts.join(' · ');
+          var form = document.getElementById('productQuoteForm');
+          var btn = form && form.querySelector('button[type="submit"]');
+          if (form && btn) {
+            form.addEventListener('submit', function () {
+              setTimeout(function () {
+                var lbl = document.getElementById('productQuoteSending');
+                btn.disabled = true; btn.textContent = (lbl && lbl.textContent) || 'Sending…';
+              }, 0);
+            });
+          }
+        });
+      })();
+    </script>
+</main>
+<footer class="site-footer f2">
+    <div class="shell footer-grid f2-grid">
+      <div class="f2-brand">
+        <a class="footer-logo" href="/zh/"><img src="/assets/images/logo.svg" alt="Taokron" class="logo-img" width="129" height="48" decoding="async" loading="lazy"></a>
+        <p class="footer-text" data-i18n="footer.desc">风管与钣金设备，一家供应商：风管线、辊压成型、校平、焊接自动化和配件。</p>
+        <div class="footer-social">
+          <a href="https://www.linkedin.com/company/taokron/" target="_blank" rel="noopener" class="social-linkedin" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+          <a href="https://www.youtube.com/@taokron" target="_blank" rel="noopener" class="social-youtube" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+          <a href="https://www.instagram.com/taokron/" target="_blank" rel="noopener" class="social-instagram" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405a1.441 1.441 0 11-2.88 0 1.441 1.441 0 012.88 0z"/></svg></a>
+          <a href="https://www.facebook.com/people/Taokron/61587702793006/" target="_blank" rel="noopener" class="social-facebook" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+          <a href="https://www.tiktok.com/@taokron" target="_blank" rel="noopener" class="social-tiktok" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h3 data-i18n="nav.machines">产品中心</h3>
+        <ul>
+          <li><a href="/zh/machines#duct-machines" data-i18n="nav.cat.duct">风管设备</a></li>
+          <li><a href="/roll-forming/" data-i18n="nav.cat.rollforming">辊压成型</a></li>
+          <li><a href="/leveling-embossing/" data-i18n="nav.cat.leveling">校平与压花</a></li>
+          <li><a href="/welding-automation/" data-i18n="nav.cat.welding">焊接与切割自动化</a></li>
+          <li><a href="/duct-fittings/" data-i18n="nav.cat.fittings">风管配件与部件</a></li>
+          <li><a href="/duct-materials/" data-i18n="nav.cat.materials">风管材料</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 data-i18n="footer.col.company">公司</h3>
+        <ul>
+          <li><a href="/zh/about" data-i18n="nav.about">关于我们</a></li>
+          <li><a href="/why-choose-taokron" data-i18n="nav.why">为什么选我们</a></li>
+          <li><a href="/pricing-and-lead-time" data-i18n="nav.pricing">价格与交期</a></li>
+          <li><a href="/support" data-i18n="nav.support">支持</a></li>
+          <li><a href="/zh/insights/" data-i18n="nav.insights">技术文章</a></li>
+          <li><a href="/zh/contact" data-i18n="nav.contact">联系我们</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 data-i18n="footer.touch">联系方式</h3>
+        <ul>
+          <li><a href="mailto:sales@taokron.com">sales@taokron.com</a></li>
+          <li><a href="https://wa.me/61435074994?text=%E6%82%A8%E5%A5%BD%20Ryan%EF%BC%8C%E6%88%91%E5%9C%A8%20taokron.com%20%E4%B8%8A%E7%9C%8B%E5%88%B0%E3%80%8C%E6%9A%96%E9%80%9A%E7%A9%BA%E8%B0%83%EF%BC%88HVAC%EF%BC%89%E9%A3%8E%E7%AE%A1%E6%BC%8F%E9%A3%8E%E7%AD%89%E7%BA%A7%E4%B8%8E%E6%B5%8B%E8%AF%95%E8%AF%A6%E8%A7%A3%E3%80%8D%EF%BC%8C%E8%83%BD%E5%8F%91%E4%B8%80%E4%B8%8B%E4%BB%B7%E6%A0%BC%E5%92%8C%E8%A7%86%E9%A2%91%E5%90%97%EF%BC%9F" target="_blank" rel="noopener">+61 435 074 994</a></li>
+          <li>5 Twyford Street, Box Hill North VIC 3129, Australia</li>
+        </ul>
+      </div>
+    </div>
+    <div class="shell footer-bottom f2-bottom">
+      <p class="footer-facts"><span data-i18n="home.cert.since">始于1994年</span> · <span>ISO 9001:2015</span> · <span data-i18n="home.cert.countries">100+ 国家</span></p>
+      <p class="footer-langs"><a href="/insights/duct-air-leakage-classes-explained" hreflang="en" lang="en">English</a> · <a href="/es/insights/duct-air-leakage-classes-explained" hreflang="es" lang="es">Español</a> · <a href="/pt/insights/duct-air-leakage-classes-explained" hreflang="pt" lang="pt">Português</a> · <a href="/fr/insights/duct-air-leakage-classes-explained" hreflang="fr" lang="fr">Français</a> · <a href="/ru/insights/duct-air-leakage-classes-explained" hreflang="ru" lang="ru">Русский</a> · <a href="/ar/insights/duct-air-leakage-classes-explained" hreflang="ar" lang="ar">العربية</a> · <a href="/hi/" hreflang="hi" lang="hi">हिन्दी</a> · <a href="/tr/insights/duct-air-leakage-classes-explained" hreflang="tr" lang="tr">Türkçe</a> · <a href="/id/" hreflang="id" lang="id">Bahasa Indonesia</a></p>
+      <p class="footer-copy">© <span id="year">2026</span> <span data-i18n="footer.rights">Taokron集团 版权所有。</span> · <a href="/privacy">隐私政策</a> · <a href="/terms">条款</a></p>
+    </div>
+  </footer>
+<a aria-label="Chat on WhatsApp" class="fab-whatsapp" href="https://wa.me/61435074994?text=%E6%82%A8%E5%A5%BD%20Ryan%EF%BC%8C%E6%88%91%E5%9C%A8%20taokron.com%20%E4%B8%8A%E7%9C%8B%E5%88%B0%E3%80%8C%E6%9A%96%E9%80%9A%E7%A9%BA%E8%B0%83%EF%BC%88HVAC%EF%BC%89%E9%A3%8E%E7%AE%A1%E6%BC%8F%E9%A3%8E%E7%AD%89%E7%BA%A7%E4%B8%8E%E6%B5%8B%E8%AF%95%E8%AF%A6%E8%A7%A3%E3%80%8D%EF%BC%8C%E8%83%BD%E5%8F%91%E4%B8%80%E4%B8%8B%E4%BB%B7%E6%A0%BC%E5%92%8C%E8%A7%86%E9%A2%91%E5%90%97%EF%BC%9F" rel="noopener" target="_blank">
+<svg viewbox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"></path></svg>
+</a>
+<script src="/assets/js/main.js?v=23"></script>
+
+<script src="/assets/js/chatbot.js"></script>
+</body>
+</html>
