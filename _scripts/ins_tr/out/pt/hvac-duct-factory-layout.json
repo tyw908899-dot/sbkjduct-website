@@ -30,7 +30,7 @@
  "blk:7": "Comece na bobina, termine no caminhão",
  "blk:8": "A regra de ouro do layout de qualquer fábrica de chapas metálicas: o material deve andar em um só sentido, do recebimento à expedição, sem nenhum retorno. Em uma oficina de dutos de HVAC, isso significa que as bobinas entram por um lado e o duto pronto sai pelo outro, carregado direto nos caminhões de entrega ou em racks de espera.",
  "blk:9": "Zona 1: estoque de bobinas",
- "blk:10": "Planeje <strong>pelo menos 4 semanas de estoque de bobinas</strong> no pico de produção. As bobinas são pesadas (1,5 a 5 toneladas cada) e exigem uma ponte rolante ou um carro de bobinas com capacidade suficiente. Mantenha esta zona separada da linha de conformação: tráfego de empilhadeiras e cabeçotes de conformação de precisão não combinam.",
+ "blk:10": "Planeje <strong>pelo menos 4 semanas de estoque de bobinas</strong> no pico de produção, e 8 semanas se a entrega de bobinas for lenta ou irregular na sua região, como no exemplo de fábrica média mais abaixo. As bobinas são pesadas (1,5 a 5 toneladas cada) e exigem uma ponte rolante ou um carro de bobinas com capacidade suficiente. Mantenha esta zona separada da linha de conformação: tráfego de empilhadeiras e cabeçotes de conformação de precisão não combinam.",
  "blk:11": "<strong>Montando ou modernizando uma oficina de dutos?</strong> <a href=\"/product/sbal-iii\">Linha Automática de Dutos SBAL-III</a> · <a href=\"/product/sbtf-1500\">Máquina de Duto Espiral SBTF-1500</a>",
  "blk:12": "Instalação real com fotos: <a href=\"/case-studies/australia-airtemp-canberra-duct-shop\">Airtemp Canberra</a> (oficina de dutos retangulares com 8 máquinas, setembro de 2026).",
  "blk:13": "<a href=\"#quote\">Envie as medidas dos seus dutos e receba um preço →</a>",

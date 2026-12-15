@@ -30,7 +30,7 @@
  "blk:7": "Bobinden başlayın, kamyonda bitirin",
  "blk:8": "Her sac metal fabrikası yerleşiminin temel kuralı: malzeme, geri dönüş olmaksızın mal girişinden mal çıkışına tek yönde hareket etmelidir. Bir HVAC kanal atölyesi için bu, bobinlerin bir taraftan girmesi ve bitmiş kanalın diğer taraftan çıkması, doğrudan teslimat kamyonlarına veya hazırlık raflarına yüklenmesi demektir.",
  "blk:9": "Bölge 1: Bobin deposu",
- "blk:10": "Yoğun üretim döneminde <strong>en az 4 haftalık bobin stoku</strong> planlayın. Bobinler ağırdır (her biri 1,5-5 ton) ve yeterli kapasiteli bir tavan vinci veya bobin arabası gerektirir. Bu bölgeyi şekillendirme hattından ayrı tutun: forklift trafiği ile hassas şekillendirme başlıkları bir arada olmaz.",
+ "blk:10": "Yoğun üretim döneminde <strong>en az 4 haftalık bobin stoku</strong> planlayın. Bölgenizde bobin teslimatları yavaş veya düzensizse, aşağıdaki orta ölçekli örnekte olduğu gibi 8 haftalık stok tutun. Bobinler ağırdır (her biri 1,5-5 ton) ve yeterli kapasiteli bir tavan vinci veya bobin arabası gerektirir. Bu bölgeyi şekillendirme hattından ayrı tutun: forklift trafiği ile hassas şekillendirme başlıkları bir arada olmaz.",
  "blk:11": "<strong>Kanal atölyesi mi kuruyorsunuz veya yeniliyorsunuz?</strong> <a href=\"/product/sbal-iii\">Otomatik Kanal Hattı SBAL-III</a> · <a href=\"/product/sbtf-1500\">Spiral Tubeformer SBTF-1500</a>",
  "blk:12": "Fotoğraflı gerçek kurulum: <a href=\"/case-studies/australia-airtemp-canberra-duct-shop\">Airtemp Canberra</a> (8 makineli dikdörtgen kanal atölyesi, Eylül 2026).",
  "blk:13": "<a href=\"#quote\">Kanal ölçülerinizi gönderin, fiyat alın →</a>",

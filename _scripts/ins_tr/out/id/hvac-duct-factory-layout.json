@@ -30,7 +30,7 @@
  "blk:7": "Mulai dari coil, berakhir di truk",
  "blk:8": "Aturan utama tata letak pabrik pelat logam mana pun: material harus bergerak satu arah dari penerimaan barang hingga pengiriman barang, tanpa bolak-balik. Untuk bengkel duct HVAC, artinya coil masuk dari satu sisi dan duct jadi keluar dari sisi lainnya, langsung dimuat ke truk pengiriman atau rak penampungan.",
  "blk:9": "Zona 1: Penyimpanan coil",
- "blk:10": "Rencanakan <strong>persediaan coil minimal 4 minggu</strong> pada produksi puncak. Coil berat (masing-masing 1.5–5 ton) dan membutuhkan overhead crane atau kereta coil dengan kapasitas yang memadai. Pisahkan zona ini dari lini pembentuk: lalu lintas forklift dan kepala pembentuk presisi tidak boleh bercampur.",
+ "blk:10": "Rencanakan <strong>persediaan coil minimal 4 minggu</strong> pada produksi puncak, dan 8 minggu jika pasokan coil di tempat Anda lambat atau tidak teratur, seperti pada contoh pabrik menengah di bawah. Coil berat (masing-masing 1.5–5 ton) dan membutuhkan overhead crane atau kereta coil dengan kapasitas yang memadai. Pisahkan zona ini dari lini pembentuk: lalu lintas forklift dan kepala pembentuk presisi tidak boleh bercampur.",
  "blk:11": "<strong>Sedang membangun atau meningkatkan bengkel saluran udara?</strong> <a href=\"/product/sbal-iii\">Auto Duct Line SBAL-III</a> · <a href=\"/product/sbtf-1500\">Mesin Pembentuk Spiral SBTF-1500</a>",
  "blk:12": "Instalasi nyata dengan foto: <a href=\"/case-studies/australia-airtemp-canberra-duct-shop\">Airtemp Canberra</a> (bengkel ducting persegi dengan 8 mesin, September 2026).",
  "blk:13": "<a href=\"#quote\">Kirim ukuran duct Anda dan dapatkan harga →</a>",
