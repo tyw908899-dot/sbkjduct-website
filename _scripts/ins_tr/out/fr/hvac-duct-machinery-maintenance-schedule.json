@@ -55,7 +55,7 @@
  "blk:35": "<strong>Inspection des courroies de l'entraînement principal</strong> : recherchez fissures, vitrification ou allongement excessif ; remplacez-les au premier signe de dommage",
  "blk:36": "<strong>Vérification de la pression du circuit hydraulique</strong> par rapport à la fiche technique à l'aide d'un manomètre étalonné ; réglez la soupape de sécurité si une dérive est détectée",
  "blk:37": "<strong>Inspection des contacteurs électriques</strong> pour repérer arcs ou piqûres ; nettoyez-les ou remplacez-les",
- "blk:38": "<strong>Vérification du jeu des lames de cisaille</strong> sur la cisaille volante ou la lame de scie de la spiraleuse ; réglez-le dans une tolérance de 0,05 mm",
+ "blk:38": "<strong>Vérification du jeu des lames de cisaille</strong> sur la lame volante ou la lame de scie de la spiraleuse ; réglez-le dans une tolérance de 0,05 mm",
  "blk:39": "<strong>Vérification de l'étalonnage du codeur de longueur</strong> en passant une pièce d'essai de longueur connue et en comparant la valeur affichée par l'automate à la mesure réelle",
  "blk:40": "<strong>Inspection de l'outillage des brides TDF</strong> pour détecter traces d'usure et dérive dimensionnelle ; signalez-le pour réaffûtage si le profil est hors tolérance",
  "blk:41": "<strong>Test de tous les capteurs et fins de course</strong> pour vérifier la bonne position de déclenchement",

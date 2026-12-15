@@ -23,7 +23,7 @@
     { id:"flexible-duct-shrinking", name:"Flexible Duct Shrinking Machine", cat:"flexible", tags:["flexible","shrinking","packing","compress"], desc:"Shrinking and packing machine for flexible ducts." },
     { id:"shrink-tube-machine", name:"Shrink Tube Machine", cat:"flexible", tags:["shrink","tube","packing"], desc:"Tube shrinking machine for duct packing." },
     { id:"flexible-duct-connector", name:"Flexible Duct Connector Machine", cat:"flexible", tags:["flexible","connector","rubber","ring","joint"], desc:"Machine for producing flexible duct connectors." },
-    { id:"lockformer", name:"Lockformer SBLC Series", cat:"forming", tags:["lockformer","lock","seam","pittsburgh","snap","bite","joint","edge"], desc:"Multi-function lockformer for Pittsburgh, snap lock and other seam profiles." },
+    { id:"lockformer", name:"Lockformer SBLC Series", cat:"forming", tags:["lockformer","lock","seam","pittsburgh","snap","bite","joint","edge"], desc:"Lockformer for Pittsburgh lock seams: SBLC-12 0.4-1.2 mm, SBLC-15 0.7-1.5 mm. Snap lock is formed on a separate snap-lock machine." },
     { id:"tdf-flange", name:"TDF Flange Forming Machine", cat:"flange", tags:["tdf","flange","forming","transverse"], desc:"TDF (Transverse Duct Flange) forming machine." },
     { id:"transverse-duct-connector-flange", name:"TDC Flange Machine", cat:"flange", tags:["tdc","flange","connector","transverse"], desc:"TDC (Transverse Duct Connector) flange forming machine." },
     { id:"tdf-cleat-cutting", name:"TDF Cleat Cutting Machine", cat:"flange", tags:["tdf","cleat","cutting","flange"], desc:"Cleat cutting machine for TDF flange systems." },

@@ -46,7 +46,7 @@
  "blk:23": "Perfila um flange integrado na ponta do duto para que os trechos sejam unidos com parafusos ou presilhas, sem cantoneira separada.",
  "blk:24": "Duto redondo",
  "blk:25": "Formadora de duto espiral",
- "blk:26": "Forma duto redondo a partir de uma fita estreita de bobina com costura lockseam, cortado no comprimento por uma tesoura volante ou de serra.",
+ "blk:26": "Forma duto redondo a partir de uma fita estreita de bobina com costura lockseam, cortado no comprimento por uma lâmina volante ou de serra.",
  "blk:27": "Corte",
  "blk:28": "Mesa de plasma ou laser",
  "blk:29": "Corta blanks, conexões e furos a partir da chapa, idealmente comandada por software CAM de dutos.",
