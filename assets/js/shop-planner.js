@@ -22,8 +22,8 @@
   function F(k, en, o) { return T(k, en).replace(/\{(\w)\}/g, function (_, x) { return o[x]; }); }
 
   var M = {
-    "sbal-v": { n: "Auto Duct Line V (SBAL-V)", r: "U-shape automatic duct line: coil in, duct panels out, ready for TDF, angle flange or drive cleat joints. 1 operator, 2,000-2,500 m² a day.", p: [60000, 80000] },
-    "sbal-iii": { n: "Auto Duct Line III (SBAL-III)", r: "Automatic duct line with two electrical feeding units, hydraulic notching and shearing. 1-2 operators, 1,200-1,800 m² a day.", p: [20000, 35000] },
+    "sbal-v": { n: "Auto Duct Line V (SBAL-V)", r: "U-shape automatic duct line: coil in, duct panels out, ready for TDF, angle flange or drive cleat joints. 1 operator, 800-2,500 m² a day.", p: [60000, 80000] },
+    "sbal-iii": { n: "Auto Duct Line III (SBAL-III)", r: "Automatic duct line with two electrical feeding units, hydraulic notching and shearing. 1-2 operators, about 1,000 m² per 8-hour shift.", p: [20000, 35000] },
     "tdf-flange": { n: "TDF Flange Forming Machine", r: "Forms the TDF flange profile, so duct sections bolt together with corners and clips.", p: [3500, 6000] },
     "transverse-duct-connector-flange": { n: "TDC Flange Forming Machine", r: "Rolls the TDC connector flange profile for shops that join duct with TDC." },
     "lockformer": { n: "Lockformer (Pittsburgh)", r: "Forms the Pittsburgh lock seam on duct panels and fittings.", p: [1500, 2500] },
@@ -55,7 +55,10 @@
       g.push(cutter, "pneumatic-folding");
       groups.push({ t: "Rectangular duct", tk: "g.rect", ids: g,
         note: [auto ? "" : T("note.corners", "Corners: buy finished TDF corners from us instead of making them. Add the Auto Corner Making Machine later when volume grows."),
-               S.flange === "unsure" ? T("note.unsure", "Not sure about TDF or TDC? Most shops outside the US use TDF. Tell us your joint and we match it.") : ""].join(" ").trim() });
+               S.flange === "unsure" ? T("note.unsure", "Not sure about TDF or TDC? Most shops outside the US use TDF. Tell us your joint and we match it.") : "",
+               // 2026-12-16: catalogue rates SBAL-III ~1,000 m2 per 8-h shift, SBAL-V 800-2,500 m2/day,
+               // so the budget pick (SBAL-III) at 1,000-2,000 m2/day means two shifts.
+               (!auto && S.out === "m") ? T("note.shifts", "At 1,000-2,000 m² a day, plan two shifts on the SBAL-III (about 1,000 m² per 8-hour shift), or pick High automation for the SBAL-V (800-2,500 m² a day).") : ""].join(" ").trim() });
     }
     if (S.make.spiral) {
       groups.push({ t: "Spiral round duct", tk: "g.spiral", ids: ["sbtf-1602"],
